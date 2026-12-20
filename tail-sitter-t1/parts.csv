@@ -1,0 +1,35 @@
+name,material,mass_g,print_or_buy,qty
+Skirt,ASA,97.8,print,1
+CylinderHalfA,ASA,69.2,print,1
+CylinderHalfB,ASA,84.0,print,1
+BatteryHatch,ASA,14.5,print,1
+Nose,ASA,73.0,print,1
+NoseCap,ASA,31.7,print,1
+Wing_FB,"ASA wing (2 walls, 8 % infill)",48.0,print,2
+Wing_LR,"ASA wing (2 walls, 8 % infill)",48.0,print,2
+Pod_FB,"ASA pod (3 walls, 25 % infill)",33.6,print,2
+Pod_LR,"ASA pod (3 walls, 25 % infill)",33.6,print,2
+RingBay,ASA,15.3,print,1
+Ring1,ASA,15.3,print,1
+Ring2,ASA,15.3,print,1
+Ring3,ASA,15.3,print,1
+BatterySled1,ASA,23.1,print,1
+BatterySled2,ASA,23.1,print,1
+BottomDoor,ASA,33.1,print,1
+PayloadRails,ASA,17.7,print,1
+Motor T-Motor 2812 KV900,,77,buy,4
+Propeller T-Motor C9.5x5x3 (pair),,11,buy,3
+Flight controller H743 + 4-in-1 60 A ESC stack (ArduPilot),,42,buy,1
+Molicel P50B 21700 cell,,70,buy,12
+"Nickel strip, balance leads, XT60/XT90, fish paper, wrap",,,buy,1
+GPS M10 with compass,,12,buy,1
+ExpressLRS 2.4 GHz receiver (MAVLink telemetry),,5,buy,1
+Airspeed sensor Matek ASPD-4525,,8,buy,1
+"Rangefinder (landing), TFmini-S class",,6,buy,1
+Nose camera + analog video transmitter,,25,buy,1
+"Carbon tube 6 x 4 mm, 1 m",,,buy,1
+"Carbon rod 3 mm, 1 m",,,buy,1
+ASA filament 1 kg,,,buy,1
+"M3 screws, brass heat-set inserts, quarter-turn latches",,,buy,1
+"Pogo pins and pads (nose cap, payload, charge pins)",,,buy,1
+"Wire, silicone 14/18 AWG, heat shrink",,,buy,1

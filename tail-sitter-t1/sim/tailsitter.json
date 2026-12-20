@@ -1,0 +1,39 @@
+{
+ "pack": "liion",
+ "combo": "T-Motor 2812 900KV + C9.5x5-3",
+ "prop_end": 1.2,
+ "kg": 2.5797,
+ "cg": 0.2036,
+ "I": [
+  0.03247,
+  0.04363,
+  0.04375
+ ],
+ "motor_r": 0.23,
+ "pod_r": 0.018,
+ "body_r": 0.055,
+ "root_c": 0.12,
+ "tip_c": 0.12,
+ "root_le": 0.176,
+ "tip_le": 0.176,
+ "prop_z": 0.225,
+ "nose_z": 0.5,
+ "tail_z": 0.0,
+ "foot_r": 0.23,
+ "tail_lift": -3.355371900826447,
+ "tail_cp": 0.04,
+ "cda0": 0.0104,
+ "suction": 0.495,
+ "nose_lift": 3.126,
+ "avionics_w": 15,
+ "batt_mah": 10000.0,
+ "batt": {
+  "full": 24.6,
+  "mid": 21.6,
+  "low": 19.2,
+  "r": 0.048,
+  "amps": 80
+ },
+ "rotor_j": 6.5e-05,
+ "source": "Fusion model v4 (cad/model.json), stand-in densities"
+}

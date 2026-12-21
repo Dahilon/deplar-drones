@@ -12,6 +12,7 @@ Units mm. Origin on the body axis at the ground, standing on its four fin feet. 
 +X = camera side (the TOP of the aircraft in forward flight). -X = access hatch (belly in forward flight).
 Wings, pods and motors at 45, 135, 225, 315 degrees. Fins at 0, 90, 180, 270 degrees, between the wings, so they stay out of
 the propeller discs. Propellers are pushers: under the pods while standing, behind the wings in forward flight.
+VERSION 3 (design, 2026-12-21): short fat pods, thick wings mid-body, narrow tail with small fins, side air scoops.
 VERSION 2 (design, 2026-12-21): his spec's size (500 tall, 110 body, 6S 3000 mAh) and the look of his photos: long nose, wings low
 near the tail, short pods, small swept tail fins as feet. Version 1 is the git tag v1. Sizes from sim/sizing.py. Construction: molded glass and carbon skins, foam-core wings and fins (ESTIMATED densities).
 """
@@ -23,42 +24,42 @@ PARAMS = [
     # ---- body: one molded shell plus a removable nose cone
     ('BodyD', '110', 'mm', 'body diameter at the widest'),
     ('ShellT', '1.5', 'mm', 'molded skin as modelled (real laminate about 0.7 mm + paint; density below is set to match)'),
-    ('TailZ', '18', 'mm', 'bottom tip of the body above the ground'),
-    ('TailR', '44', 'mm', 'radius where the rounded tail meets the boat tail'),
-    ('BoatZ', '95', 'mm', 'boat tail ends, full diameter from here'),
-    ('NoseJointZ', '330', 'mm', 'nose cone joint (the egg starts here)'),
+    ('TailZ', '24', 'mm', 'bottom tip of the body above the ground'),
+    ('TailR', '30', 'mm', 'radius where the rounded tail meets the boat tail'),
+    ('BoatZ', '165', 'mm', 'body narrows below here to a thin tail'),
+    ('NoseJointZ', '350', 'mm', 'nose cone joint (the egg starts here)'),
     ('Height', '500', 'mm', 'nose tip'),
-    ('NoseExp', '2.1', '', 'egg nose: r = R (1 - t^n)^(1/n). 2 = ellipse, higher = blunter'),
+    ('NoseExp', '2.0', '', 'egg nose: r = R (1 - t^n)^(1/n). 2 = ellipse, higher = blunter'),
     ('SlotW', '22', 'mm', 'camera slot width (top front of the nose)'),
     ('SlotX0', '12', 'mm', 'camera slot starts this far toward +X'),
     ('SlotZ0', '440', 'mm', 'camera slot lower end'),
-    ('HatchZ0', '224', 'mm', 'hatch lower edge (-X side), above where the -X fin meets the skin'), ('HatchZ1', '304', 'mm', 'hatch upper edge'), ('HatchW', '64', 'mm', 'hatch width (chord across the curve)'),
+    ('HatchZ0', '272', 'mm', 'hatch lower edge (-X side), above where the -X fin meets the skin'), ('HatchZ1', '322', 'mm', 'hatch upper edge'), ('HatchW', '64', 'mm', 'hatch width (chord across the curve)'),
     # ---- wings: NACA 0016, rectangular, carbon spar stubs into sockets in the body
-    ('WingChord', '120', 'mm', 'stub wing chord'),
-    ('WingLE_Z', '215', 'mm', 'wing leading edge height standing: low, near the tail'),
-    ('WingT', '0.16', '', 'wing thickness / chord (thick, as in the reference photo)'),
-    ('PodOffset', '230', 'mm', 'pod and motor axis from the body axis'),
+    ('WingChord', '110', 'mm', 'stub wing chord'),
+    ('WingLE_Z', '275', 'mm', 'wing leading edge height standing: low, near the tail'),
+    ('WingT', '0.22', '', 'wing thickness / chord: thick and boxy'),
+    ('PodOffset', '190', 'mm', 'pod axis from the body axis: pods close in, short wings (7 in props: 269 mm between neighbours, 135 to the body)'),
     ('SparOD', '8', 'mm', 'carbon tube spar stub, one per wing'), ('SparID', '6', 'mm', ''),
     ('SparZ', 'WingLE_Z - 0.3 * WingChord', 'mm', 'spar at 30 % chord'),
     ('SocketR0', '30', 'mm', 'spar socket inner end, clear of the battery corners'),
     # ---- pods: pointed cone on top (forward in flight), motor and pusher propeller underneath
-    ('PodD', '38', 'mm', 'pod diameter'),
-    ('PodBotZ', '85', 'mm', 'pod bottom = motor mount face'),
-    ('PodConeZ', '215', 'mm', 'pod cone starts'),
-    ('PodTipZ', '275', 'mm', 'pod cone tip (sticks out ahead of the wing, like the reference)'),
+    ('PodD', '48', 'mm', 'pod diameter: short and fat'),
+    ('PodBotZ', '160', 'mm', 'pod bottom = motor mount face'),
+    ('PodConeZ', '272', 'mm', 'pod cone starts'),
+    ('PodTipZ', '326', 'mm', 'pod cone tip (sticks out ahead of the wing, like the reference)'),
     ('MotorD', '33.4', 'mm', 'T-Motor F90 2806.5 bell'), ('MotorH', '34.7', 'mm', ''), ('MotorBolt', '16', 'mm', 'F90 mount: 4 x M3 on 16 x 16'),
     ('PropD', '178', 'mm', 'HQ 7x4x3 (7 inch, three blades): the maker-tested propeller for the F90 1300KV'),
     ('PropZ', 'PodBotZ - 2 - MotorH - 6', 'mm', 'propeller plane (pusher, under the motor)'),
     # ---- tail fins: swept plates between the wings; the tips are the feet
     ('FinT', '5', 'mm', 'fin thickness (foam core, glass skin)'),
-    ('FinRootLE', '115', 'mm', 'fin root leading edge height'),
-    ('FinRootTE', '26', 'mm', 'fin root trailing edge height'),
-    ('FinTipR', '115', 'mm', 'fin tip from the axis: small tail fins as feet (narrow stance: see the tip-over check)'),
-    ('FinTipLE', '38', 'mm', 'fin tip leading edge height'),
-    ('FinTipTE', '12', 'mm', 'fin tip trailing edge height (the foot below it reaches the ground)'),
+    ('FinRootLE', '130', 'mm', 'fin root leading edge height'),
+    ('FinRootTE', '30', 'mm', 'fin root trailing edge height'),
+    ('FinTipR', '92', 'mm', 'fin tip from the axis: small fins close to the tail'),
+    ('FinTipLE', '52', 'mm', 'fin tip leading edge height'),
+    ('FinTipTE', '8', 'mm', 'fin tip trailing edge height (the foot below it reaches the ground)'),
     # ---- inside
-    ('BattZ0', '215', 'mm', 'battery floor'),
-    ('StackZ', '135', 'mm', 'speed controller + flight controller stack'),
+    ('BattZ0', '230', 'mm', 'battery floor'),
+    ('StackZ', '182', 'mm', 'speed controller + flight controller stack'),
     # ---- masses of bought parts, grams (CATALOG where known, else ESTIMATE)
     ('M_Motor', '50.6', '', 'g each, F90 1300KV 46.6 g + 4 screws (CATALOG)'), ('M_Prop', '9', '', 'g each, HQ 7040-3 (ESTIMATE)'),
     ('M_ESC', '25', '', 'g, 4-in-1 55 A 6S (ESTIMATE)'), ('M_FC', '12', '', 'g, H743 board'),
@@ -311,7 +312,7 @@ def stage_structure_g():
     combine(c, first, prism(c, 'z', -36, -26, 36, 26, P('BattZ0') - 6, P('BattZ0') - 3), JOIN)
     rz0, rz1 = P('FinRootTE') + 12, P('FinRootLE') + 10
     for a in FANG:                                                                                     # fin root bosses (the fin is glued into their slot)
-        rmax = body_r(rz0) - t - 1.5
+        rmax = math.sqrt(max(400.0, (body_r(rz0) - t - 1.5) ** 2 - 64)) - .5                     # box corners (8 mm off the centre line) stay inside the skin
         bx = radial_box(c, a, 20, rmax, 16, rz0, rz1)
         sl = Sk(c, 'y', 0).poly(fin_outline()).extrude(P('FinT') + .3, sym=True)
         if a: turn_bodies(c, sl, a)
@@ -336,7 +337,7 @@ def stage_electronics_g():
     z = P('StackZ'); zt = P('TailZ')
     for name, sx, sy, h, m, col in (('ESC', 40, 40, 7, P('M_ESC'), 'red'), ('FlightController', 36, 36, 7, P('M_FC'), 'green')):
         c = part('Electronics', name); prism(c, 'z', -sx / 2, -sy / 2, sx / 2, sy / 2, z, z + h, name=name); set_mass(c, name, m); paint(c, col); z += h + 4
-    for name, box, m, col in (('Receiver', (16, -9, 40, 9, 160, 166), P('M_Rx'), 'blue'), ('RemoteID', (-40, -9, -28, 9, 160, 170), P('M_RID'), 'white'),
+    for name, box, m, col in (('Receiver', (14, -9, 38, 9, 214, 220), P('M_Rx'), 'blue'), ('RemoteID', (-40, -9, -28, 9, 210, 220), P('M_RID'), 'white'),
                               ('AirspeedSensor', (-40, -10, -26, 10, 360, 372), P('M_Air'), 'white'), ('GPS', (-14, -14, 14, 14, 392, 400), P('M_GPS'), 'white'),
                               ('VideoLink', (-30, -16, 4, 16, 410, 432), P('M_Cam') - 12, 'grey'), ('Lidar', (-10.5, -7, 10.5, 7, zt + 8, zt + 20), P('M_Lidar'), 'red')):
         c = part('Electronics', name); prism(c, 'z', *box, name=name); set_mass(c, name, m); paint(c, col)
@@ -360,7 +361,7 @@ def stage_electronics_g():
     a0 = rod(c, 'z', 6, P('FinTipR') - 22, 2.4, P('FinTipLE') - 8, P('FinTipLE') + 34, name='ELRS whip')
     combine(c, a0, rod(c, 'z', 6, -(P('FinTipR') - 22), 2.4, P('FinTipLE') - 8, P('FinTipLE') + 34), JOIN); set_mass(c, 'antennas', 3); paint(c, 'black')
     c = part('Electronics', 'WiringAllowance')
-    rod(c, 'z', 0, 0, 22, 170, 186, name='wiring (mass only)'); rod(c, 'z', 0, 0, 16, 198, 208, name='fasteners (mass only)')
+    rod(c, 'z', 0, 0, 22, 145, 161, name='wiring (mass only)'); rod(c, 'z', 0, 0, 16, 120, 130, name='fasteners (mass only)')
     vw, vf = c.bRepBodies.item(0).volume, c.bRepBodies.item(1).volume
     c.bRepBodies.item(0).material = material(f"Stand-in wiring ({P('M_Wiring'):g} g)", P('M_Wiring') / vw)
     c.bRepBodies.item(1).material = material(f"Stand-in fasteners ({P('M_Fasteners'):g} g)", P('M_Fasteners') / vf); paint(c, 'yellow')
@@ -388,6 +389,19 @@ def stage_details_g():
     combine(c, npl, rod(c, 'z', 0, 0, 2 * R + .02, zz - 6, zz + 6), CUT); combine(c, npl, rod(c, 'z', 0, 0, 2 * R + .6, zz - 6, zz + 6), INTER)
     set_mat(c, 'Aluminium 6061', P('D_Al'), 'Aluminum'); paint(c, 'metal')
     log('details: 6 hatch screws, lidar window, arm plug, name plate')
+
+
+def stage_scoops_g():
+    """two air scoops on the sides (+Y and -Y) above the wings, open at the nose end: the intake for cooling air.
+    Each is a rounded fairing on the skin with a 12 mm mouth; the duct runs 18 mm into the fairing."""
+    R, t = P('BodyD') / 2, P('ShellT'); z0, z1 = 290, 336
+    occ, c = new_comp(G('Body'), 'AirScoop'); T['AirScoop'] = occ
+    b = rod(c, 'z', R - 4, 0, 22, z0, z1, name='Air scoop')
+    combine(c, b, envelope(c, 0.0), CUT)
+    combine(c, b, rod(c, 'z', R + 1.5, 0, 13, z1 - 18, z1 + 1), CUT)                                   # the mouth, facing forward in flight
+    n = try_fillet(c, b, 2.0, lambda e: e.boundingBox.minPoint.z < (z0 + .5) / 10)
+    place(G('Body'), occ, c, (90, 270)); set_mat(c, 'Molded glass/carbon skin', P('D_Shell')); paint(c, 'black')
+    log(f'air scoops: 2 side intakes with forward mouths (rounded edges: {n})')
 
 
 def stage_joints_g():
@@ -432,7 +446,7 @@ def stage_check_g():
 
 STAGES = [('parameters', None), ('component tree', stage_tree_g), ('body', stage_body_g), ('wings', stage_wings_g), ('pods, motors, props', stage_pods_g),
           ('fins', stage_fins_g), ('structure', stage_structure_g), ('electronics', stage_electronics_g), ('details', stage_details_g),
-          ('joints', stage_joints_g), ('weight and balance check', stage_check_g)]
+          ('air scoops', stage_scoops_g), ('joints', stage_joints_g), ('weight and balance check', stage_check_g)]
 
 
 def build_guardian(values=None):

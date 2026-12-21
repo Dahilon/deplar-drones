@@ -1,0 +1,2848 @@
+{
+ "drag": {
+  "source": "airflow simulation",
+  "cfd": {
+   "120.0": 0.008700702569031228,
+   "200.0": 0.00837966843761185
+  },
+  "at_120": 0.00988573769748279,
+  "rex": -0.0735973841525755,
+  "extra": 0.0011850351284515615
+ },
+ "cfd_check": [
+  {
+   "case": "v120_a0_h0",
+   "kmh": 120.0,
+   "deg": 0.0,
+   "cfd_drag_N": 5.92,
+   "model_drag_N": 6.73,
+   "cfd_lift_N": 1.4,
+   "model_lift_N": -0.0,
+   "cfd_cda": 0.0087,
+   "cfd_parts_cda": {
+    "body": 0.002,
+    "wings": 0.00184,
+    "pods": 0.00177,
+    "fins": 0.00309
+   },
+   "cfd_pitch_Nm": -0.14,
+   "model_pitch_Nm": 0.0,
+   "cfd_neutral_mm": 182
+  },
+  {
+   "case": "v120_a6_h0",
+   "kmh": 120.0,
+   "deg": 6.0,
+   "cfd_drag_N": 7.67,
+   "model_drag_N": 8.33,
+   "cfd_lift_N": 23.16,
+   "model_lift_N": 22.83,
+   "cfd_cda": 0.01128,
+   "cfd_parts_cda": {
+    "body": 0.00304,
+    "wings": 0.00187,
+    "pods": 0.00229,
+    "fins": 0.00408
+   },
+   "cfd_pitch_Nm": 0.224,
+   "model_pitch_Nm": 0.354,
+   "cfd_neutral_mm": 291
+  },
+  {
+   "case": "v200_a0_h0",
+   "kmh": 200.0,
+   "deg": 0.0,
+   "cfd_drag_N": 15.84,
+   "model_drag_N": 18.0,
+   "cfd_lift_N": 3.34,
+   "model_lift_N": -0.0,
+   "cfd_cda": 0.00838,
+   "cfd_parts_cda": {
+    "body": 0.00185,
+    "wings": 0.00169,
+    "pods": 0.00175,
+    "fins": 0.0031
+   },
+   "cfd_pitch_Nm": -0.348,
+   "model_pitch_Nm": 0.0,
+   "cfd_neutral_mm": 178
+  },
+  {
+   "case": "v200_a3_h0",
+   "kmh": 200.0,
+   "deg": 3.0,
+   "cfd_drag_N": 17.12,
+   "model_drag_N": 19.1,
+   "cfd_lift_N": 33.17,
+   "model_lift_N": 31.47,
+   "cfd_cda": 0.00906,
+   "cfd_parts_cda": {
+    "body": 0.0021,
+    "wings": 0.00172,
+    "pods": 0.0019,
+    "fins": 0.00334
+   },
+   "cfd_pitch_Nm": 0.363,
+   "model_pitch_Nm": 0.536,
+   "cfd_neutral_mm": 293
+  }
+ ],
+ "mass": {
+  "liion_g": 2158,
+  "lipo_g": 1978,
+  "table": {
+   "Fuselage": {
+    "grams": 216.0,
+    "z_mm": 287.8,
+    "count": 1,
+    "material": "Molded glass/carbon skin"
+   },
+   "HatchCover": {
+    "grams": 19.9,
+    "z_mm": 346.0,
+    "count": 1,
+    "material": "Molded glass/carbon skin"
+   },
+   "NoseCone": {
+    "grams": 77.5,
+    "z_mm": 540.1,
+    "count": 1,
+    "material": "Molded glass skin (radio-clear nose)"
+   },
+   "Wing": {
+    "grams": 129.8,
+    "z_mm": 270.9,
+    "count": 4,
+    "material": "Foam-core wing, glass/carbon skin"
+   },
+   "Spar": {
+    "grams": 35.5,
+    "z_mm": 288.0,
+    "count": 4,
+    "material": "Carbon tube"
+   },
+   "Pod": {
+    "grams": 80.3,
+    "z_mm": 274.5,
+    "count": 4,
+    "material": "Foam-core pod, glass skin"
+   },
+   "Fin": {
+    "grams": 86.7,
+    "z_mm": 106.9,
+    "count": 4,
+    "material": "Foam-core fin, glass skin"
+   },
+   "FinFoot": {
+    "grams": 28.5,
+    "z_mm": 16.6,
+    "count": 4,
+    "material": "TPU 95A"
+   },
+   "MotorMount": {
+    "grams": 22.4,
+    "z_mm": 177.0,
+    "count": 4,
+    "material": "Aluminium 6061"
+   },
+   "Motor": {
+    "grams": 202.8,
+    "z_mm": 158.3,
+    "count": 4,
+    "material": "Stand-in motor F90 (50.7 g)"
+   },
+   "Prop": {
+    "grams": 22.0,
+    "z_mm": 135.1,
+    "count": 4,
+    "material": "Stand-in prop T6143 (5.5 g)"
+   },
+   "MotorTrim": {
+    "grams": 0.8,
+    "z_mm": 155.2,
+    "count": 4,
+    "material": "Stand-in trim (0.2 g)"
+   },
+   "PropNut": {
+    "grams": 0.8,
+    "z_mm": 128.5,
+    "count": 4,
+    "material": "Stand-in nut (0.2 g)"
+   },
+   "Bulkheads": {
+    "grams": 88.5,
+    "z_mm": 215.3,
+    "count": 1,
+    "material": "Carbon/foam bulkheads"
+   },
+   "BatteryLiIon": {
+    "grams": 880.0,
+    "z_mm": 290.0,
+    "count": 1,
+    "material": "Stand-in Li-ion 6S2P (880 g)"
+   },
+   "BatteryStraps": {
+    "grams": 12.3,
+    "z_mm": 291.5,
+    "count": 1,
+    "material": "Nylon strap"
+   },
+   "ESC": {
+    "grams": 25.0,
+    "z_mm": 375.5,
+    "count": 1,
+    "material": "Stand-in ESC (25 g)"
+   },
+   "FlightController": {
+    "grams": 12.0,
+    "z_mm": 386.5,
+    "count": 1,
+    "material": "Stand-in FlightController (12 g)"
+   },
+   "Receiver": {
+    "grams": 6.0,
+    "z_mm": 403.0,
+    "count": 1,
+    "material": "Stand-in Receiver (6 g)"
+   },
+   "RemoteID": {
+    "grams": 5.0,
+    "z_mm": 381.0,
+    "count": 1,
+    "material": "Stand-in RemoteID (5 g)"
+   },
+   "AirspeedSensor": {
+    "grams": 8.0,
+    "z_mm": 416.0,
+    "count": 1,
+    "material": "Stand-in AirspeedSensor (8 g)"
+   },
+   "GPS": {
+    "grams": 12.0,
+    "z_mm": 456.0,
+    "count": 1,
+    "material": "Stand-in GPS (12 g)"
+   },
+   "VideoLink": {
+    "grams": 23.0,
+    "z_mm": 511.0,
+    "count": 1,
+    "material": "Stand-in VideoLink (23 g)"
+   },
+   "Lidar": {
+    "grams": 5.0,
+    "z_mm": 84.0,
+    "count": 1,
+    "material": "Stand-in Lidar (5 g)"
+   },
+   "Camera": {
+    "grams": 12.0,
+    "z_mm": 603.0,
+    "count": 1,
+    "material": "Stand-in camera head (12 g)"
+   },
+   "CameraGlass": {
+    "grams": 0.2,
+    "z_mm": 603.0,
+    "count": 1,
+    "material": "Glass"
+   },
+   "CameraBracket": {
+    "grams": 6.4,
+    "z_mm": 598.2,
+    "count": 1,
+    "material": "Aluminium 6061"
+   },
+   "PitotTube": {
+    "grams": 3.0,
+    "z_mm": 545.6,
+    "count": 1,
+    "material": "Stand-in pitot (3 g)"
+   },
+   "Antennas": {
+    "grams": 3.0,
+    "z_mm": 111.0,
+    "count": 1,
+    "material": "Stand-in antennas (3 g)"
+   },
+   "WiringAllowance": {
+    "grams": 125.0,
+    "z_mm": 382.1,
+    "count": 1,
+    "material": "Stand-in wiring (95 g)"
+   },
+   "NavLight": {
+    "grams": 6.0,
+    "z_mm": 396.9,
+    "count": 4,
+    "material": "Stand-in nav light (1.5 g)"
+   },
+   "HatchScrews": {
+    "grams": 1.7,
+    "z_mm": 346.0,
+    "count": 1,
+    "material": "Stainless steel"
+   },
+   "LidarWindow": {
+    "grams": 0.2,
+    "z_mm": 70.9,
+    "count": 1,
+    "material": "Polycarbonate"
+   },
+   "ArmPlug": {
+    "grams": 0.6,
+    "z_mm": 300.0,
+    "count": 1,
+    "material": "Nylon"
+   },
+   "NamePlate": {
+    "grams": 0.4,
+    "z_mm": 425.0,
+    "count": 1,
+    "material": "Aluminium 6061"
+   }
+  }
+ },
+ "performance": [
+  {
+   "pack": "liion",
+   "h": 0,
+   "dT": 0,
+   "cold": false,
+   "kg": 2.158,
+   "cg_mm": 282.0,
+   "neutral_mm": 295.4,
+   "margin_mm": -13.4,
+   "tw": 2.51,
+   "tw_limit": "propeller",
+   "hover_W": 501,
+   "hover_min": 22.0,
+   "top": {
+    "kmh": 170,
+    "amps": 69,
+    "limit": "propeller",
+    "deg": 2.7
+   },
+   "wingborne_kmh": 80,
+   "best_endurance": {
+    "kmh": 65,
+    "W": 216,
+    "min": 49.3
+   },
+   "best_range": {
+    "kmh": 75,
+    "W": 237,
+    "km": 55.0
+   },
+   "at_80": {
+    "W": 254,
+    "deg": 11.4,
+    "min": 42.1,
+    "km": 54.8
+   },
+   "at_100": {
+    "W": 360,
+    "deg": 7.5,
+    "min": 30.0,
+    "km": 48.3
+   },
+   "at_120": {
+    "W": 527,
+    "deg": 5.3,
+    "min": 20.8,
+    "km": 39.6
+   },
+   "at_150": {
+    "W": 910,
+    "deg": 3.4,
+    "min": 12.5,
+    "km": 28.7
+   },
+   "at_180": null,
+   "curve": [
+    {
+     "kmh": 40,
+     "W": 364,
+     "deg": 50.7
+    },
+    {
+     "kmh": 45,
+     "W": 353,
+     "deg": 45.4
+    },
+    {
+     "kmh": 50,
+     "W": 349,
+     "deg": 40.7
+    },
+    {
+     "kmh": 55,
+     "W": 349,
+     "deg": 36.4
+    },
+    {
+     "kmh": 60,
+     "W": 350,
+     "deg": 32.1
+    },
+    {
+     "kmh": 65,
+     "W": 216,
+     "deg": 17.0
+    },
+    {
+     "kmh": 70,
+     "W": 225,
+     "deg": 14.7
+    },
+    {
+     "kmh": 75,
+     "W": 237,
+     "deg": 12.9
+    },
+    {
+     "kmh": 80,
+     "W": 254,
+     "deg": 11.4
+    },
+    {
+     "kmh": 85,
+     "W": 274,
+     "deg": 10.2
+    },
+    {
+     "kmh": 90,
+     "W": 298,
+     "deg": 9.1
+    },
+    {
+     "kmh": 95,
+     "W": 325,
+     "deg": 8.2
+    },
+    {
+     "kmh": 100,
+     "W": 360,
+     "deg": 7.5
+    },
+    {
+     "kmh": 105,
+     "W": 396,
+     "deg": 6.8
+    },
+    {
+     "kmh": 110,
+     "W": 436,
+     "deg": 6.2
+    },
+    {
+     "kmh": 115,
+     "W": 479,
+     "deg": 5.7
+    },
+    {
+     "kmh": 120,
+     "W": 527,
+     "deg": 5.3
+    },
+    {
+     "kmh": 125,
+     "W": 578,
+     "deg": 4.9
+    },
+    {
+     "kmh": 130,
+     "W": 635,
+     "deg": 4.5
+    },
+    {
+     "kmh": 135,
+     "W": 697,
+     "deg": 4.2
+    },
+    {
+     "kmh": 140,
+     "W": 763,
+     "deg": 3.9
+    },
+    {
+     "kmh": 145,
+     "W": 833,
+     "deg": 3.6
+    },
+    {
+     "kmh": 150,
+     "W": 910,
+     "deg": 3.4
+    },
+    {
+     "kmh": 155,
+     "W": 993,
+     "deg": 3.2
+    },
+    {
+     "kmh": 160,
+     "W": 1080,
+     "deg": 3.0
+    },
+    {
+     "kmh": 165,
+     "W": 1173,
+     "deg": 2.8
+    },
+    {
+     "kmh": 170,
+     "W": 1276,
+     "deg": 2.7
+    }
+   ]
+  },
+  {
+   "pack": "liion",
+   "h": 2500,
+   "dT": 0,
+   "cold": false,
+   "kg": 2.158,
+   "cg_mm": 282.0,
+   "neutral_mm": 295.0,
+   "margin_mm": -13.0,
+   "tw": 2.24,
+   "tw_limit": "propeller",
+   "hover_W": 572,
+   "hover_min": 19.3,
+   "top": {
+    "kmh": 180,
+    "amps": 59,
+    "limit": "propeller",
+    "deg": 3.0
+   },
+   "wingborne_kmh": 90,
+   "best_endurance": {
+    "kmh": 70,
+    "W": 239,
+    "min": 44.3
+   },
+   "best_range": {
+    "kmh": 85,
+    "W": 264,
+    "km": 55.6
+   },
+   "at_80": {
+    "W": 251,
+    "deg": 14.4,
+    "min": 42.3,
+    "km": 55.0
+   },
+   "at_100": {
+    "W": 324,
+    "deg": 9.4,
+    "min": 33.0,
+    "km": 53.3
+   },
+   "at_120": {
+    "W": 451,
+    "deg": 6.7,
+    "min": 24.0,
+    "km": 45.9
+   },
+   "at_150": {
+    "W": 742,
+    "deg": 4.3,
+    "min": 15.0,
+    "km": 34.9
+   },
+   "at_180": {
+    "W": 1189,
+    "deg": 3.0,
+    "min": 9.7,
+    "km": 26.1
+   },
+   "curve": [
+    {
+     "kmh": 40,
+     "W": 413,
+     "deg": 55.4
+    },
+    {
+     "kmh": 45,
+     "W": 400,
+     "deg": 50.4
+    },
+    {
+     "kmh": 50,
+     "W": 390,
+     "deg": 45.8
+    },
+    {
+     "kmh": 55,
+     "W": 385,
+     "deg": 41.6
+    },
+    {
+     "kmh": 60,
+     "W": 383,
+     "deg": 37.7
+    },
+    {
+     "kmh": 65,
+     "W": 384,
+     "deg": 34.0
+    },
+    {
+     "kmh": 70,
+     "W": 239,
+     "deg": 19.1
+    },
+    {
+     "kmh": 75,
+     "W": 242,
+     "deg": 16.3
+    },
+    {
+     "kmh": 80,
+     "W": 251,
+     "deg": 14.4
+    },
+    {
+     "kmh": 85,
+     "W": 264,
+     "deg": 12.8
+    },
+    {
+     "kmh": 90,
+     "W": 280,
+     "deg": 11.5
+    },
+    {
+     "kmh": 95,
+     "W": 301,
+     "deg": 10.4
+    },
+    {
+     "kmh": 100,
+     "W": 324,
+     "deg": 9.4
+    },
+    {
+     "kmh": 105,
+     "W": 353,
+     "deg": 8.6
+    },
+    {
+     "kmh": 110,
+     "W": 383,
+     "deg": 7.9
+    },
+    {
+     "kmh": 115,
+     "W": 415,
+     "deg": 7.2
+    },
+    {
+     "kmh": 120,
+     "W": 451,
+     "deg": 6.7
+    },
+    {
+     "kmh": 125,
+     "W": 490,
+     "deg": 6.2
+    },
+    {
+     "kmh": 130,
+     "W": 532,
+     "deg": 5.7
+    },
+    {
+     "kmh": 135,
+     "W": 579,
+     "deg": 5.3
+    },
+    {
+     "kmh": 140,
+     "W": 629,
+     "deg": 4.9
+    },
+    {
+     "kmh": 145,
+     "W": 684,
+     "deg": 4.6
+    },
+    {
+     "kmh": 150,
+     "W": 742,
+     "deg": 4.3
+    },
+    {
+     "kmh": 155,
+     "W": 806,
+     "deg": 4.1
+    },
+    {
+     "kmh": 160,
+     "W": 872,
+     "deg": 3.8
+    },
+    {
+     "kmh": 165,
+     "W": 943,
+     "deg": 3.6
+    },
+    {
+     "kmh": 170,
+     "W": 1019,
+     "deg": 3.4
+    },
+    {
+     "kmh": 175,
+     "W": 1102,
+     "deg": 3.2
+    },
+    {
+     "kmh": 180,
+     "W": 1189,
+     "deg": 3.0
+    }
+   ]
+  },
+  {
+   "pack": "liion",
+   "h": 3500,
+   "dT": 20,
+   "cold": false,
+   "kg": 2.158,
+   "cg_mm": 282.0,
+   "neutral_mm": 294.6,
+   "margin_mm": -12.6,
+   "tw": 2.05,
+   "tw_limit": "propeller",
+   "hover_W": 615,
+   "hover_min": 17.9,
+   "top": {
+    "kmh": 185,
+    "amps": 53,
+    "limit": "propeller",
+    "deg": 3.4
+   },
+   "wingborne_kmh": 100,
+   "best_endurance": {
+    "kmh": 80,
+    "W": 257,
+    "min": 41.1
+   },
+   "best_range": {
+    "kmh": 90,
+    "W": 276,
+    "km": 56.1
+   },
+   "at_80": {
+    "W": 257,
+    "deg": 17.0,
+    "min": 41.1,
+    "km": 53.5
+   },
+   "at_100": {
+    "W": 311,
+    "deg": 11.1,
+    "min": 34.2,
+    "km": 55.3
+   },
+   "at_120": {
+    "W": 412,
+    "deg": 7.9,
+    "min": 26.0,
+    "km": 50.1
+   },
+   "at_150": {
+    "W": 652,
+    "deg": 5.1,
+    "min": 16.8,
+    "km": 39.6
+   },
+   "at_180": {
+    "W": 1021,
+    "deg": 3.6,
+    "min": 11.1,
+    "km": 30.3
+   },
+   "curve": [
+    {
+     "kmh": 40,
+     "W": 463,
+     "deg": 58.5
+    },
+    {
+     "kmh": 45,
+     "W": 440,
+     "deg": 53.7
+    },
+    {
+     "kmh": 50,
+     "W": 424,
+     "deg": 49.2
+    },
+    {
+     "kmh": 55,
+     "W": 417,
+     "deg": 45.1
+    },
+    {
+     "kmh": 60,
+     "W": 412,
+     "deg": 41.3
+    },
+    {
+     "kmh": 65,
+     "W": 413,
+     "deg": 37.8
+    },
+    {
+     "kmh": 70,
+     "W": 415,
+     "deg": 34.4
+    },
+    {
+     "kmh": 75,
+     "W": 260,
+     "deg": 20.2
+    },
+    {
+     "kmh": 80,
+     "W": 257,
+     "deg": 17.0
+    },
+    {
+     "kmh": 85,
+     "W": 266,
+     "deg": 15.1
+    },
+    {
+     "kmh": 90,
+     "W": 276,
+     "deg": 13.5
+    },
+    {
+     "kmh": 95,
+     "W": 292,
+     "deg": 12.2
+    },
+    {
+     "kmh": 100,
+     "W": 311,
+     "deg": 11.1
+    },
+    {
+     "kmh": 105,
+     "W": 333,
+     "deg": 10.1
+    },
+    {
+     "kmh": 110,
+     "W": 357,
+     "deg": 9.3
+    },
+    {
+     "kmh": 115,
+     "W": 383,
+     "deg": 8.5
+    },
+    {
+     "kmh": 120,
+     "W": 412,
+     "deg": 7.9
+    },
+    {
+     "kmh": 125,
+     "W": 444,
+     "deg": 7.3
+    },
+    {
+     "kmh": 130,
+     "W": 478,
+     "deg": 6.7
+    },
+    {
+     "kmh": 135,
+     "W": 518,
+     "deg": 6.3
+    },
+    {
+     "kmh": 140,
+     "W": 561,
+     "deg": 5.9
+    },
+    {
+     "kmh": 145,
+     "W": 605,
+     "deg": 5.5
+    },
+    {
+     "kmh": 150,
+     "W": 652,
+     "deg": 5.1
+    },
+    {
+     "kmh": 155,
+     "W": 704,
+     "deg": 4.8
+    },
+    {
+     "kmh": 160,
+     "W": 758,
+     "deg": 4.5
+    },
+    {
+     "kmh": 165,
+     "W": 819,
+     "deg": 4.3
+    },
+    {
+     "kmh": 170,
+     "W": 880,
+     "deg": 4.0
+    },
+    {
+     "kmh": 175,
+     "W": 948,
+     "deg": 3.8
+    },
+    {
+     "kmh": 180,
+     "W": 1021,
+     "deg": 3.6
+    },
+    {
+     "kmh": 185,
+     "W": 1099,
+     "deg": 3.4
+    }
+   ]
+  },
+  {
+   "pack": "lipo",
+   "h": 0,
+   "dT": 0,
+   "cold": false,
+   "kg": 1.978,
+   "cg_mm": 284.5,
+   "neutral_mm": 295.4,
+   "margin_mm": -10.9,
+   "tw": 3.61,
+   "tw_limit": "propeller",
+   "hover_W": 441,
+   "hover_min": 10.9,
+   "top": {
+    "kmh": 190,
+    "amps": 84,
+    "limit": "propeller",
+    "deg": 2.0
+   },
+   "wingborne_kmh": 75,
+   "best_endurance": {
+    "kmh": 60,
+    "W": 194,
+    "min": 23.0
+   },
+   "best_range": {
+    "kmh": 70,
+    "W": 208,
+    "km": 24.0
+   },
+   "at_80": {
+    "W": 240,
+    "deg": 10.5,
+    "min": 18.8,
+    "km": 23.8
+   },
+   "at_100": {
+    "W": 347,
+    "deg": 6.9,
+    "min": 13.3,
+    "km": 20.5
+   },
+   "at_120": {
+    "W": 515,
+    "deg": 4.8,
+    "min": 9.3,
+    "km": 16.6
+   },
+   "at_150": {
+    "W": 902,
+    "deg": 3.1,
+    "min": 5.7,
+    "km": 11.9
+   },
+   "at_180": {
+    "W": 1495,
+    "deg": 2.2,
+    "min": 3.9,
+    "km": 8.6
+   },
+   "curve": [
+    {
+     "kmh": 40,
+     "W": 319,
+     "deg": 48.9
+    },
+    {
+     "kmh": 45,
+     "W": 312,
+     "deg": 43.6
+    },
+    {
+     "kmh": 50,
+     "W": 310,
+     "deg": 38.9
+    },
+    {
+     "kmh": 55,
+     "W": 311,
+     "deg": 34.5
+    },
+    {
+     "kmh": 60,
+     "W": 194,
+     "deg": 18.6
+    },
+    {
+     "kmh": 65,
+     "W": 198,
+     "deg": 15.6
+    },
+    {
+     "kmh": 70,
+     "W": 208,
+     "deg": 13.5
+    },
+    {
+     "kmh": 75,
+     "W": 223,
+     "deg": 11.9
+    },
+    {
+     "kmh": 80,
+     "W": 240,
+     "deg": 10.5
+    },
+    {
+     "kmh": 85,
+     "W": 262,
+     "deg": 9.4
+    },
+    {
+     "kmh": 90,
+     "W": 286,
+     "deg": 8.4
+    },
+    {
+     "kmh": 95,
+     "W": 314,
+     "deg": 7.6
+    },
+    {
+     "kmh": 100,
+     "W": 347,
+     "deg": 6.9
+    },
+    {
+     "kmh": 105,
+     "W": 386,
+     "deg": 6.3
+    },
+    {
+     "kmh": 110,
+     "W": 426,
+     "deg": 5.7
+    },
+    {
+     "kmh": 115,
+     "W": 471,
+     "deg": 5.3
+    },
+    {
+     "kmh": 120,
+     "W": 515,
+     "deg": 4.8
+    },
+    {
+     "kmh": 125,
+     "W": 568,
+     "deg": 4.5
+    },
+    {
+     "kmh": 130,
+     "W": 625,
+     "deg": 4.1
+    },
+    {
+     "kmh": 135,
+     "W": 690,
+     "deg": 3.9
+    },
+    {
+     "kmh": 140,
+     "W": 755,
+     "deg": 3.6
+    },
+    {
+     "kmh": 145,
+     "W": 828,
+     "deg": 3.4
+    },
+    {
+     "kmh": 150,
+     "W": 902,
+     "deg": 3.1
+    },
+    {
+     "kmh": 155,
+     "W": 984,
+     "deg": 2.9
+    },
+    {
+     "kmh": 160,
+     "W": 1074,
+     "deg": 2.8
+    },
+    {
+     "kmh": 165,
+     "W": 1166,
+     "deg": 2.6
+    },
+    {
+     "kmh": 170,
+     "W": 1269,
+     "deg": 2.5
+    },
+    {
+     "kmh": 175,
+     "W": 1377,
+     "deg": 2.3
+    },
+    {
+     "kmh": 180,
+     "W": 1495,
+     "deg": 2.2
+    },
+    {
+     "kmh": 185,
+     "W": 1622,
+     "deg": 2.1
+    },
+    {
+     "kmh": 190,
+     "W": 1759,
+     "deg": 2.0
+    }
+   ]
+  },
+  {
+   "pack": "lipo",
+   "h": 2500,
+   "dT": 0,
+   "cold": false,
+   "kg": 1.978,
+   "cg_mm": 284.5,
+   "neutral_mm": 295.0,
+   "margin_mm": -10.5,
+   "tw": 3.17,
+   "tw_limit": "propeller",
+   "hover_W": 501,
+   "hover_min": 9.6,
+   "top": {
+    "kmh": 195,
+    "amps": 74,
+    "limit": "propeller",
+    "deg": 2.4
+   },
+   "wingborne_kmh": 85,
+   "best_endurance": {
+    "kmh": 70,
+    "W": 215,
+    "min": 20.6
+   },
+   "best_range": {
+    "kmh": 80,
+    "W": 232,
+    "km": 24.2
+   },
+   "at_80": {
+    "W": 232,
+    "deg": 13.2,
+    "min": 19.2,
+    "km": 24.2
+   },
+   "at_100": {
+    "W": 311,
+    "deg": 8.7,
+    "min": 14.6,
+    "km": 22.6
+   },
+   "at_120": {
+    "W": 437,
+    "deg": 6.1,
+    "min": 10.6,
+    "km": 19.3
+   },
+   "at_150": {
+    "W": 734,
+    "deg": 4.0,
+    "min": 6.7,
+    "km": 14.4
+   },
+   "at_180": {
+    "W": 1182,
+    "deg": 2.8,
+    "min": 4.6,
+    "km": 10.7
+   },
+   "curve": [
+    {
+     "kmh": 40,
+     "W": 364,
+     "deg": 53.8
+    },
+    {
+     "kmh": 45,
+     "W": 351,
+     "deg": 48.7
+    },
+    {
+     "kmh": 50,
+     "W": 344,
+     "deg": 44.0
+    },
+    {
+     "kmh": 55,
+     "W": 341,
+     "deg": 39.8
+    },
+    {
+     "kmh": 60,
+     "W": 342,
+     "deg": 35.9
+    },
+    {
+     "kmh": 65,
+     "W": 241,
+     "deg": 24.1
+    },
+    {
+     "kmh": 70,
+     "W": 215,
+     "deg": 17.2
+    },
+    {
+     "kmh": 75,
+     "W": 222,
+     "deg": 15.0
+    },
+    {
+     "kmh": 80,
+     "W": 232,
+     "deg": 13.2
+    },
+    {
+     "kmh": 85,
+     "W": 247,
+     "deg": 11.8
+    },
+    {
+     "kmh": 90,
+     "W": 265,
+     "deg": 10.6
+    },
+    {
+     "kmh": 95,
+     "W": 286,
+     "deg": 9.6
+    },
+    {
+     "kmh": 100,
+     "W": 311,
+     "deg": 8.7
+    },
+    {
+     "kmh": 105,
+     "W": 339,
+     "deg": 7.9
+    },
+    {
+     "kmh": 110,
+     "W": 369,
+     "deg": 7.2
+    },
+    {
+     "kmh": 115,
+     "W": 404,
+     "deg": 6.7
+    },
+    {
+     "kmh": 120,
+     "W": 437,
+     "deg": 6.1
+    },
+    {
+     "kmh": 125,
+     "W": 478,
+     "deg": 5.7
+    },
+    {
+     "kmh": 130,
+     "W": 522,
+     "deg": 5.3
+    },
+    {
+     "kmh": 135,
+     "W": 570,
+     "deg": 4.9
+    },
+    {
+     "kmh": 140,
+     "W": 621,
+     "deg": 4.6
+    },
+    {
+     "kmh": 145,
+     "W": 676,
+     "deg": 4.3
+    },
+    {
+     "kmh": 150,
+     "W": 734,
+     "deg": 4.0
+    },
+    {
+     "kmh": 155,
+     "W": 795,
+     "deg": 3.7
+    },
+    {
+     "kmh": 160,
+     "W": 863,
+     "deg": 3.5
+    },
+    {
+     "kmh": 165,
+     "W": 934,
+     "deg": 3.3
+    },
+    {
+     "kmh": 170,
+     "W": 1010,
+     "deg": 3.1
+    },
+    {
+     "kmh": 175,
+     "W": 1091,
+     "deg": 2.9
+    },
+    {
+     "kmh": 180,
+     "W": 1182,
+     "deg": 2.8
+    },
+    {
+     "kmh": 185,
+     "W": 1276,
+     "deg": 2.6
+    },
+    {
+     "kmh": 190,
+     "W": 1379,
+     "deg": 2.5
+    },
+    {
+     "kmh": 195,
+     "W": 1491,
+     "deg": 2.4
+    }
+   ]
+  },
+  {
+   "pack": "lipo",
+   "h": 3500,
+   "dT": 20,
+   "cold": false,
+   "kg": 1.978,
+   "cg_mm": 284.5,
+   "neutral_mm": 294.6,
+   "margin_mm": -10.1,
+   "tw": 2.87,
+   "tw_limit": "propeller",
+   "hover_W": 544,
+   "hover_min": 8.8,
+   "top": {
+    "kmh": 200,
+    "amps": 66,
+    "limit": "propeller",
+    "deg": 2.7
+   },
+   "wingborne_kmh": 95,
+   "best_endurance": {
+    "kmh": 75,
+    "W": 231,
+    "min": 19.1
+   },
+   "best_range": {
+    "kmh": 90,
+    "W": 259,
+    "km": 24.2
+   },
+   "at_80": {
+    "W": 236,
+    "deg": 15.6,
+    "min": 18.7,
+    "km": 23.6
+   },
+   "at_100": {
+    "W": 294,
+    "deg": 10.2,
+    "min": 15.2,
+    "km": 23.7
+   },
+   "at_120": {
+    "W": 397,
+    "deg": 7.2,
+    "min": 11.5,
+    "km": 21.0
+   },
+   "at_150": {
+    "W": 641,
+    "deg": 4.7,
+    "min": 7.5,
+    "km": 16.3
+   },
+   "at_180": {
+    "W": 1011,
+    "deg": 3.3,
+    "min": 5.1,
+    "km": 12.4
+   },
+   "curve": [
+    {
+     "kmh": 40,
+     "W": 400,
+     "deg": 57.0
+    },
+    {
+     "kmh": 45,
+     "W": 385,
+     "deg": 52.1
+    },
+    {
+     "kmh": 50,
+     "W": 373,
+     "deg": 47.5
+    },
+    {
+     "kmh": 55,
+     "W": 366,
+     "deg": 43.3
+    },
+    {
+     "kmh": 60,
+     "W": 364,
+     "deg": 39.5
+    },
+    {
+     "kmh": 65,
+     "W": 364,
+     "deg": 35.9
+    },
+    {
+     "kmh": 70,
+     "W": 367,
+     "deg": 32.3
+    },
+    {
+     "kmh": 75,
+     "W": 231,
+     "deg": 17.9
+    },
+    {
+     "kmh": 80,
+     "W": 236,
+     "deg": 15.6
+    },
+    {
+     "kmh": 85,
+     "W": 245,
+     "deg": 13.9
+    },
+    {
+     "kmh": 90,
+     "W": 259,
+     "deg": 12.5
+    },
+    {
+     "kmh": 95,
+     "W": 275,
+     "deg": 11.3
+    },
+    {
+     "kmh": 100,
+     "W": 294,
+     "deg": 10.2
+    },
+    {
+     "kmh": 105,
+     "W": 317,
+     "deg": 9.3
+    },
+    {
+     "kmh": 110,
+     "W": 342,
+     "deg": 8.5
+    },
+    {
+     "kmh": 115,
+     "W": 370,
+     "deg": 7.9
+    },
+    {
+     "kmh": 120,
+     "W": 397,
+     "deg": 7.2
+    },
+    {
+     "kmh": 125,
+     "W": 430,
+     "deg": 6.7
+    },
+    {
+     "kmh": 130,
+     "W": 466,
+     "deg": 6.2
+    },
+    {
+     "kmh": 135,
+     "W": 506,
+     "deg": 5.8
+    },
+    {
+     "kmh": 140,
+     "W": 548,
+     "deg": 5.4
+    },
+    {
+     "kmh": 145,
+     "W": 592,
+     "deg": 5.0
+    },
+    {
+     "kmh": 150,
+     "W": 641,
+     "deg": 4.7
+    },
+    {
+     "kmh": 155,
+     "W": 693,
+     "deg": 4.4
+    },
+    {
+     "kmh": 160,
+     "W": 750,
+     "deg": 4.2
+    },
+    {
+     "kmh": 165,
+     "W": 807,
+     "deg": 3.9
+    },
+    {
+     "kmh": 170,
+     "W": 871,
+     "deg": 3.7
+    },
+    {
+     "kmh": 175,
+     "W": 938,
+     "deg": 3.5
+    },
+    {
+     "kmh": 180,
+     "W": 1011,
+     "deg": 3.3
+    },
+    {
+     "kmh": 185,
+     "W": 1089,
+     "deg": 3.1
+    },
+    {
+     "kmh": 190,
+     "W": 1174,
+     "deg": 3.0
+    },
+    {
+     "kmh": 195,
+     "W": 1262,
+     "deg": 2.8
+    },
+    {
+     "kmh": 200,
+     "W": 1368,
+     "deg": 2.7
+    }
+   ]
+  }
+ ],
+ "cold_hot": [
+  {
+   "pack": "liion",
+   "h": 0,
+   "dT": -20,
+   "cold": true,
+   "kg": 2.158,
+   "cg_mm": 282.0,
+   "neutral_mm": 295.6,
+   "margin_mm": -13.6,
+   "tw": 2.07,
+   "tw_limit": "propeller",
+   "hover_W": 483,
+   "hover_min": 20.5,
+   "top": {
+    "kmh": 185,
+    "amps": 80,
+    "limit": "propeller",
+    "deg": 2.1
+   },
+   "wingborne_kmh": 75,
+   "best_endurance": {
+    "kmh": 60,
+    "W": 209,
+    "min": 45.7
+   },
+   "best_range": {
+    "kmh": 75,
+    "W": 238,
+    "km": 49.1
+   },
+   "at_80": {
+    "W": 258,
+    "deg": 10.7,
+    "min": 37.2,
+    "km": 48.3
+   },
+   "at_100": {
+    "W": 373,
+    "deg": 7.0,
+    "min": 26.1,
+    "km": 41.8
+   },
+   "at_120": {
+    "W": 553,
+    "deg": 4.9,
+    "min": 17.9,
+    "km": 33.8
+   },
+   "at_150": {
+    "W": 971,
+    "deg": 3.2,
+    "min": 10.6,
+    "km": 24.1
+   },
+   "at_180": {
+    "W": 1612,
+    "deg": 2.2,
+    "min": 6.8,
+    "km": 17.4
+   },
+   "curve": [
+    {
+     "kmh": 40,
+     "W": 350,
+     "deg": 49.2
+    },
+    {
+     "kmh": 45,
+     "W": 341,
+     "deg": 43.9
+    },
+    {
+     "kmh": 50,
+     "W": 339,
+     "deg": 39.2
+    },
+    {
+     "kmh": 55,
+     "W": 340,
+     "deg": 34.8
+    },
+    {
+     "kmh": 60,
+     "W": 209,
+     "deg": 18.9
+    },
+    {
+     "kmh": 65,
+     "W": 213,
+     "deg": 15.8
+    },
+    {
+     "kmh": 70,
+     "W": 223,
+     "deg": 13.7
+    },
+    {
+     "kmh": 75,
+     "W": 238,
+     "deg": 12.0
+    },
+    {
+     "kmh": 80,
+     "W": 258,
+     "deg": 10.7
+    },
+    {
+     "kmh": 85,
+     "W": 280,
+     "deg": 9.5
+    },
+    {
+     "kmh": 90,
+     "W": 306,
+     "deg": 8.5
+    },
+    {
+     "kmh": 95,
+     "W": 337,
+     "deg": 7.7
+    },
+    {
+     "kmh": 100,
+     "W": 373,
+     "deg": 7.0
+    },
+    {
+     "kmh": 105,
+     "W": 414,
+     "deg": 6.4
+    },
+    {
+     "kmh": 110,
+     "W": 456,
+     "deg": 5.8
+    },
+    {
+     "kmh": 115,
+     "W": 502,
+     "deg": 5.3
+    },
+    {
+     "kmh": 120,
+     "W": 553,
+     "deg": 4.9
+    },
+    {
+     "kmh": 125,
+     "W": 608,
+     "deg": 4.5
+    },
+    {
+     "kmh": 130,
+     "W": 672,
+     "deg": 4.2
+    },
+    {
+     "kmh": 135,
+     "W": 739,
+     "deg": 3.9
+    },
+    {
+     "kmh": 140,
+     "W": 810,
+     "deg": 3.6
+    },
+    {
+     "kmh": 145,
+     "W": 888,
+     "deg": 3.4
+    },
+    {
+     "kmh": 150,
+     "W": 971,
+     "deg": 3.2
+    },
+    {
+     "kmh": 155,
+     "W": 1060,
+     "deg": 3.0
+    },
+    {
+     "kmh": 160,
+     "W": 1154,
+     "deg": 2.8
+    },
+    {
+     "kmh": 165,
+     "W": 1254,
+     "deg": 2.6
+    },
+    {
+     "kmh": 170,
+     "W": 1366,
+     "deg": 2.5
+    },
+    {
+     "kmh": 175,
+     "W": 1487,
+     "deg": 2.4
+    },
+    {
+     "kmh": 180,
+     "W": 1612,
+     "deg": 2.2
+    },
+    {
+     "kmh": 185,
+     "W": 1751,
+     "deg": 2.1
+    }
+   ]
+  },
+  {
+   "pack": "liion",
+   "h": 0,
+   "dT": 25,
+   "cold": false,
+   "kg": 2.158,
+   "cg_mm": 282.0,
+   "neutral_mm": 295.3,
+   "margin_mm": -13.3,
+   "tw": 2.42,
+   "tw_limit": "propeller",
+   "hover_W": 520,
+   "hover_min": 21.2,
+   "top": {
+    "kmh": 175,
+    "amps": 65,
+    "limit": "propeller",
+    "deg": 2.7
+   },
+   "wingborne_kmh": 85,
+   "best_endurance": {
+    "kmh": 65,
+    "W": 224,
+    "min": 47.5
+   },
+   "best_range": {
+    "kmh": 80,
+    "W": 251,
+    "km": 55.3
+   },
+   "at_80": {
+    "W": 251,
+    "deg": 12.3,
+    "min": 42.5,
+    "km": 55.3
+   },
+   "at_100": {
+    "W": 346,
+    "deg": 8.1,
+    "min": 31.1,
+    "km": 50.2
+   },
+   "at_120": {
+    "W": 497,
+    "deg": 5.7,
+    "min": 21.9,
+    "km": 41.9
+   },
+   "at_150": {
+    "W": 848,
+    "deg": 3.7,
+    "min": 13.3,
+    "km": 30.7
+   },
+   "at_180": null,
+   "curve": [
+    {
+     "kmh": 40,
+     "W": 379,
+     "deg": 52.3
+    },
+    {
+     "kmh": 45,
+     "W": 367,
+     "deg": 47.1
+    },
+    {
+     "kmh": 50,
+     "W": 360,
+     "deg": 42.4
+    },
+    {
+     "kmh": 55,
+     "W": 360,
+     "deg": 38.2
+    },
+    {
+     "kmh": 60,
+     "W": 362,
+     "deg": 34.2
+    },
+    {
+     "kmh": 65,
+     "W": 224,
+     "deg": 18.8
+    },
+    {
+     "kmh": 70,
+     "W": 227,
+     "deg": 15.9
+    },
+    {
+     "kmh": 75,
+     "W": 237,
+     "deg": 13.9
+    },
+    {
+     "kmh": 80,
+     "W": 251,
+     "deg": 12.3
+    },
+    {
+     "kmh": 85,
+     "W": 269,
+     "deg": 11.0
+    },
+    {
+     "kmh": 90,
+     "W": 291,
+     "deg": 9.9
+    },
+    {
+     "kmh": 95,
+     "W": 315,
+     "deg": 8.9
+    },
+    {
+     "kmh": 100,
+     "W": 346,
+     "deg": 8.1
+    },
+    {
+     "kmh": 105,
+     "W": 380,
+     "deg": 7.4
+    },
+    {
+     "kmh": 110,
+     "W": 415,
+     "deg": 6.7
+    },
+    {
+     "kmh": 115,
+     "W": 455,
+     "deg": 6.2
+    },
+    {
+     "kmh": 120,
+     "W": 497,
+     "deg": 5.7
+    },
+    {
+     "kmh": 125,
+     "W": 545,
+     "deg": 5.3
+    },
+    {
+     "kmh": 130,
+     "W": 597,
+     "deg": 4.9
+    },
+    {
+     "kmh": 135,
+     "W": 652,
+     "deg": 4.5
+    },
+    {
+     "kmh": 140,
+     "W": 713,
+     "deg": 4.2
+    },
+    {
+     "kmh": 145,
+     "W": 777,
+     "deg": 3.9
+    },
+    {
+     "kmh": 150,
+     "W": 848,
+     "deg": 3.7
+    },
+    {
+     "kmh": 155,
+     "W": 924,
+     "deg": 3.5
+    },
+    {
+     "kmh": 160,
+     "W": 1004,
+     "deg": 3.3
+    },
+    {
+     "kmh": 165,
+     "W": 1089,
+     "deg": 3.1
+    },
+    {
+     "kmh": 170,
+     "W": 1180,
+     "deg": 2.9
+    },
+    {
+     "kmh": 175,
+     "W": 1278,
+     "deg": 2.7
+    }
+   ]
+  },
+  {
+   "pack": "lipo",
+   "h": 0,
+   "dT": -20,
+   "cold": true,
+   "kg": 1.978,
+   "cg_mm": 284.5,
+   "neutral_mm": 295.6,
+   "margin_mm": -11.1,
+   "tw": 3.29,
+   "tw_limit": "propeller",
+   "hover_W": 427,
+   "hover_min": 9.5,
+   "top": {
+    "kmh": 180,
+    "amps": 80,
+    "limit": "propeller",
+    "deg": 2.1
+   },
+   "wingborne_kmh": 75,
+   "best_endurance": {
+    "kmh": 60,
+    "W": 189,
+    "min": 19.9
+   },
+   "best_range": {
+    "kmh": 70,
+    "W": 208,
+    "km": 20.0
+   },
+   "at_80": {
+    "W": 244,
+    "deg": 9.8,
+    "min": 15.6,
+    "km": 19.5
+   },
+   "at_100": {
+    "W": 361,
+    "deg": 6.4,
+    "min": 10.9,
+    "km": 16.5
+   },
+   "at_120": {
+    "W": 544,
+    "deg": 4.5,
+    "min": 7.6,
+    "km": 13.1
+   },
+   "at_150": {
+    "W": 962,
+    "deg": 2.9,
+    "min": 4.7,
+    "km": 9.3
+   },
+   "at_180": {
+    "W": 1608,
+    "deg": 2.1,
+    "min": 3.2,
+    "km": 6.7
+   },
+   "curve": [
+    {
+     "kmh": 40,
+     "W": 308,
+     "deg": 47.4
+    },
+    {
+     "kmh": 45,
+     "W": 303,
+     "deg": 42.1
+    },
+    {
+     "kmh": 50,
+     "W": 301,
+     "deg": 37.3
+    },
+    {
+     "kmh": 55,
+     "W": 303,
+     "deg": 32.7
+    },
+    {
+     "kmh": 60,
+     "W": 189,
+     "deg": 17.1
+    },
+    {
+     "kmh": 65,
+     "W": 195,
+     "deg": 14.5
+    },
+    {
+     "kmh": 70,
+     "W": 208,
+     "deg": 12.6
+    },
+    {
+     "kmh": 75,
+     "W": 224,
+     "deg": 11.1
+    },
+    {
+     "kmh": 80,
+     "W": 244,
+     "deg": 9.8
+    },
+    {
+     "kmh": 85,
+     "W": 268,
+     "deg": 8.8
+    },
+    {
+     "kmh": 90,
+     "W": 295,
+     "deg": 7.9
+    },
+    {
+     "kmh": 95,
+     "W": 326,
+     "deg": 7.1
+    },
+    {
+     "kmh": 100,
+     "W": 361,
+     "deg": 6.4
+    },
+    {
+     "kmh": 105,
+     "W": 402,
+     "deg": 5.8
+    },
+    {
+     "kmh": 110,
+     "W": 446,
+     "deg": 5.3
+    },
+    {
+     "kmh": 115,
+     "W": 494,
+     "deg": 4.9
+    },
+    {
+     "kmh": 120,
+     "W": 544,
+     "deg": 4.5
+    },
+    {
+     "kmh": 125,
+     "W": 601,
+     "deg": 4.2
+    },
+    {
+     "kmh": 130,
+     "W": 664,
+     "deg": 3.9
+    },
+    {
+     "kmh": 135,
+     "W": 731,
+     "deg": 3.6
+    },
+    {
+     "kmh": 140,
+     "W": 802,
+     "deg": 3.3
+    },
+    {
+     "kmh": 145,
+     "W": 879,
+     "deg": 3.1
+    },
+    {
+     "kmh": 150,
+     "W": 962,
+     "deg": 2.9
+    },
+    {
+     "kmh": 155,
+     "W": 1051,
+     "deg": 2.7
+    },
+    {
+     "kmh": 160,
+     "W": 1147,
+     "deg": 2.6
+    },
+    {
+     "kmh": 165,
+     "W": 1247,
+     "deg": 2.4
+    },
+    {
+     "kmh": 170,
+     "W": 1358,
+     "deg": 2.3
+    },
+    {
+     "kmh": 175,
+     "W": 1479,
+     "deg": 2.2
+    },
+    {
+     "kmh": 180,
+     "W": 1608,
+     "deg": 2.1
+    }
+   ]
+  },
+  {
+   "pack": "lipo",
+   "h": 0,
+   "dT": 25,
+   "cold": false,
+   "kg": 1.978,
+   "cg_mm": 284.5,
+   "neutral_mm": 295.3,
+   "margin_mm": -10.8,
+   "tw": 3.46,
+   "tw_limit": "propeller",
+   "hover_W": 459,
+   "hover_min": 10.4,
+   "top": {
+    "kmh": 195,
+    "amps": 79,
+    "limit": "propeller",
+    "deg": 2.0
+   },
+   "wingborne_kmh": 80,
+   "best_endurance": {
+    "kmh": 65,
+    "W": 202,
+    "min": 22.1
+   },
+   "best_range": {
+    "kmh": 75,
+    "W": 220,
+    "km": 24.2
+   },
+   "at_80": {
+    "W": 237,
+    "deg": 11.4,
+    "min": 19.0,
+    "km": 24.0
+   },
+   "at_100": {
+    "W": 332,
+    "deg": 7.4,
+    "min": 13.8,
+    "km": 21.4
+   },
+   "at_120": {
+    "W": 485,
+    "deg": 5.2,
+    "min": 9.8,
+    "km": 17.6
+   },
+   "at_150": {
+    "W": 840,
+    "deg": 3.4,
+    "min": 6.1,
+    "km": 12.7
+   },
+   "at_180": {
+    "W": 1379,
+    "deg": 2.4,
+    "min": 4.1,
+    "km": 9.3
+   },
+   "curve": [
+    {
+     "kmh": 40,
+     "W": 334,
+     "deg": 50.6
+    },
+    {
+     "kmh": 45,
+     "W": 323,
+     "deg": 45.3
+    },
+    {
+     "kmh": 50,
+     "W": 320,
+     "deg": 40.6
+    },
+    {
+     "kmh": 55,
+     "W": 320,
+     "deg": 36.3
+    },
+    {
+     "kmh": 60,
+     "W": 226,
+     "deg": 24.2
+    },
+    {
+     "kmh": 65,
+     "W": 202,
+     "deg": 17.0
+    },
+    {
+     "kmh": 70,
+     "W": 208,
+     "deg": 14.6
+    },
+    {
+     "kmh": 75,
+     "W": 220,
+     "deg": 12.8
+    },
+    {
+     "kmh": 80,
+     "W": 237,
+     "deg": 11.4
+    },
+    {
+     "kmh": 85,
+     "W": 255,
+     "deg": 10.1
+    },
+    {
+     "kmh": 90,
+     "W": 277,
+     "deg": 9.1
+    },
+    {
+     "kmh": 95,
+     "W": 303,
+     "deg": 8.2
+    },
+    {
+     "kmh": 100,
+     "W": 332,
+     "deg": 7.4
+    },
+    {
+     "kmh": 105,
+     "W": 368,
+     "deg": 6.8
+    },
+    {
+     "kmh": 110,
+     "W": 405,
+     "deg": 6.2
+    },
+    {
+     "kmh": 115,
+     "W": 445,
+     "deg": 5.7
+    },
+    {
+     "kmh": 120,
+     "W": 485,
+     "deg": 5.2
+    },
+    {
+     "kmh": 125,
+     "W": 533,
+     "deg": 4.8
+    },
+    {
+     "kmh": 130,
+     "W": 587,
+     "deg": 4.5
+    },
+    {
+     "kmh": 135,
+     "W": 645,
+     "deg": 4.2
+    },
+    {
+     "kmh": 140,
+     "W": 705,
+     "deg": 3.9
+    },
+    {
+     "kmh": 145,
+     "W": 769,
+     "deg": 3.6
+    },
+    {
+     "kmh": 150,
+     "W": 840,
+     "deg": 3.4
+    },
+    {
+     "kmh": 155,
+     "W": 915,
+     "deg": 3.2
+    },
+    {
+     "kmh": 160,
+     "W": 995,
+     "deg": 3.0
+    },
+    {
+     "kmh": 165,
+     "W": 1080,
+     "deg": 2.8
+    },
+    {
+     "kmh": 170,
+     "W": 1173,
+     "deg": 2.7
+    },
+    {
+     "kmh": 175,
+     "W": 1271,
+     "deg": 2.5
+    },
+    {
+     "kmh": 180,
+     "W": 1379,
+     "deg": 2.4
+    },
+    {
+     "kmh": 185,
+     "W": 1495,
+     "deg": 2.3
+    },
+    {
+     "kmh": 190,
+     "W": 1615,
+     "deg": 2.1
+    },
+    {
+     "kmh": 195,
+     "W": 1748,
+     "deg": 2.0
+    }
+   ]
+  }
+ ],
+ "sensitivity_top_speed": {
+  "drag x0.85 prop_end 1.1": {
+   "liion": 165,
+   "lipo": 185
+  },
+  "drag x0.85 prop_end 1.2": {
+   "liion": 175,
+   "lipo": 195
+  },
+  "drag x0.85 prop_end 1.3": {
+   "liion": 185,
+   "lipo": 210
+  },
+  "drag x1.0 prop_end 1.1": {
+   "liion": 160,
+   "lipo": 180
+  },
+  "drag x1.0 prop_end 1.2": {
+   "liion": 170,
+   "lipo": 190
+  },
+  "drag x1.0 prop_end 1.3": {
+   "liion": 180,
+   "lipo": 200
+  },
+  "drag x1.2 prop_end 1.1": {
+   "liion": 155,
+   "lipo": 175
+  },
+  "drag x1.2 prop_end 1.2": {
+   "liion": 165,
+   "lipo": 185
+  },
+  "drag x1.2 prop_end 1.3": {
+   "liion": 175,
+   "lipo": 195
+  }
+ },
+ "tip_over": {
+  "liion": {
+   "sea_level": {
+    "along a wing": {
+     "wind_ms": 10.4,
+     "edge_mm": 141,
+     "cda_m2": 0.1941,
+     "cp_mm": 234
+    },
+    "along a fin": {
+     "wind_ms": 11.9,
+     "edge_mm": 200,
+     "cda_m2": 0.1983,
+     "cp_mm": 247
+    }
+   },
+   "at_3500_hot": {
+    "along a wing": {
+     "wind_ms": 12.8,
+     "edge_mm": 141,
+     "cda_m2": 0.1941,
+     "cp_mm": 234
+    },
+    "along a fin": {
+     "wind_ms": 14.7,
+     "edge_mm": 200,
+     "cda_m2": 0.1983,
+     "cp_mm": 247
+    }
+   },
+   "sea_level_10deg_slope": {
+    "along a wing": {
+     "wind_ms": 8.3,
+     "edge_mm": 141,
+     "cda_m2": 0.1941,
+     "cp_mm": 234
+    },
+    "along a fin": {
+     "wind_ms": 10.2,
+     "edge_mm": 200,
+     "cda_m2": 0.1983,
+     "cp_mm": 247
+    }
+   }
+  },
+  "lipo": {
+   "sea_level": {
+    "along a wing": {
+     "wind_ms": 9.9,
+     "edge_mm": 141,
+     "cda_m2": 0.1941,
+     "cp_mm": 234
+    },
+    "along a fin": {
+     "wind_ms": 11.4,
+     "edge_mm": 200,
+     "cda_m2": 0.1983,
+     "cp_mm": 247
+    }
+   },
+   "at_3500_hot": {
+    "along a wing": {
+     "wind_ms": 12.3,
+     "edge_mm": 141,
+     "cda_m2": 0.1941,
+     "cp_mm": 234
+    },
+    "along a fin": {
+     "wind_ms": 14.0,
+     "edge_mm": 200,
+     "cda_m2": 0.1983,
+     "cp_mm": 247
+    }
+   },
+   "sea_level_10deg_slope": {
+    "along a wing": {
+     "wind_ms": 7.9,
+     "edge_mm": 141,
+     "cda_m2": 0.1941,
+     "cp_mm": 234
+    },
+    "along a fin": {
+     "wind_ms": 9.8,
+     "edge_mm": 200,
+     "cda_m2": 0.1983,
+     "cp_mm": 247
+    }
+   }
+  }
+ },
+ "hover_wind": {
+  "liion 0 m +0": {
+   "0 deg to a wing": {
+    "max_wind_ms": 9.5,
+    "at_limit": {
+     "V": 9.5,
+     "lean": 33.8,
+     "thrust_left": 2.97,
+     "moment_Nm": 0.2
+    }
+   },
+   "45 deg to a wing": {
+    "max_wind_ms": 9.5,
+    "at_limit": {
+     "V": 9.5,
+     "lean": 33.7,
+     "thrust_left": 2.97,
+     "moment_Nm": 0.12
+    }
+   }
+  },
+  "liion 3500 m +20": {
+   "0 deg to a wing": {
+    "max_wind_ms": 11.5,
+    "at_limit": {
+     "V": 11.5,
+     "lean": 34.2,
+     "thrust_left": 2.45,
+     "moment_Nm": 0.27
+    }
+   },
+   "45 deg to a wing": {
+    "max_wind_ms": 11.5,
+    "at_limit": {
+     "V": 11.5,
+     "lean": 34.1,
+     "thrust_left": 2.45,
+     "moment_Nm": 0.18
+    }
+   }
+  },
+  "lipo 0 m +0": {
+   "0 deg to a wing": {
+    "max_wind_ms": 9.0,
+    "at_limit": {
+     "V": 9.0,
+     "lean": 33.1,
+     "thrust_left": 4.25,
+     "moment_Nm": 0.2
+    }
+   },
+   "45 deg to a wing": {
+    "max_wind_ms": 9.0,
+    "at_limit": {
+     "V": 9.0,
+     "lean": 33.0,
+     "thrust_left": 4.24,
+     "moment_Nm": 0.12
+    }
+   }
+  },
+  "lipo 3500 m +20": {
+   "0 deg to a wing": {
+    "max_wind_ms": 11.0,
+    "at_limit": {
+     "V": 11.0,
+     "lean": 33.9,
+     "thrust_left": 3.4,
+     "moment_Nm": 0.27
+    }
+   },
+   "45 deg to a wing": {
+    "max_wind_ms": 11.0,
+    "at_limit": {
+     "V": 11.0,
+     "lean": 33.8,
+     "thrust_left": 3.4,
+     "moment_Nm": 0.17
+    }
+   }
+  }
+ },
+ "gust_authority": {
+  "liion 0 m +0": [
+   {
+    "gust": 5,
+    "moment_Nm": 0.34,
+    "available_Nm": 2.81,
+    "ratio": 8.3
+   },
+   {
+    "gust": 8,
+    "moment_Nm": 0.64,
+    "available_Nm": 2.81,
+    "ratio": 4.4
+   },
+   {
+    "gust": 10,
+    "moment_Nm": 0.87,
+    "available_Nm": 2.81,
+    "ratio": 3.2
+   },
+   {
+    "gust": 12,
+    "moment_Nm": 1.14,
+    "available_Nm": 2.81,
+    "ratio": 2.5
+   },
+   {
+    "gust": 15,
+    "moment_Nm": 1.6,
+    "available_Nm": 2.81,
+    "ratio": 1.8
+   }
+  ],
+  "liion 3500 m +20": [
+   {
+    "gust": 5,
+    "moment_Nm": 0.3,
+    "available_Nm": 2.81,
+    "ratio": 9.4
+   },
+   {
+    "gust": 8,
+    "moment_Nm": 0.55,
+    "available_Nm": 2.81,
+    "ratio": 5.1
+   },
+   {
+    "gust": 10,
+    "moment_Nm": 0.74,
+    "available_Nm": 2.81,
+    "ratio": 3.8
+   },
+   {
+    "gust": 12,
+    "moment_Nm": 0.95,
+    "available_Nm": 2.81,
+    "ratio": 3.0
+   },
+   {
+    "gust": 15,
+    "moment_Nm": 1.29,
+    "available_Nm": 2.81,
+    "ratio": 2.2
+   }
+  ],
+  "lipo 0 m +0": [
+   {
+    "gust": 5,
+    "moment_Nm": 0.33,
+    "available_Nm": 2.58,
+    "ratio": 7.8
+   },
+   {
+    "gust": 8,
+    "moment_Nm": 0.63,
+    "available_Nm": 2.58,
+    "ratio": 4.1
+   },
+   {
+    "gust": 10,
+    "moment_Nm": 0.87,
+    "available_Nm": 2.58,
+    "ratio": 3.0
+   },
+   {
+    "gust": 12,
+    "moment_Nm": 1.14,
+    "available_Nm": 2.58,
+    "ratio": 2.3
+   },
+   {
+    "gust": 15,
+    "moment_Nm": 1.61,
+    "available_Nm": 2.58,
+    "ratio": 1.6
+   }
+  ],
+  "lipo 3500 m +20": [
+   {
+    "gust": 5,
+    "moment_Nm": 0.29,
+    "available_Nm": 2.58,
+    "ratio": 8.9
+   },
+   {
+    "gust": 8,
+    "moment_Nm": 0.54,
+    "available_Nm": 2.58,
+    "ratio": 4.8
+   },
+   {
+    "gust": 10,
+    "moment_Nm": 0.73,
+    "available_Nm": 2.58,
+    "ratio": 3.6
+   },
+   {
+    "gust": 12,
+    "moment_Nm": 0.93,
+    "available_Nm": 2.58,
+    "ratio": 2.8
+   },
+   {
+    "gust": 15,
+    "moment_Nm": 1.29,
+    "available_Nm": 2.58,
+    "ratio": 2.0
+   }
+  ]
+ },
+ "motor_out": {
+  "liion": {
+   "two_motor_thrust_over_weight": 1.25,
+   "note": "with two opposite motors it can still carry its weight if this is above 1, but it cannot stop the spin: the simulator flight shows what happens"
+  },
+  "lipo": {
+   "two_motor_thrust_over_weight": 1.8,
+   "note": "with two opposite motors it can still carry its weight if this is above 1, but it cannot stop the spin: the simulator flight shows what happens"
+  }
+ },
+ "drop": [
+  {
+   "drop_m": 1.0,
+   "foot_mm": 24,
+   "E_MPa": 8.0,
+   "energy_J": 21.2,
+   "foot_squash_mm": 8.8,
+   "foot_squash_ok": true,
+   "peak_g": 226,
+   "fin_leg_N": 1198,
+   "fin_skin_stress_MPa": 49,
+   "fin_skin_safety": 4.1,
+   "root_bond_N": 8100,
+   "root_bond_safety": 6.8
+  },
+  {
+   "drop_m": 0.5,
+   "foot_mm": 24,
+   "E_MPa": 8.0,
+   "energy_J": 10.6,
+   "foot_squash_mm": 6.2,
+   "foot_squash_ok": true,
+   "peak_g": 160,
+   "fin_leg_N": 847,
+   "fin_skin_stress_MPa": 35,
+   "fin_skin_safety": 5.8,
+   "root_bond_N": 8100,
+   "root_bond_safety": 9.6
+  },
+  {
+   "drop_m": 1.0,
+   "foot_mm": 24,
+   "E_MPa": 4.0,
+   "energy_J": 21.2,
+   "foot_squash_mm": 12.5,
+   "foot_squash_ok": true,
+   "peak_g": 160,
+   "fin_leg_N": 847,
+   "fin_skin_stress_MPa": 35,
+   "fin_skin_safety": 5.8,
+   "root_bond_N": 8100,
+   "root_bond_safety": 9.6
+  }
+ ],
+ "vibration": {
+  "arm_mode_Hz_spar_only": 62,
+  "arm_mode_Hz_with_skin": 154,
+  "tip_mass_g": 92,
+  "motor_Hz_hover_to_full": [
+   216,
+   412
+  ],
+  "blade_pass_Hz": [
+   649,
+   1236
+  ],
+  "tip_speed_full_ms": 201,
+  "note": "wing bending modes sit well below the motor and blade frequencies"
+ },
+ "heat": {
+  "black_skin_C_at_40C_in_sun": 74,
+  "note": "a room-temperature epoxy softens at 55 to 80 C: a black molded skin needs a post-cured resin good to 100 C or more, or a lighter colour"
+ }
+}

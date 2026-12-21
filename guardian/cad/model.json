@@ -1,0 +1,316 @@
+{
+ "packs": {
+  "liion": {
+   "mass_kg": 2.1584,
+   "cg_mm": [
+    -0.6,
+    -0.1,
+    282.0
+   ],
+   "inertia_kgm2_about_cg": [
+    0.04081,
+    0.04089,
+    0.02715
+   ]
+  },
+  "lipo": {
+   "mass_kg": 1.9784,
+   "cg_mm": [
+    -0.7,
+    -0.1,
+    284.5
+   ],
+   "inertia_kgm2_about_cg": [
+    0.04096,
+    0.04087,
+    0.02698
+   ]
+  }
+ },
+ "params": {
+  "BodyD": 140.0,
+  "ShellT": 1.5,
+  "TailZ": 70.0,
+  "TailR": 46.0,
+  "BoatZ": 200.0,
+  "NoseJointZ": 465.0,
+  "Height": 640.0,
+  "NoseExp": 2.3,
+  "SlotW": 26.0,
+  "SlotX0": 16.0,
+  "SlotZ0": 566.0,
+  "HatchZ0": 252.0,
+  "HatchZ1": 440.0,
+  "HatchW": 78.0,
+  "WingChord": 140.0,
+  "WingLE_Z": 330.0,
+  "WingT": 0.16,
+  "PodOffset": 235.0,
+  "SparOD": 10.0,
+  "SparID": 8.0,
+  "SparZ": 288.0,
+  "SocketR0": 44.0,
+  "PodD": 44.0,
+  "PodBotZ": 178.0,
+  "PodConeZ": 332.0,
+  "PodTipZ": 400.0,
+  "MotorD": 33.4,
+  "MotorH": 34.7,
+  "MotorBolt": 16.0,
+  "PropD": 155.0,
+  "PropZ": 135.3,
+  "FinT": 6.0,
+  "FinRootLE": 245.0,
+  "FinRootTE": 82.0,
+  "FinTipR": 215.0,
+  "FinTipLE": 98.0,
+  "FinTipTE": 24.0,
+  "BattZ0": 220.0,
+  "StackZ": 372.0,
+  "M_Motor": 50.7,
+  "M_Prop": 5.5,
+  "M_ESC": 25.0,
+  "M_FC": 12.0,
+  "M_Rx": 6.0,
+  "M_Cam": 35.0,
+  "M_GPS": 12.0,
+  "M_Air": 8.0,
+  "M_Lidar": 5.0,
+  "M_RID": 5.0,
+  "M_Lights": 6.0,
+  "M_Wiring": 95.0,
+  "M_Fasteners": 30.0,
+  "M_LiIon": 880.0,
+  "M_LiPo": 700.0,
+  "D_Shell": 0.85,
+  "D_Wing": 0.11,
+  "D_Fin": 0.2,
+  "D_Pod": 0.07,
+  "D_TPU": 0.75,
+  "D_Carbon": 1.55,
+  "D_Al": 2.7,
+  "D_PC": 1.2,
+  "D_Frame": 0.32
+ },
+ "mass_table": {
+  "Fuselage": {
+   "grams": 216.0,
+   "z_mm": 287.8,
+   "count": 1,
+   "material": "Molded glass/carbon skin"
+  },
+  "HatchCover": {
+   "grams": 19.9,
+   "z_mm": 346.0,
+   "count": 1,
+   "material": "Molded glass/carbon skin"
+  },
+  "NoseCone": {
+   "grams": 77.5,
+   "z_mm": 540.1,
+   "count": 1,
+   "material": "Molded glass skin (radio-clear nose)"
+  },
+  "Wing": {
+   "grams": 129.8,
+   "z_mm": 270.9,
+   "count": 4,
+   "material": "Foam-core wing, glass/carbon skin"
+  },
+  "Spar": {
+   "grams": 35.5,
+   "z_mm": 288.0,
+   "count": 4,
+   "material": "Carbon tube"
+  },
+  "Pod": {
+   "grams": 80.3,
+   "z_mm": 274.5,
+   "count": 4,
+   "material": "Foam-core pod, glass skin"
+  },
+  "Fin": {
+   "grams": 86.7,
+   "z_mm": 106.9,
+   "count": 4,
+   "material": "Foam-core fin, glass skin"
+  },
+  "FinFoot": {
+   "grams": 28.5,
+   "z_mm": 16.6,
+   "count": 4,
+   "material": "TPU 95A"
+  },
+  "MotorMount": {
+   "grams": 22.4,
+   "z_mm": 177.0,
+   "count": 4,
+   "material": "Aluminium 6061"
+  },
+  "Motor": {
+   "grams": 202.8,
+   "z_mm": 158.3,
+   "count": 4,
+   "material": "Stand-in motor F90 (50.7 g)"
+  },
+  "Prop": {
+   "grams": 22.0,
+   "z_mm": 135.1,
+   "count": 4,
+   "material": "Stand-in prop T6143 (5.5 g)"
+  },
+  "MotorTrim": {
+   "grams": 0.8,
+   "z_mm": 155.2,
+   "count": 4,
+   "material": "Stand-in trim (0.2 g)"
+  },
+  "PropNut": {
+   "grams": 0.8,
+   "z_mm": 128.5,
+   "count": 4,
+   "material": "Stand-in nut (0.2 g)"
+  },
+  "Bulkheads": {
+   "grams": 88.5,
+   "z_mm": 215.3,
+   "count": 1,
+   "material": "Carbon/foam bulkheads"
+  },
+  "BatteryLiIon": {
+   "grams": 880.0,
+   "z_mm": 290.0,
+   "count": 1,
+   "material": "Stand-in Li-ion 6S2P (880 g)"
+  },
+  "BatteryStraps": {
+   "grams": 12.3,
+   "z_mm": 291.5,
+   "count": 1,
+   "material": "Nylon strap"
+  },
+  "ESC": {
+   "grams": 25.0,
+   "z_mm": 375.5,
+   "count": 1,
+   "material": "Stand-in ESC (25 g)"
+  },
+  "FlightController": {
+   "grams": 12.0,
+   "z_mm": 386.5,
+   "count": 1,
+   "material": "Stand-in FlightController (12 g)"
+  },
+  "Receiver": {
+   "grams": 6.0,
+   "z_mm": 403.0,
+   "count": 1,
+   "material": "Stand-in Receiver (6 g)"
+  },
+  "RemoteID": {
+   "grams": 5.0,
+   "z_mm": 381.0,
+   "count": 1,
+   "material": "Stand-in RemoteID (5 g)"
+  },
+  "AirspeedSensor": {
+   "grams": 8.0,
+   "z_mm": 416.0,
+   "count": 1,
+   "material": "Stand-in AirspeedSensor (8 g)"
+  },
+  "GPS": {
+   "grams": 12.0,
+   "z_mm": 456.0,
+   "count": 1,
+   "material": "Stand-in GPS (12 g)"
+  },
+  "VideoLink": {
+   "grams": 23.0,
+   "z_mm": 511.0,
+   "count": 1,
+   "material": "Stand-in VideoLink (23 g)"
+  },
+  "Lidar": {
+   "grams": 5.0,
+   "z_mm": 84.0,
+   "count": 1,
+   "material": "Stand-in Lidar (5 g)"
+  },
+  "Camera": {
+   "grams": 12.0,
+   "z_mm": 603.0,
+   "count": 1,
+   "material": "Stand-in camera head (12 g)"
+  },
+  "CameraGlass": {
+   "grams": 0.2,
+   "z_mm": 603.0,
+   "count": 1,
+   "material": "Glass"
+  },
+  "CameraBracket": {
+   "grams": 6.4,
+   "z_mm": 598.2,
+   "count": 1,
+   "material": "Aluminium 6061"
+  },
+  "PitotTube": {
+   "grams": 3.0,
+   "z_mm": 545.6,
+   "count": 1,
+   "material": "Stand-in pitot (3 g)"
+  },
+  "Antennas": {
+   "grams": 3.0,
+   "z_mm": 111.0,
+   "count": 1,
+   "material": "Stand-in antennas (3 g)"
+  },
+  "WiringAllowance": {
+   "grams": 125.0,
+   "z_mm": 382.1,
+   "count": 1,
+   "material": "Stand-in wiring (95 g)"
+  },
+  "NavLight": {
+   "grams": 6.0,
+   "z_mm": 396.9,
+   "count": 4,
+   "material": "Stand-in nav light (1.5 g)"
+  },
+  "HatchScrews": {
+   "grams": 1.7,
+   "z_mm": 346.0,
+   "count": 1,
+   "material": "Stainless steel"
+  },
+  "LidarWindow": {
+   "grams": 0.2,
+   "z_mm": 70.9,
+   "count": 1,
+   "material": "Polycarbonate"
+  },
+  "ArmPlug": {
+   "grams": 0.6,
+   "z_mm": 300.0,
+   "count": 1,
+   "material": "Nylon"
+  },
+  "NamePlate": {
+   "grams": 0.4,
+   "z_mm": 425.0,
+   "count": 1,
+   "material": "Aluminium 6061"
+  }
+ },
+ "surface_m2": {
+  "Fuselage": 0.3164,
+  "HatchCover": 0.0321,
+  "NoseCone": 0.1293,
+  "Wing": 0.2025,
+  "Pod": 0.1229,
+  "Fin": 0.1592,
+  "FinFoot": 0.0177
+ }
+}

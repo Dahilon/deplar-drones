@@ -13,28 +13,29 @@ import propulsion as PR
 from guardian_model import Aircraft, G
 
 PACKS = {k: dict(v, name=k) for k, v in {
-    'Li-ion 6S2P Molicel P50B 10 Ah': dict(kg=.880, wh=10 * 21.6, full=24.6, mid=21.6, r=.048, amps=120, use=.85),
-    'LiPo 6S 4500 mAh 120C': dict(kg=.700, wh=4.5 * 22.2, full=25.0, mid=22.6, r=.016, amps=160, use=.80),
+    # version 2. The Li-ion is the same weight with 1.6 x the energy, but it gives at most 60 A
+    'Li-ion 6S1P Molicel P50B 5 Ah': dict(kg=.440, wh=5 * 21.6, full=24.6, mid=21.6, r=.096, amps=60, use=.85),
+    'LiPo 6S 3000 mAh 75C': dict(kg=.450, wh=3.0 * 22.2, full=25.0, mid=22.6, r=.022, amps=110, use=.80),
 }.items()}
 # airframe without motors, props and battery, grams (ESTIMATE until CAD): molded glass/carbon skins, foam-core wings and fins
-BASE = dict(shell=330, wings=150, fins=70, pods=60, bulkheads_spars=110, feet=16, esc_4in1=32, flight_controller=12, radio_rx=6,
-            camera_video_link=40, gps=12, airspeed=8, lidar=5, remote_id=5, lights=6, wiring=95, fasteners=30)
+BASE = dict(shell=230, wings=110, fins=30, pods=45, bulkheads_spars=90, feet=10, esc_4in1=28, flight_controller=12, radio_rx=6,
+            camera_video_link=40, gps=12, airspeed=8, lidar=5, remote_id=5, lights=6, wiring=80, fasteners=25)
 AVIONICS_W = 14
-GEOM = dict(body_r=.070, nose_z=.640, tail_z=.070, wing_le=.330, chord=.140, motor_r=.235, pod_r=.022, prop_z=.125,
-            fins=dict(root_c=.160, tip_c=.075, root_le=.235, tip_le=.095, tip_r=.215))
-BATT_Z = .265                                       # pack centre height, standing (ESTIMATE until CAD)
+GEOM = dict(body_r=.055, nose_z=.500, tail_z=.018, wing_le=.215, chord=.120, motor_r=.230, pod_r=.019, prop_z=.044,
+            fins=dict(root_c=.085, tip_c=.040, root_le=.115, tip_le=.045, tip_r=.115))
+BATT_Z = .285                                       # pack centre height, standing (ESTIMATE until CAD)
 
 
 def plane(combo, pack, cda=.0060, cg=None, I=(.035, .045, .045)):
     d = PR.Drive(combo); g = sum(BASE.values()) + 4 * (d.m['g'] + d.m['prop_g']); kg = (g + pack['kg'] * 1000) / 1000
     if cg is None:     # rough heights of the mass groups
-        parts = [(BASE['shell'] + BASE['bulkheads_spars'], .33), (BASE['wings'] + BASE['pods'], .26), (BASE['fins'] + BASE['feet'], .10),
-                 (4 * (d.m['g'] + d.m['prop_g']), .145), (sum(BASE[k] for k in ('esc_4in1', 'flight_controller', 'radio_rx', 'gps', 'airspeed', 'remote_id', 'lights', 'wiring', 'fasteners')), .40),
-                 (BASE['camera_video_link'], .58), (BASE['lidar'], .08), (pack['kg'] * 1000, BATT_Z)]
+        parts = [(BASE['shell'] + BASE['bulkheads_spars'], .25), (BASE['wings'] + BASE['pods'], .16), (BASE['fins'] + BASE['feet'], .06),
+                 (4 * (d.m['g'] + d.m['prop_g']), .065), (sum(BASE[k] for k in ('esc_4in1', 'flight_controller', 'radio_rx', 'gps', 'airspeed', 'remote_id', 'lights', 'wiring', 'fasteners')), .22),
+                 (BASE['camera_video_link'], .44), (BASE['lidar'], .03), (pack['kg'] * 1000, BATT_Z)]
         cg = sum(m * z for m, z in parts) / sum(m for m, _ in parts)
     q = GEOM; ch = q['chord']; span = q['motor_r']
     p = dict(combo=combo, prop_end=1.2, kg=kg, cg=cg, I=list(I), motor_r=span, pod_r=q['pod_r'], body_r=q['body_r'], root_c=ch, tip_c=ch, root_le=q['wing_le'], tip_le=q['wing_le'],
-             prop_z=q['prop_z'], nose_z=q['nose_z'], tail_z=q['tail_z'], foot_r=q['fins']['tip_r'], tail_lift=0.6, tail_cp=.05, nose_lift=1.9, wash=.35,
+             prop_z=q['prop_z'], nose_z=q['nose_z'], tail_z=q['tail_z'], foot_r=q['fins']['tip_r'], tail_lift=2.0, tail_cp=.05, nose_lift=3.6, wash=.35,
              cda0=cda + 4 * ch * (span - q['pod_r'] - q['body_r']) * .012, avionics_w=AVIONICS_W, fins=q['fins'], guardian=True)
     return Aircraft(p), kg, p
 

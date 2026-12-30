@@ -1,0 +1,53 @@
+# Highland VTOL v1 - ArduPlane 4.7.x quadplane start settings. SIMULATOR ONLY. Never flown.
+# Tune on the real aircraft: hover tied-down first, then QUADPLANE hover, then fixed-wing.
+Q_ENABLE,1
+Q_FRAME_CLASS,1
+Q_FRAME_TYPE,1
+Q_A_ANGLE_MAX,20
+Q_ASSIST_SPEED,16
+Q_ASSIST_ANGLE,30
+Q_TRANSITION_MS,6000
+Q_TRANS_DECEL,1.5
+Q_TILT_ENABLE,0
+Q_RTL_MODE,1
+Q_RTL_ALT,40
+Q_WP_SPD,5
+Q_LAND_FINAL_SPD,0.45
+Q_WVANE_ENABLE,1
+Q_M_SPIN_ARM,0.08
+Q_M_SPIN_MIN,0.12
+Q_M_THST_EXPO,0.70
+Q_M_BAT_VOLT_MAX,25.2
+Q_M_BAT_VOLT_MIN,19.8
+# speeds are INDICATED airspeed: 19 indicated = 22.6 m/s true at 2,400 m and 30 C
+AIRSPEED_MIN,17
+AIRSPEED_CRUISE,19
+AIRSPEED_MAX,24
+STALL_PREVENTION,1
+# Bank and speed limits come from simulator crashes: 40 deg at 17 m/s stalled in still air, 30 deg at 18 m/s stalled in 10 m/s gusts. Do not raise them before stall tests at height.
+ROLL_LIMIT_DEG,25
+PTCH_LIM_MAX_DEG,10
+PTCH_LIM_MIN_DEG,-15
+THR_MAX,100
+TRIM_THROTTLE,45
+TECS_CLMB_MAX,2.0
+TECS_SINK_MIN,1.8
+TECS_SINK_MAX,4.0
+WP_LOITER_RAD,130
+WP_RADIUS,60
+RTL_ALTITUDE,100
+RTL_AUTOLAND,0
+BATT_LOW_VOLT,20.4
+BATT_CRT_VOLT,19.8
+BATT_CAPACITY,30000
+# outputs: 1 aileron L, 2 elevator L, 3 cruise motor, 4 spare, 5 front right, 6 rear left, 7 front left, 8 rear right lift motor, 9 aileron R, 10 elevator R
+SERVO1_FUNCTION,4
+SERVO2_FUNCTION,19
+SERVO3_FUNCTION,70
+SERVO4_FUNCTION,0
+SERVO5_FUNCTION,33
+SERVO6_FUNCTION,34
+SERVO7_FUNCTION,35
+SERVO8_FUNCTION,36
+SERVO9_FUNCTION,4
+SERVO10_FUNCTION,19

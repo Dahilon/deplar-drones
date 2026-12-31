@@ -84,6 +84,7 @@ All commands start from the top folder, after the [setup](../README.md#try-it).
 6. **The motor screw circle is not confirmed.** It is drawn at 25 mm. Measure your motor first.
 7. **Not drawn:** hinges, hatch latches, wiring, the mould itself and the camera adapter plate.
 8. **No study of flutter, fatigue or heat, and no rain protection.** Do not fly it in rain.
+9. **The CAD script gives slightly different weights on Linux and macOS.** Five thin curved parts differ by up to 3 %, the whole aircraft by 6 g. The published numbers are from macOS.
 
 ## Roadmap
 

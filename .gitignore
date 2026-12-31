@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+# made by the scripts
+build/
+runs/
+*/sim/cfd/stl/
+highland-vtol/cad/stl/
+highland-vtol/cad/step/
+# local simulator and slicer leftovers
+*.log
+*.tlog
+*.3mf
+*.gcode
+*.f3d
+*.blend1

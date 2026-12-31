@@ -1,0 +1,24 @@
+name: Build report
+description: You printed, cut, weighed or tested something real
+labels: [build report]
+body:
+  - type: dropdown
+    id: design
+    attributes: {label: 'Which design?', options: [Tail-sitter T1, Guardian, Highland VTOL]}
+    validations: {required: true}
+  - type: textarea
+    id: built
+    attributes: {label: 'What did you make?', description: 'Parts, material, printer or workshop, settings.'}
+    validations: {required: true}
+  - type: textarea
+    id: numbers
+    attributes: {label: 'What did you measure?', description: 'Weights, sizes, thrust, bending. Give the model value next to yours if you can.'}
+    validations: {required: true}
+  - type: textarea
+    id: trouble
+    attributes: {label: 'What went wrong or was hard?'}
+  - type: checkboxes
+    id: legal
+    attributes:
+      label: If you flew it
+      options: [{label: 'The flight followed my local aviation and radio rules'}]

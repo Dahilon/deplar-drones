@@ -1,0 +1,18 @@
+name: Safety problem
+description: Something that could hurt a person or start a fire
+labels: [safety]
+body:
+  - type: markdown
+    attributes: {value: 'If something is dangerous right now, stop, move people away, and write to us afterwards.'}
+  - type: textarea
+    id: what
+    attributes: {label: 'What could happen, and how?'}
+    validations: {required: true}
+  - type: textarea
+    id: where
+    attributes: {label: 'Which design, part or file?'}
+    validations: {required: true}
+  - type: textarea
+    id: seen
+    attributes: {label: 'Did it happen, or do you expect it to?'}
+    validations: {required: true}

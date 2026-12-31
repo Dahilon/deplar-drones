@@ -1,0 +1,29 @@
+"""Highland VTOL: rebuild all 132 parts from design.py, weigh them, rerun aerodynamics, performance and strength, compare."""
+import json, re
+import pytest
+from common import copy, load, run, same, settings
+D = 'highland-vtol'
+
+
+@pytest.fixture(scope='module')
+def built(tmp_path_factory):
+    d = copy(D, tmp_path_factory.mktemp('h'), 'design.py', 'build.py', 'sim'); import os; os.makedirs(d + '/cad'); return d, run(d, 'build.py', '-q')
+
+
+def test_cad_builds_and_weighs_the_same(built):
+    d, out = built; a, b = load(D, 'cad', 'model.json'), json.load(open(d + '/cad/model.json'))
+    assert 'parts not in ONE piece: []' in out and 'not valid: []' in out and len(b['parts']) == 132
+    for k in ('mass', 'cg', 'inertia_kgm2', 'groups'): same(a[k], b[k])
+    for p, q in zip(a['parts'], b['parts']): assert p['name'] == q['name']; same(p['mass'], q['mass'], path=p['name'])
+
+
+def test_aerodynamics_and_performance(built):
+    d, _ = built; run(d, 'sim/aero.py'); run(d, 'sim/perf.py'); run(d, 'sim/make_sitl_model.py')
+    for f in ('aero', 'perf', 'sitl_model'): same(load(D, 'sim', f + '.json'), json.load(open(f'{d}/sim/{f}.json')), rel=5e-3)
+
+
+def test_overlaps_are_only_the_known_one():
+    ov = load(D, 'cad', 'model.json')['overlaps']; assert ov is not None and len(ov) == 1 and sum(o[2] for o in ov) < 30
+
+
+def test_settings_file(): assert settings(f'{D}/params/highland_vtol_v1.param')['Q_ENABLE'] == '1'

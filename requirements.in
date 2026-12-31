@@ -1,0 +1,13 @@
+# What the scripts, the checks and the web pages use directly. requirements.txt locks these and everything they pull in:
+#   uv pip compile requirements.in --universal --python-version 3.12 -o requirements.txt
+aerosandbox==4.6.2
+cadquery==2.8.0
+ezdxf==1.4.5
+matplotlib==3.11.2
+neuralfoil==0.4.9
+numpy==2.5.5
+pillow==13.0.0
+pymavlink==2.4.49
+pytest==9.0.2
+trimesh==5.2.2
+pyyaml==6.0.5

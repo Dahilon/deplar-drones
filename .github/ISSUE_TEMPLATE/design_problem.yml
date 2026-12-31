@@ -1,0 +1,19 @@
+name: Design problem
+description: A wrong number, a part that does not fit, a formula that does not hold
+labels: [design]
+body:
+  - type: dropdown
+    id: design
+    attributes: {label: 'Which design?', options: [Tail-sitter T1, Guardian, Highland VTOL, All of them]}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: 'What is wrong?', description: 'Name the part, the file or the line. A picture helps.'}
+    validations: {required: true}
+  - type: textarea
+    id: how
+    attributes: {label: 'How do you know?', description: 'Calculation, simulation, data sheet or measurement. For a measurement: what you measured and with what.'}
+    validations: {required: true}
+  - type: textarea
+    id: fix
+    attributes: {label: 'Do you have a fix in mind?'}

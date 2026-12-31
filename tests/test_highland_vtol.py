@@ -13,8 +13,10 @@ def built(tmp_path_factory):
 def test_cad_builds_and_weighs_the_same(built):
     d, out = built; a, b = load(D, 'cad', 'model.json'), json.load(open(d + '/cad/model.json'))
     assert 'parts not in ONE piece: []' in out and 'not valid: []' in out and len(b['parts']) == 132
+    assert [p['name'] for p in a['parts']] == [p['name'] for p in b['parts']]
+    off = [f"{p['name']}: published {p['mass']:.2f} g, now {q['mass']:.2f} g" for p, q in zip(a['parts'], b['parts']) if abs(p['mass'] - q['mass']) > max(.02, p['mass'] * 1e-3)]
+    assert not off, off
     for k in ('mass', 'cg', 'inertia_kgm2', 'groups'): same(a[k], b[k])
-    for p, q in zip(a['parts'], b['parts']): assert p['name'] == q['name']; same(p['mass'], q['mass'], path=p['name'])
 
 
 def test_aerodynamics_and_performance(built):

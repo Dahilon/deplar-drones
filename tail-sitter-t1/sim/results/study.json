@@ -1,0 +1,1088 @@
+{
+ "performance": [
+  {
+   "h": 0,
+   "dT": 0,
+   "rho": 1.225,
+   "kg": 2.58,
+   "tw": 2.29,
+   "hover_W": 447,
+   "hover_min": 24.6,
+   "best_endurance": {
+    "kmh": 72,
+    "W": 480,
+    "min": 22.9,
+    "deg": 21.3
+   },
+   "best_range": {
+    "kmh": 76,
+    "W": 503,
+    "km": 27.7
+   },
+   "at_100": {
+    "W": 898,
+    "min": 12.3,
+    "deg": 10.3
+   },
+   "wingborne_from_kmh": 94,
+   "top_kmh": 119,
+   "climb_ms": 21.5,
+   "neutral_mm": 168.6,
+   "margin_mm": 35.0,
+   "cg_mm": 203.6
+  },
+  {
+   "h": 2400,
+   "dT": 0,
+   "rho": 0.967,
+   "kg": 2.58,
+   "tw": 2.17,
+   "hover_W": 485,
+   "hover_min": 22.7,
+   "best_endurance": {
+    "kmh": 50,
+    "W": 498,
+    "min": 22.1,
+    "deg": 51.9
+   },
+   "best_range": {
+    "kmh": 83,
+    "W": 537,
+    "km": 28.4
+   },
+   "at_100": {
+    "W": 759,
+    "min": 14.5,
+    "deg": 12.9
+   },
+   "wingborne_from_kmh": 108,
+   "top_kmh": 130,
+   "climb_ms": 22.5,
+   "neutral_mm": 168.7,
+   "margin_mm": 34.9,
+   "cg_mm": 203.6
+  },
+  {
+   "h": 2400,
+   "dT": 15,
+   "rho": 0.916,
+   "kg": 2.58,
+   "tw": 2.14,
+   "hover_W": 499,
+   "hover_min": 22.1,
+   "best_endurance": {
+    "kmh": 50,
+    "W": 499,
+    "min": 22.1,
+    "deg": 52.9
+   },
+   "best_range": {
+    "kmh": 86,
+    "W": 560,
+    "km": 28.2
+   },
+   "at_100": {
+    "W": 735,
+    "min": 15.0,
+    "deg": 13.6
+   },
+   "wingborne_from_kmh": 108,
+   "top_kmh": 130,
+   "climb_ms": 22.5,
+   "neutral_mm": 168.8,
+   "margin_mm": 34.8,
+   "cg_mm": 203.6
+  },
+  {
+   "h": 3500,
+   "dT": 0,
+   "rho": 0.863,
+   "kg": 2.58,
+   "tw": 2.11,
+   "hover_W": 514,
+   "hover_min": 21.4,
+   "best_endurance": {
+    "kmh": 50,
+    "W": 501,
+    "min": 22.0,
+    "deg": 54.0
+   },
+   "best_range": {
+    "kmh": 86,
+    "W": 555,
+    "km": 28.4
+   },
+   "at_100": {
+    "W": 708,
+    "min": 15.6,
+    "deg": 14.3
+   },
+   "wingborne_from_kmh": 112,
+   "top_kmh": 133,
+   "climb_ms": 23.0,
+   "neutral_mm": 168.8,
+   "margin_mm": 34.8,
+   "cg_mm": 203.6
+  },
+  {
+   "h": 3500,
+   "dT": 20,
+   "rho": 0.803,
+   "kg": 2.58,
+   "tw": 2.07,
+   "hover_W": 531,
+   "hover_min": 20.7,
+   "best_endurance": {
+    "kmh": 50,
+    "W": 508,
+    "min": 21.7,
+    "deg": 55.4
+   },
+   "best_range": {
+    "kmh": 90,
+    "W": 574,
+    "km": 28.8
+   },
+   "at_100": {
+    "W": 684,
+    "min": 16.1,
+    "deg": 15.4
+   },
+   "wingborne_from_kmh": 115,
+   "top_kmh": 137,
+   "climb_ms": 23.0,
+   "neutral_mm": 168.8,
+   "margin_mm": 34.8,
+   "cg_mm": 203.6
+  }
+ ],
+ "payload": [
+  {
+   "payload_g": 0,
+   "h": 2400,
+   "dT": 0,
+   "rho": 0.967,
+   "kg": 2.33,
+   "tw": 2.4,
+   "hover_W": 423,
+   "hover_min": 26.1,
+   "best_endurance": {
+    "kmh": 50,
+    "W": 446,
+    "min": 24.7,
+    "deg": 49.8
+   },
+   "best_range": {
+    "kmh": 79,
+    "W": 475,
+    "km": 30.5
+   },
+   "at_100": {
+    "W": 738,
+    "min": 14.9,
+    "deg": 11.7
+   },
+   "wingborne_from_kmh": 101,
+   "top_kmh": 130,
+   "climb_ms": 24.0,
+   "neutral_mm": 168.7,
+   "margin_mm": 48.7,
+   "cg_mm": 217.4
+  },
+  {
+   "payload_g": 250,
+   "h": 2400,
+   "dT": 0,
+   "rho": 0.967,
+   "kg": 2.58,
+   "tw": 2.17,
+   "hover_W": 485,
+   "hover_min": 22.7,
+   "best_endurance": {
+    "kmh": 50,
+    "W": 498,
+    "min": 22.1,
+    "deg": 51.9
+   },
+   "best_range": {
+    "kmh": 83,
+    "W": 537,
+    "km": 28.4
+   },
+   "at_100": {
+    "W": 759,
+    "min": 14.5,
+    "deg": 12.9
+   },
+   "wingborne_from_kmh": 108,
+   "top_kmh": 130,
+   "climb_ms": 22.5,
+   "neutral_mm": 168.7,
+   "margin_mm": 34.9,
+   "cg_mm": 203.6
+  },
+  {
+   "payload_g": 500,
+   "h": 2400,
+   "dT": 0,
+   "rho": 0.967,
+   "kg": 2.83,
+   "tw": 1.97,
+   "hover_W": 557,
+   "hover_min": 19.8,
+   "best_endurance": {
+    "kmh": 50,
+    "W": 555,
+    "min": 19.8,
+    "deg": 53.7
+   },
+   "best_range": {
+    "kmh": 86,
+    "W": 604,
+    "km": 26.1
+   },
+   "at_100": {
+    "W": 785,
+    "min": 14.0,
+    "deg": 14.1
+   },
+   "wingborne_from_kmh": 112,
+   "top_kmh": 126,
+   "climb_ms": 20.5,
+   "neutral_mm": 168.7,
+   "margin_mm": 23.5,
+   "cg_mm": 192.2
+  }
+ ],
+ "standing_tip_over": {
+  "wind_ms": 27.9,
+  "side_CdA": 0.1058,
+  "cp_height_mm": 146,
+  "note": "props off, on open ground at 2,400 m; inside the cradle it is sheltered"
+ },
+ "hover_wind_2400": {
+  "wind at 0 deg to a wing": [
+   {
+    "V": 0.0,
+    "lean": 0.0,
+    "T_over_W": 1.0,
+    "thrust_left": 2.16,
+    "moment_Nm": 0.0
+   },
+   {
+    "V": 0.5,
+    "lean": 1.7,
+    "T_over_W": 1.0,
+    "thrust_left": 2.16,
+    "moment_Nm": 0.03
+   },
+   {
+    "V": 1.0,
+    "lean": 3.3,
+    "T_over_W": 1.0,
+    "thrust_left": 2.17,
+    "moment_Nm": 0.05
+   },
+   {
+    "V": 1.5,
+    "lean": 5.0,
+    "T_over_W": 0.99,
+    "thrust_left": 2.18,
+    "moment_Nm": 0.08
+   },
+   {
+    "V": 2.0,
+    "lean": 6.8,
+    "T_over_W": 0.99,
+    "thrust_left": 2.19,
+    "moment_Nm": 0.11
+   },
+   {
+    "V": 2.5,
+    "lean": 8.5,
+    "T_over_W": 0.98,
+    "thrust_left": 2.21,
+    "moment_Nm": 0.14
+   },
+   {
+    "V": 3.0,
+    "lean": 10.3,
+    "T_over_W": 0.97,
+    "thrust_left": 2.23,
+    "moment_Nm": 0.17
+   },
+   {
+    "V": 3.5,
+    "lean": 12.0,
+    "T_over_W": 0.96,
+    "thrust_left": 2.25,
+    "moment_Nm": 0.2
+   },
+   {
+    "V": 4.0,
+    "lean": 13.3,
+    "T_over_W": 0.95,
+    "thrust_left": 2.27,
+    "moment_Nm": 0.22
+   },
+   {
+    "V": 4.5,
+    "lean": 14.0,
+    "T_over_W": 0.95,
+    "thrust_left": 2.28,
+    "moment_Nm": 0.21
+   },
+   {
+    "V": 5.0,
+    "lean": 13.9,
+    "T_over_W": 0.97,
+    "thrust_left": 2.22,
+    "moment_Nm": 0.18
+   },
+   {
+    "V": 5.5,
+    "lean": 13.6,
+    "T_over_W": 0.98,
+    "thrust_left": 2.22,
+    "moment_Nm": 0.13
+   },
+   {
+    "V": 6.0,
+    "lean": 13.8,
+    "T_over_W": 0.97,
+    "thrust_left": 2.22,
+    "moment_Nm": 0.1
+   },
+   {
+    "V": 6.5,
+    "lean": 14.6,
+    "T_over_W": 0.97,
+    "thrust_left": 2.23,
+    "moment_Nm": 0.09
+   },
+   {
+    "V": 7.0,
+    "lean": 15.7,
+    "T_over_W": 0.97,
+    "thrust_left": 2.24,
+    "moment_Nm": 0.09
+   },
+   {
+    "V": 7.5,
+    "lean": 17.1,
+    "T_over_W": 0.96,
+    "thrust_left": 2.26,
+    "moment_Nm": 0.09
+   },
+   {
+    "V": 8.0,
+    "lean": 18.7,
+    "T_over_W": 0.95,
+    "thrust_left": 2.27,
+    "moment_Nm": 0.09
+   },
+   {
+    "V": 8.5,
+    "lean": 20.3,
+    "T_over_W": 0.94,
+    "thrust_left": 2.3,
+    "moment_Nm": 0.1
+   },
+   {
+    "V": 9.0,
+    "lean": 22.0,
+    "T_over_W": 0.93,
+    "thrust_left": 2.32,
+    "moment_Nm": 0.1
+   },
+   {
+    "V": 9.5,
+    "lean": 23.8,
+    "T_over_W": 0.92,
+    "thrust_left": 2.35,
+    "moment_Nm": 0.11
+   },
+   {
+    "V": 10.0,
+    "lean": 25.6,
+    "T_over_W": 0.91,
+    "thrust_left": 2.38,
+    "moment_Nm": 0.12
+   },
+   {
+    "V": 10.5,
+    "lean": 27.4,
+    "T_over_W": 0.9,
+    "thrust_left": 2.42,
+    "moment_Nm": 0.12
+   },
+   {
+    "V": 11.0,
+    "lean": 29.3,
+    "T_over_W": 0.88,
+    "thrust_left": 2.45,
+    "moment_Nm": 0.13
+   },
+   {
+    "V": 11.5,
+    "lean": 31.1,
+    "T_over_W": 0.87,
+    "thrust_left": 2.5,
+    "moment_Nm": 0.13
+   },
+   {
+    "V": 12.0,
+    "lean": 33.0,
+    "T_over_W": 0.85,
+    "thrust_left": 2.54,
+    "moment_Nm": 0.14
+   },
+   {
+    "V": 12.5,
+    "lean": 34.8,
+    "T_over_W": 0.84,
+    "thrust_left": 2.59,
+    "moment_Nm": 0.14
+   }
+  ],
+  "wind at 45 deg to a wing": [
+   {
+    "V": 0.0,
+    "lean": 0.0,
+    "T_over_W": 1.0,
+    "thrust_left": 2.16,
+    "moment_Nm": 0.0
+   },
+   {
+    "V": 0.5,
+    "lean": 1.7,
+    "T_over_W": 1.0,
+    "thrust_left": 2.16,
+    "moment_Nm": 0.02
+   },
+   {
+    "V": 1.0,
+    "lean": 3.3,
+    "T_over_W": 1.0,
+    "thrust_left": 2.17,
+    "moment_Nm": 0.04
+   },
+   {
+    "V": 1.5,
+    "lean": 5.0,
+    "T_over_W": 0.99,
+    "thrust_left": 2.18,
+    "moment_Nm": 0.06
+   },
+   {
+    "V": 2.0,
+    "lean": 6.7,
+    "T_over_W": 0.99,
+    "thrust_left": 2.19,
+    "moment_Nm": 0.08
+   },
+   {
+    "V": 2.5,
+    "lean": 8.2,
+    "T_over_W": 0.98,
+    "thrust_left": 2.2,
+    "moment_Nm": 0.1
+   },
+   {
+    "V": 3.0,
+    "lean": 9.1,
+    "T_over_W": 0.98,
+    "thrust_left": 2.21,
+    "moment_Nm": 0.1
+   },
+   {
+    "V": 3.5,
+    "lean": 8.8,
+    "T_over_W": 0.99,
+    "thrust_left": 2.19,
+    "moment_Nm": 0.08
+   },
+   {
+    "V": 4.0,
+    "lean": 8.5,
+    "T_over_W": 0.99,
+    "thrust_left": 2.18,
+    "moment_Nm": 0.05
+   },
+   {
+    "V": 4.5,
+    "lean": 9.0,
+    "T_over_W": 0.99,
+    "thrust_left": 2.19,
+    "moment_Nm": 0.05
+   },
+   {
+    "V": 5.0,
+    "lean": 10.0,
+    "T_over_W": 0.99,
+    "thrust_left": 2.19,
+    "moment_Nm": 0.05
+   },
+   {
+    "V": 5.5,
+    "lean": 11.3,
+    "T_over_W": 0.98,
+    "thrust_left": 2.2,
+    "moment_Nm": 0.05
+   },
+   {
+    "V": 6.0,
+    "lean": 12.7,
+    "T_over_W": 0.98,
+    "thrust_left": 2.21,
+    "moment_Nm": 0.06
+   },
+   {
+    "V": 6.5,
+    "lean": 14.1,
+    "T_over_W": 0.97,
+    "thrust_left": 2.22,
+    "moment_Nm": 0.06
+   },
+   {
+    "V": 7.0,
+    "lean": 15.7,
+    "T_over_W": 0.97,
+    "thrust_left": 2.24,
+    "moment_Nm": 0.07
+   },
+   {
+    "V": 7.5,
+    "lean": 17.3,
+    "T_over_W": 0.96,
+    "thrust_left": 2.26,
+    "moment_Nm": 0.08
+   },
+   {
+    "V": 8.0,
+    "lean": 19.0,
+    "T_over_W": 0.95,
+    "thrust_left": 2.28,
+    "moment_Nm": 0.09
+   },
+   {
+    "V": 8.5,
+    "lean": 20.7,
+    "T_over_W": 0.94,
+    "thrust_left": 2.3,
+    "moment_Nm": 0.09
+   },
+   {
+    "V": 9.0,
+    "lean": 22.5,
+    "T_over_W": 0.93,
+    "thrust_left": 2.33,
+    "moment_Nm": 0.1
+   },
+   {
+    "V": 9.5,
+    "lean": 24.3,
+    "T_over_W": 0.92,
+    "thrust_left": 2.36,
+    "moment_Nm": 0.1
+   },
+   {
+    "V": 10.0,
+    "lean": 26.1,
+    "T_over_W": 0.91,
+    "thrust_left": 2.39,
+    "moment_Nm": 0.11
+   },
+   {
+    "V": 10.5,
+    "lean": 28.0,
+    "T_over_W": 0.89,
+    "thrust_left": 2.43,
+    "moment_Nm": 0.12
+   },
+   {
+    "V": 11.0,
+    "lean": 29.9,
+    "T_over_W": 0.88,
+    "thrust_left": 2.47,
+    "moment_Nm": 0.12
+   },
+   {
+    "V": 11.5,
+    "lean": 31.8,
+    "T_over_W": 0.86,
+    "thrust_left": 2.51,
+    "moment_Nm": 0.13
+   },
+   {
+    "V": 12.0,
+    "lean": 33.7,
+    "T_over_W": 0.85,
+    "thrust_left": 2.56,
+    "moment_Nm": 0.13
+   }
+  ]
+ },
+ "hover_wind_3500_hot": {
+  "wind at 0 deg to a wing": [
+   {
+    "V": 0.0,
+    "lean": 0.0,
+    "T_over_W": 1.0,
+    "thrust_left": 2.06,
+    "moment_Nm": 0.0
+   },
+   {
+    "V": 0.5,
+    "lean": 1.6,
+    "T_over_W": 1.0,
+    "thrust_left": 2.06,
+    "moment_Nm": 0.02
+   },
+   {
+    "V": 1.0,
+    "lean": 3.1,
+    "T_over_W": 1.0,
+    "thrust_left": 2.07,
+    "moment_Nm": 0.05
+   },
+   {
+    "V": 1.5,
+    "lean": 4.7,
+    "T_over_W": 1.0,
+    "thrust_left": 2.08,
+    "moment_Nm": 0.07
+   },
+   {
+    "V": 2.0,
+    "lean": 6.3,
+    "T_over_W": 0.99,
+    "thrust_left": 2.09,
+    "moment_Nm": 0.1
+   },
+   {
+    "V": 2.5,
+    "lean": 7.9,
+    "T_over_W": 0.98,
+    "thrust_left": 2.1,
+    "moment_Nm": 0.13
+   },
+   {
+    "V": 3.0,
+    "lean": 9.6,
+    "T_over_W": 0.98,
+    "thrust_left": 2.12,
+    "moment_Nm": 0.16
+   },
+   {
+    "V": 3.5,
+    "lean": 11.2,
+    "T_over_W": 0.97,
+    "thrust_left": 2.14,
+    "moment_Nm": 0.18
+   },
+   {
+    "V": 4.0,
+    "lean": 12.7,
+    "T_over_W": 0.96,
+    "thrust_left": 2.16,
+    "moment_Nm": 0.2
+   },
+   {
+    "V": 4.5,
+    "lean": 13.9,
+    "T_over_W": 0.95,
+    "thrust_left": 2.18,
+    "moment_Nm": 0.21
+   },
+   {
+    "V": 5.0,
+    "lean": 14.5,
+    "T_over_W": 0.95,
+    "thrust_left": 2.19,
+    "moment_Nm": 0.21
+   },
+   {
+    "V": 5.5,
+    "lean": 14.4,
+    "T_over_W": 0.97,
+    "thrust_left": 2.13,
+    "moment_Nm": 0.17
+   },
+   {
+    "V": 6.0,
+    "lean": 14.1,
+    "T_over_W": 0.97,
+    "thrust_left": 2.13,
+    "moment_Nm": 0.13
+   },
+   {
+    "V": 6.5,
+    "lean": 14.3,
+    "T_over_W": 0.97,
+    "thrust_left": 2.13,
+    "moment_Nm": 0.11
+   },
+   {
+    "V": 7.0,
+    "lean": 14.9,
+    "T_over_W": 0.97,
+    "thrust_left": 2.13,
+    "moment_Nm": 0.09
+   },
+   {
+    "V": 7.5,
+    "lean": 15.9,
+    "T_over_W": 0.97,
+    "thrust_left": 2.14,
+    "moment_Nm": 0.08
+   },
+   {
+    "V": 8.0,
+    "lean": 17.2,
+    "T_over_W": 0.96,
+    "thrust_left": 2.16,
+    "moment_Nm": 0.08
+   },
+   {
+    "V": 8.5,
+    "lean": 18.5,
+    "T_over_W": 0.95,
+    "thrust_left": 2.17,
+    "moment_Nm": 0.09
+   },
+   {
+    "V": 9.0,
+    "lean": 20.0,
+    "T_over_W": 0.94,
+    "thrust_left": 2.19,
+    "moment_Nm": 0.09
+   },
+   {
+    "V": 9.5,
+    "lean": 21.5,
+    "T_over_W": 0.94,
+    "thrust_left": 2.21,
+    "moment_Nm": 0.09
+   },
+   {
+    "V": 10.0,
+    "lean": 23.1,
+    "T_over_W": 0.93,
+    "thrust_left": 2.23,
+    "moment_Nm": 0.1
+   },
+   {
+    "V": 10.5,
+    "lean": 24.8,
+    "T_over_W": 0.92,
+    "thrust_left": 2.26,
+    "moment_Nm": 0.1
+   },
+   {
+    "V": 11.0,
+    "lean": 26.4,
+    "T_over_W": 0.9,
+    "thrust_left": 2.29,
+    "moment_Nm": 0.11
+   },
+   {
+    "V": 11.5,
+    "lean": 28.1,
+    "T_over_W": 0.89,
+    "thrust_left": 2.32,
+    "moment_Nm": 0.11
+   },
+   {
+    "V": 12.0,
+    "lean": 29.8,
+    "T_over_W": 0.88,
+    "thrust_left": 2.36,
+    "moment_Nm": 0.12
+   },
+   {
+    "V": 12.5,
+    "lean": 31.5,
+    "T_over_W": 0.86,
+    "thrust_left": 2.39,
+    "moment_Nm": 0.12
+   },
+   {
+    "V": 13.0,
+    "lean": 33.2,
+    "T_over_W": 0.85,
+    "thrust_left": 2.43,
+    "moment_Nm": 0.13
+   },
+   {
+    "V": 13.5,
+    "lean": 34.9,
+    "T_over_W": 0.83,
+    "thrust_left": 2.48,
+    "moment_Nm": 0.13
+   }
+  ],
+  "wind at 45 deg to a wing": [
+   {
+    "V": 0.0,
+    "lean": 0.0,
+    "T_over_W": 1.0,
+    "thrust_left": 2.06,
+    "moment_Nm": 0.0
+   },
+   {
+    "V": 0.5,
+    "lean": 1.6,
+    "T_over_W": 1.0,
+    "thrust_left": 2.06,
+    "moment_Nm": 0.02
+   },
+   {
+    "V": 1.0,
+    "lean": 3.1,
+    "T_over_W": 1.0,
+    "thrust_left": 2.07,
+    "moment_Nm": 0.03
+   },
+   {
+    "V": 1.5,
+    "lean": 4.7,
+    "T_over_W": 1.0,
+    "thrust_left": 2.08,
+    "moment_Nm": 0.05
+   },
+   {
+    "V": 2.0,
+    "lean": 6.3,
+    "T_over_W": 0.99,
+    "thrust_left": 2.09,
+    "moment_Nm": 0.07
+   },
+   {
+    "V": 2.5,
+    "lean": 7.8,
+    "T_over_W": 0.98,
+    "thrust_left": 2.1,
+    "moment_Nm": 0.09
+   },
+   {
+    "V": 3.0,
+    "lean": 9.0,
+    "T_over_W": 0.98,
+    "thrust_left": 2.11,
+    "moment_Nm": 0.1
+   },
+   {
+    "V": 3.5,
+    "lean": 9.4,
+    "T_over_W": 0.98,
+    "thrust_left": 2.12,
+    "moment_Nm": 0.1
+   },
+   {
+    "V": 4.0,
+    "lean": 8.9,
+    "T_over_W": 0.99,
+    "thrust_left": 2.09,
+    "moment_Nm": 0.07
+   },
+   {
+    "V": 4.5,
+    "lean": 8.9,
+    "T_over_W": 0.99,
+    "thrust_left": 2.09,
+    "moment_Nm": 0.05
+   },
+   {
+    "V": 5.0,
+    "lean": 9.5,
+    "T_over_W": 0.99,
+    "thrust_left": 2.09,
+    "moment_Nm": 0.04
+   },
+   {
+    "V": 5.5,
+    "lean": 10.5,
+    "T_over_W": 0.99,
+    "thrust_left": 2.1,
+    "moment_Nm": 0.04
+   },
+   {
+    "V": 6.0,
+    "lean": 11.6,
+    "T_over_W": 0.98,
+    "thrust_left": 2.11,
+    "moment_Nm": 0.05
+   },
+   {
+    "V": 6.5,
+    "lean": 12.9,
+    "T_over_W": 0.98,
+    "thrust_left": 2.11,
+    "moment_Nm": 0.05
+   },
+   {
+    "V": 7.0,
+    "lean": 14.3,
+    "T_over_W": 0.97,
+    "thrust_left": 2.13,
+    "moment_Nm": 0.06
+   },
+   {
+    "V": 7.5,
+    "lean": 15.7,
+    "T_over_W": 0.97,
+    "thrust_left": 2.14,
+    "moment_Nm": 0.06
+   },
+   {
+    "V": 8.0,
+    "lean": 17.2,
+    "T_over_W": 0.96,
+    "thrust_left": 2.16,
+    "moment_Nm": 0.07
+   },
+   {
+    "V": 8.5,
+    "lean": 18.7,
+    "T_over_W": 0.95,
+    "thrust_left": 2.17,
+    "moment_Nm": 0.08
+   },
+   {
+    "V": 9.0,
+    "lean": 20.3,
+    "T_over_W": 0.94,
+    "thrust_left": 2.19,
+    "moment_Nm": 0.08
+   },
+   {
+    "V": 9.5,
+    "lean": 21.9,
+    "T_over_W": 0.93,
+    "thrust_left": 2.22,
+    "moment_Nm": 0.09
+   },
+   {
+    "V": 10.0,
+    "lean": 23.6,
+    "T_over_W": 0.92,
+    "thrust_left": 2.24,
+    "moment_Nm": 0.09
+   },
+   {
+    "V": 10.5,
+    "lean": 25.3,
+    "T_over_W": 0.91,
+    "thrust_left": 2.27,
+    "moment_Nm": 0.1
+   },
+   {
+    "V": 11.0,
+    "lean": 27.0,
+    "T_over_W": 0.9,
+    "thrust_left": 2.3,
+    "moment_Nm": 0.1
+   },
+   {
+    "V": 11.5,
+    "lean": 28.7,
+    "T_over_W": 0.89,
+    "thrust_left": 2.33,
+    "moment_Nm": 0.11
+   },
+   {
+    "V": 12.0,
+    "lean": 30.4,
+    "T_over_W": 0.87,
+    "thrust_left": 2.37,
+    "moment_Nm": 0.11
+   },
+   {
+    "V": 12.5,
+    "lean": 32.1,
+    "T_over_W": 0.86,
+    "thrust_left": 2.41,
+    "moment_Nm": 0.12
+   },
+   {
+    "V": 13.0,
+    "lean": 33.8,
+    "T_over_W": 0.84,
+    "thrust_left": 2.45,
+    "moment_Nm": 0.12
+   }
+  ]
+ },
+ "gust_authority_3500_hot": [
+  {
+   "gust": 3,
+   "moment_Nm": 0.16,
+   "available_Nm": 3.29,
+   "ratio": 21.0
+  },
+  {
+   "gust": 5,
+   "moment_Nm": 0.17,
+   "available_Nm": 3.29,
+   "ratio": 18.8
+  },
+  {
+   "gust": 8,
+   "moment_Nm": 0.09,
+   "available_Nm": 3.29,
+   "ratio": 38.5
+  },
+  {
+   "gust": 10,
+   "moment_Nm": 0.12,
+   "available_Nm": 3.29,
+   "ratio": 27.2
+  },
+  {
+   "gust": 12,
+   "moment_Nm": 0.16,
+   "available_Nm": 3.29,
+   "ratio": 20.5
+  },
+  {
+   "gust": 15,
+   "moment_Nm": 0.22,
+   "available_Nm": 3.29,
+   "ratio": 15.0
+  }
+ ],
+ "structure": {
+  "spar_stress_full_thrust_MPa": 302,
+  "spar_strength_MPa": 600.0,
+  "spar_safety_full_thrust": 2.0,
+  "side_load_3g_stress_MPa": 35,
+  "side_safety": 17.2,
+  "wing_bending_freq_Hz": 35,
+  "motor_hover_Hz": 150,
+  "note": "spar alone carries thrust here; the printed wing adds a lot in-plane"
+ },
+ "heat": {
+  "skin": [
+   {
+    "colour": "black",
+    "skin_C_at_40C_air": 74
+   },
+   {
+    "colour": "grey",
+    "skin_C_at_40C_air": 65
+   },
+   {
+    "colour": "white",
+    "skin_C_at_40C_air": 51
+   }
+  ],
+  "softens_C": {
+   "PETG_CF": 70,
+   "PETG": 72,
+   "ASA": 94,
+   "ASA_CF": 100,
+   "PA12_CF": 150
+  }
+ }
+}

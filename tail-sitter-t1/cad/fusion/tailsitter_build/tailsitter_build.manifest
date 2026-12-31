@@ -1,0 +1,11 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"author": "Deplar",
+	"description": {
+		"": "Builds a parametric, printable tail-sitter VTOL drone (sensors or ballast only)."
+	},
+	"supportedOS": "windows|mac",
+	"editEnabled": true,
+	"iconFilename": ""
+}

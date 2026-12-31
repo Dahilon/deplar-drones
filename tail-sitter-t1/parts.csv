@@ -1,0 +1,35 @@
+name,material,mass_g_each,make_or_buy,qty,note
+Skirt,ASA,97.8,make,1,180 x 180 x 90 mm; fits 220 bed: yes
+CylinderHalfA,ASA,69.2,make,1,55 x 110 x 250 mm; fits 220 bed: yes
+CylinderHalfB,ASA,84.0,make,1,55 x 110 x 250 mm; fits 220 bed: yes
+BatteryHatch,ASA,14.5,make,1,9 x 54 x 153 mm; fits 220 bed: yes
+Nose,ASA,73.0,make,1,110 x 110 x 120 mm; fits 220 bed: yes
+NoseCap,ASA,31.7,make,1,67 x 67 x 64 mm; fits 220 bed: yes
+Wing_FB,"ASA wing (2 walls, 8 % infill)",48.0,make,2,158 x 12 x 120 mm; fits 220 bed: yes
+Wing_LR,"ASA wing (2 walls, 8 % infill)",48.0,make,2,158 x 12 x 120 mm; fits 220 bed: yes
+Pod_FB,"ASA pod (3 walls, 25 % infill)",33.6,make,2,36 x 36 x 180 mm; fits 220 bed: yes
+Pod_LR,"ASA pod (3 walls, 25 % infill)",33.6,make,2,36 x 36 x 180 mm; fits 220 bed: yes
+RingBay,ASA,15.3,make,1,106 x 105 x 3 mm; fits 220 bed: yes
+Ring1,ASA,15.3,make,1,106 x 105 x 3 mm; fits 220 bed: yes
+Ring2,ASA,15.3,make,1,106 x 105 x 3 mm; fits 220 bed: yes
+Ring3,ASA,15.3,make,1,106 x 105 x 3 mm; fits 220 bed: yes
+BatterySled1,ASA,23.1,make,1,73 x 50 x 43 mm; fits 220 bed: yes
+BatterySled2,ASA,23.1,make,1,73 x 50 x 43 mm; fits 220 bed: yes
+BottomDoor,ASA,33.1,make,1,144 x 144 x 2 mm; fits 220 bed: yes
+PayloadRails,ASA,17.7,make,1,99 x 99 x 130 mm; fits 220 bed: yes
+Motor T-Motor 2812 KV900,,77,buy,4,
+Propeller T-Motor C9.5x5x3 (pair),,11,buy,3,"2 pairs fly, 1 spare pair"
+Flight controller H743 + 4-in-1 60 A ESC stack (ArduPilot),,42,buy,1,any ArduPilot-supported H743 board with a 4-in-1 60 A controller
+Molicel P50B 21700 cell,,70,buy,12,"two 6S1P modules of 3 x 2 cells, joined in parallel = 6S2P"
+"Nickel strip, balance leads, XT60/XT90, fish paper, wrap",,,buy,1,
+GPS M10 with compass,,12,buy,1,
+ExpressLRS 2.4 GHz receiver (MAVLink telemetry),,5,buy,1,
+Airspeed sensor Matek ASPD-4525,,8,buy,1,needed for wing-borne flight
+"Rangefinder (landing), TFmini-S class",,6,buy,1,
+Nose camera + analog video transmitter,,25,buy,1,
+"Carbon tube 6 x 4 mm, 1 m",,,buy,1,
+"Carbon rod 3 mm, 1 m",,,buy,1,
+ASA filament 1 kg,,,buy,1,
+"M3 screws, brass heat-set inserts, quarter-turn latches",,,buy,1,
+"Pogo pins and pads (nose cap, payload, charge pins)",,,buy,1,
+"Wire, silicone 14/18 AWG, heat shrink",,,buy,1,

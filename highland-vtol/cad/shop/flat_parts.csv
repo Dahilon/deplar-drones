@@ -1,0 +1,25 @@
+part,qty,material,thickness_mm,size_mm,file
+Rib_C1_end,1,birch or good poplar plywood,4.0,330.0 x 51.7,Rib_C1_end.dxf
+Rib_C2_boom,1,birch or good poplar plywood,4.0,330.0 x 51.7,Rib_C2_boom.dxf
+Rib_C3_boom,1,birch or good poplar plywood,4.0,330.0 x 51.7,Rib_C3_boom.dxf
+Rib_C4_body,1,birch or good poplar plywood,4.0,330.0 x 51.7,Rib_C4_body.dxf
+Rib_C5_body,1,birch or good poplar plywood,4.0,330.0 x 51.7,Rib_C5_body.dxf
+Rib_C6_boom,1,birch or good poplar plywood,4.0,330.0 x 51.7,Rib_C6_boom.dxf
+Rib_C7_boom,1,birch or good poplar plywood,4.0,330.0 x 51.7,Rib_C7_boom.dxf
+Rib_C8_end,1,birch or good poplar plywood,4.0,330.0 x 51.7,Rib_C8_end.dxf
+Rib_O1_root,2,birch or good poplar plywood,4.0,329.9 x 51.6,Rib_O1_root.dxf
+Rib_O2_mid,2,birch or good poplar plywood,4.0,206.5 x 43.4,Rib_O2_mid.dxf
+Rib_O3_tip,2,birch or good poplar plywood,3.0,210.4 x 33.0,Rib_O3_tip.dxf
+Tailplane_rib,2,birch or good poplar plywood,4.0,124.5 x 18.8,Tailplane_rib.dxf
+Fin_root_rib,2,birch or good poplar plywood,6.0,190.0 x 19.1,Fin_root_rib.dxf
+Frame_F1,1,birch or good poplar plywood,4.0,149.6 x 162.9,Frame_F1.dxf
+Frame_F2,1,birch or good poplar plywood,4.0,168.4 x 155.3,Frame_F2.dxf
+Frame_F3,1,birch or good poplar plywood,4.0,168.4 x 155.1,Frame_F3.dxf
+Frame_F4,1,birch or good poplar plywood,4.0,168.2 x 137.6,Frame_F4.dxf
+Frame_F5,1,birch or good poplar plywood,4.0,147.1 x 132.5,Frame_F5.dxf
+Tray,1,birch or good poplar plywood,4.0,722.9 x 158.2,Tray.dxf
+Wing_seat_1,1,birch or good poplar plywood,6.0,40.0 x 161.9,Wing_seat_1.dxf
+Wing_seat_2,1,birch or good poplar plywood,6.0,39.5 x 145.8,Wing_seat_2.dxf
+Firewall,1,birch or good poplar plywood,6.0,102.5 x 103.6,Firewall.dxf
+Motor_plate_F,2,aluminium sheet,3.0,68.0 x 50.0,Motor_plate_F.dxf
+Motor_plate_A,2,aluminium sheet,3.0,68.0 x 50.0,Motor_plate_A.dxf

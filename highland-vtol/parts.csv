@@ -1,0 +1,30 @@
+name,buy_or_material,qty,used_for,note
+"Lift motor, T-Motor MN501-S KV360",buy,4,Lift,Weigh 175 g; measure the screw circle before drilling
+"Lift propeller 20 x 6 in carbon, pair (one each way)",buy,2 pairs,Lift,"Size for thin highland air. Below about 1,500 m use 18 x 6.1 in, or the motor can overload"
+"Speed controller 60 A, 6S",buy,4,Lift motors,
+"Cruise motor, T-Motor AT4120 KV500 long shaft",buy,1,Forward flight,
+Cruise propeller 15 x 8 in electric,buy,1,Forward flight,Mounted at the back with its printed face forward. Buy spares; it breaks first
+"Speed controller 80 A, 6S",buy,1,Cruise motor,
+Battery cell Molicel P50B 21700,buy,36,Two 6S3P packs,Lithium cells ship as dangerous goods. Have the packs welded by someone who does this work
+Autopilot Pixhawk 6C + analog power module (PM02 V3 12S),buy,1,Control,Not the PM02D: the maker says it does not work with the 6C
+"GPS + compass, DroneCAN",buy,1,Control,CAN because the cable to the tail is 1.2 m
+"Airspeed sensor + pitot tube, Matek ASPD-4525 class",buy,1,Control,Without it this aircraft must not fly on the wing
+"Laser height sensor, TF-Luna / TFmini class",buy,1,Landing,
+"Servo, metal gear, 23 x 12 x 28 mm, 3 kg.cm or more",buy,4,"Ailerons, elevators",
+"Radio with video, SIYI MK15 class (hand controller + air unit)",buy,1,Control and video,Check radio approval in your country
+"Camera on gimbal, SIYI ZR10 (10x optical zoom)",buy,1,Camera,
+"Silicone wire, XT90 / bullet plugs, heat shrink",buy,1 set,Wiring,
+"Aluminium tube 25 mm outside, 1.5 mm wall, 6063-T6",material,one 6 m bar,Both booms and the wing spar (4.68 m),Ask for T6. If only T5: use 2 mm wall
+Aluminium flat bar 30 x 5 mm,material,1.4 m,Landing gear,
+Aluminium tube 10 x 1 mm; rod 8 mm; rod 6 mm,material,0.9 m; 0.3 m; 0.15 m,Tail tube and pins,
+Aluminium sheet 3 mm,material,150 x 150 mm,4 motor plates,
+"Plywood 4 mm, birch or good poplar",material,one sheet 1200 x 800 mm,"Ribs, frames, tray",Cut from cad/shop/flat_dxf
+Plywood 6 mm,material,300 x 300 mm,"Firewall, wing seats, fin ribs, gear pads",
+"EPS foam, fine bead, 20 kg/m3",material,4 blocks 1000 x 350 x 60 mm and 1 of 1000 x 400 x 30 mm,Wing and tail,
+"Glass cloth about 100 g/m2, plain weave",material,8 m2,"Wing (2 layers), tail (1 layer)",
+Glass cloth about 200 g/m2,material,2.5 m2,"Body shell, 3 layers, in a mould",
+Epoxy laminating resin + hardener,material,2.5 kg,All skins,Never polyester on EPS foam: it melts it
+ASA printing plastic (PETG only for trial fits),material,0.8 kg,"22 printed parts, 605 g finished",Files in cad/shop/print_stl
+"Screws M3, M4, M5 with lock nuts, T-nuts",material,1 set,All joints,Grade 8.8
+Rubber from a tyre or hose,material,small piece,"Four feet, one wedge",
+"Filler, primer, white or light grey paint",material,1 l,Finish,Light colours only: dark paint in the sun softens foam and epoxy

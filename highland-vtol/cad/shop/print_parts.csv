@@ -1,0 +1,12 @@
+part,qty,closed,size_mm,grams_each,file
+Boom_saddle_1,2,True,40 x 52 x 15,12,Boom_saddle_1.stl
+Boom_saddle_cap_1,2,True,40 x 52 x 18,17,Boom_saddle_cap_1.stl
+Boom_saddle_2,2,True,41 x 52 x 25,23,Boom_saddle_2.stl
+Boom_saddle_cap_2,2,True,40 x 52 x 18,17,Boom_saddle_cap_2.stl
+Boom_cap_F,2,True,25 x 25 x 26,5,Boom_cap_F.stl
+Boom_cap_A,2,True,25 x 25 x 26,5,Boom_cap_A.stl
+Motor_block_F_top,2,True,68 x 50 x 18,32,Motor_block_F_top.stl
+Motor_block_F_low,2,True,68 x 50 x 18,32,Motor_block_F_low.stl
+Motor_block_A_top,2,True,68 x 50 x 18,32,Motor_block_A_top.stl
+Motor_block_A_low,2,True,68 x 50 x 18,32,Motor_block_A_low.stl
+Tail_block,2,True,60 x 140 x 34,97,Tail_block.stl

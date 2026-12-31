@@ -1,0 +1,1929 @@
+{
+ "mass": 11397.268979856031,
+ "import_mass": 5510.930470963891,
+ "cg": [
+  102.52875843575902,
+  -0.15835307321223852,
+  -61.45045643441265
+ ],
+ "inertia_kgm2": [
+  [
+   1.1544937151032748,
+   -0.0008785116112146143,
+   -0.0774642699166626
+  ],
+  [
+   -0.0008785116112146143,
+   1.173729215250208,
+   -0.00026623351547945003
+  ],
+  [
+   -0.0774642699166626,
+   -0.00026623351547945003,
+   2.231358198571683
+  ]
+ ],
+ "groups": {
+  "wing": 2012.593227337202,
+  "boom": 1418.6636414117918,
+  "electronics": 337.0,
+  "power": 4372.930470963891,
+  "tail": 438.8969566212221,
+  "body": 980.3648666501696,
+  "gear": 635.8198168717557,
+  "payload": 381.0,
+  "loose": 820.0
+ },
+ "overlaps": [
+  [
+   "Hatch_rail_L",
+   "Body_shell_upper",
+   22.92035470257653
+  ]
+ ],
+ "loose": [
+  [
+   "Wiring, plugs",
+   420.0,
+   [
+    90.0,
+    0.0,
+    -55.0
+   ],
+   "IMPORT",
+   "silicone wire 10-14 AWG + plugs, ESTIMATE"
+  ],
+  [
+   "Screws, nuts, washers",
+   140.0,
+   [
+    170.0,
+    0.0,
+    -50.0
+   ],
+   "LOCAL",
+   "ESTIMATE"
+  ],
+  [
+   "Glue, filler, paint",
+   260.0,
+   [
+    190.0,
+    0.0,
+    -20.0
+   ],
+   "LOCAL",
+   "ESTIMATE"
+  ]
+ ],
+ "parts": [
+  {
+   "name": "Spar_tube",
+   "mat": "alu",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 493.05740296762593,
+   "vol": 182613.85295097256,
+   "why": "",
+   "size": [
+    25.0,
+    1650.0,
+    25.0
+   ]
+  },
+  {
+   "name": "Boom_tube_R",
+   "mat": "alu",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 452.71634272482123,
+   "vol": 167672.71952771157,
+   "why": "",
+   "size": [
+    1515.0,
+    25.0,
+    25.0
+   ]
+  },
+  {
+   "name": "Boom_tube_L",
+   "mat": "alu",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 452.71634272482123,
+   "vol": 167672.71952771157,
+   "why": "",
+   "size": [
+    1515.0,
+    25.0,
+    25.0
+   ]
+  },
+  {
+   "name": "Wing_pin_8mm_R",
+   "mat": "alu",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 20.345373172100626,
+   "vol": 7535.323397074305,
+   "why": "",
+   "size": [
+    8.0,
+    150.0,
+    8.0
+   ]
+  },
+  {
+   "name": "Wing_pin_8mm_L",
+   "mat": "alu",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 20.345373172100626,
+   "vol": 7535.323397074305,
+   "why": "",
+   "size": [
+    8.0,
+    150.0,
+    8.0
+   ]
+  },
+  {
+   "name": "Wing_centre_foam_1",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 8.44701682090282,
+   "vol": 178043.27981550436,
+   "why": "",
+   "size": [
+    330.0,
+    17.0,
+    51.7
+   ]
+  },
+  {
+   "name": "Wing_centre_foam_2",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 22.34200521993472,
+   "vol": 470917.0079037612,
+   "why": "",
+   "size": [
+    330.0,
+    50.0,
+    51.7
+   ]
+  },
+  {
+   "name": "Wing_centre_foam_3",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 153.79448255256233,
+   "vol": 3241626.5613947185,
+   "why": "",
+   "size": [
+    330.0,
+    309.0,
+    51.7
+   ]
+  },
+  {
+   "name": "Wing_centre_foam_4",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 54.81342517942798,
+   "vol": 1155338.2932442233,
+   "why": "",
+   "size": [
+    330.0,
+    116.0,
+    51.7
+   ]
+  },
+  {
+   "name": "Wing_centre_foam_5",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 153.79448255256227,
+   "vol": 3241626.5613947175,
+   "why": "",
+   "size": [
+    330.0,
+    309.0,
+    51.7
+   ]
+  },
+  {
+   "name": "Wing_centre_foam_6",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 22.34200521993472,
+   "vol": 470917.0079037612,
+   "why": "",
+   "size": [
+    330.0,
+    50.0,
+    51.7
+   ]
+  },
+  {
+   "name": "Wing_centre_foam_7",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 8.447016820902817,
+   "vol": 178043.27981550433,
+   "why": "",
+   "size": [
+    330.0,
+    17.0,
+    51.7
+   ]
+  },
+  {
+   "name": "Rib_C1_end",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 25.590336937333614,
+   "vol": 39369.74913435941,
+   "why": "",
+   "size": [
+    330.0,
+    4.0,
+    51.7
+   ]
+  },
+  {
+   "name": "Rib_C2_boom",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 27.239316874060044,
+   "vol": 41906.641344707765,
+   "why": "",
+   "size": [
+    330.0,
+    4.0,
+    51.7
+   ]
+  },
+  {
+   "name": "Rib_C3_boom",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 27.239316874060044,
+   "vol": 41906.641344707765,
+   "why": "",
+   "size": [
+    330.0,
+    4.0,
+    51.7
+   ]
+  },
+  {
+   "name": "Rib_C4_body",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 25.7275614558305,
+   "vol": 39580.86377820077,
+   "why": "",
+   "size": [
+    330.0,
+    4.0,
+    51.7
+   ]
+  },
+  {
+   "name": "Rib_C5_body",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 25.72756145583047,
+   "vol": 39580.86377820073,
+   "why": "",
+   "size": [
+    330.0,
+    4.0,
+    51.7
+   ]
+  },
+  {
+   "name": "Rib_C6_boom",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 27.239316874060044,
+   "vol": 41906.641344707765,
+   "why": "",
+   "size": [
+    330.0,
+    4.0,
+    51.7
+   ]
+  },
+  {
+   "name": "Rib_C7_boom",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 27.239316874060044,
+   "vol": 41906.641344707765,
+   "why": "",
+   "size": [
+    330.0,
+    4.0,
+    51.7
+   ]
+  },
+  {
+   "name": "Rib_C8_end",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 25.590336937333625,
+   "vol": 39369.74913435942,
+   "why": "",
+   "size": [
+    330.0,
+    4.0,
+    51.7
+   ]
+  },
+  {
+   "name": "Boom_plate_L",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 33.189230938703794,
+   "vol": 51060.355290313535,
+   "why": "",
+   "size": [
+    257.0,
+    50.0,
+    15.3
+   ]
+  },
+  {
+   "name": "Boom_plate_R",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 33.189230938703794,
+   "vol": 51060.35529031353,
+   "why": "",
+   "size": [
+    257.0,
+    50.0,
+    15.3
+   ]
+  },
+  {
+   "name": "Wing_bolt_pad_top_1",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 9.540811912665436,
+   "vol": 14678.17217333144,
+   "why": "",
+   "size": [
+    32.0,
+    116.0,
+    10.5
+   ]
+  },
+  {
+   "name": "Wing_bolt_pad_top_2",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 9.540812624850245,
+   "vol": 14678.17326900038,
+   "why": "",
+   "size": [
+    32.0,
+    116.0,
+    11.5
+   ]
+  },
+  {
+   "name": "Wing_bolt_pad_low_1",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 9.540814481627567,
+   "vol": 14678.176125580872,
+   "why": "",
+   "size": [
+    32.0,
+    116.0,
+    4.5
+   ]
+  },
+  {
+   "name": "Wing_bolt_pad_low_2",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 9.540811867824374,
+   "vol": 14678.172104345193,
+   "why": "",
+   "size": [
+    32.0,
+    116.0,
+    5.6
+   ]
+  },
+  {
+   "name": "Rib_O1_root_R",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 27.48429927727608,
+   "vol": 42283.53734965551,
+   "why": "",
+   "size": [
+    329.9,
+    4.0,
+    51.6
+   ]
+  },
+  {
+   "name": "Rib_O1_root_L",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 27.48429927727608,
+   "vol": 42283.53734965551,
+   "why": "",
+   "size": [
+    329.9,
+    4.0,
+    51.6
+   ]
+  },
+  {
+   "name": "Rib_O2_mid_R",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 16.827950363233708,
+   "vol": 25889.154404974935,
+   "why": "",
+   "size": [
+    206.5,
+    4.0,
+    43.4
+   ]
+  },
+  {
+   "name": "Rib_O2_mid_L",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 16.827950363233708,
+   "vol": 25889.154404974935,
+   "why": "",
+   "size": [
+    206.5,
+    4.0,
+    43.4
+   ]
+  },
+  {
+   "name": "Rib_O3_tip_R",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 8.945664798706447,
+   "vol": 13762.561228779152,
+   "why": "",
+   "size": [
+    210.4,
+    3.0,
+    33.0
+   ]
+  },
+  {
+   "name": "Rib_O3_tip_L",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 8.945664798706447,
+   "vol": 13762.561228779152,
+   "why": "",
+   "size": [
+    210.4,
+    3.0,
+    33.0
+   ]
+  },
+  {
+   "name": "Wing_outer_foam_1_R",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 154.6305727601646,
+   "vol": 3194495.584282151,
+   "why": "",
+   "size": [
+    329.4,
+    368.5,
+    51.6
+   ]
+  },
+  {
+   "name": "Wing_outer_foam_1_L",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 154.6305727601646,
+   "vol": 3194495.584282151,
+   "why": "",
+   "size": [
+    329.4,
+    368.5,
+    51.6
+   ]
+  },
+  {
+   "name": "Wing_outer_foam_2_R",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 123.10129706984154,
+   "vol": 2543135.829412907,
+   "why": "",
+   "size": [
+    235.8,
+    470.0,
+    43.3
+   ]
+  },
+  {
+   "name": "Wing_outer_foam_2_L",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 123.10129706984154,
+   "vol": 2543135.829412907,
+   "why": "",
+   "size": [
+    235.8,
+    470.0,
+    43.3
+   ]
+  },
+  {
+   "name": "Aileron_R",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 32.88881497324958,
+   "vol": 317865.5266941826,
+   "why": "",
+   "size": [
+    100.1,
+    460.0,
+    22.7
+   ]
+  },
+  {
+   "name": "Aileron_L",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 32.88881497324958,
+   "vol": 317865.5266941826,
+   "why": "",
+   "size": [
+    100.1,
+    460.0,
+    22.7
+   ]
+  },
+  {
+   "name": "Wing_tip_R",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 5.486334063629857,
+   "vol": 81260.39883886522,
+   "why": "",
+   "size": [
+    210.0,
+    21.8,
+    32.9
+   ]
+  },
+  {
+   "name": "Wing_tip_L",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "wing",
+   "mass": 5.486334063629857,
+   "vol": 81260.39883886522,
+   "why": "",
+   "size": [
+    210.0,
+    21.8,
+    32.9
+   ]
+  },
+  {
+   "name": "Servo_aileron_R",
+   "mat": "servo",
+   "src": "IMPORT",
+   "grp": "electronics",
+   "mass": 25.0,
+   "vol": 7452.0,
+   "why": "mini metal-gear servo class, ESTIMATE",
+   "size": [
+    23.0,
+    27.0,
+    12.0
+   ]
+  },
+  {
+   "name": "Servo_aileron_L",
+   "mat": "servo",
+   "src": "IMPORT",
+   "grp": "electronics",
+   "mass": 25.0,
+   "vol": 7452.0,
+   "why": "mini metal-gear servo class, ESTIMATE",
+   "size": [
+    23.0,
+    27.0,
+    12.0
+   ]
+  },
+  {
+   "name": "Boom_saddle_1_R",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 11.539386277334618,
+   "vol": 19608.133011613623,
+   "why": "",
+   "size": [
+    40.0,
+    52.0,
+    14.6
+   ]
+  },
+  {
+   "name": "Boom_saddle_1_L",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 11.539386277334618,
+   "vol": 19608.133011613623,
+   "why": "",
+   "size": [
+    40.0,
+    52.0,
+    14.6
+   ]
+  },
+  {
+   "name": "Boom_saddle_cap_1_R",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 16.6127636661614,
+   "vol": 28228.995184641288,
+   "why": "",
+   "size": [
+    40.0,
+    52.0,
+    18.5
+   ]
+  },
+  {
+   "name": "Boom_saddle_cap_1_L",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 16.6127636661614,
+   "vol": 28228.995184641288,
+   "why": "",
+   "size": [
+    40.0,
+    52.0,
+    18.5
+   ]
+  },
+  {
+   "name": "Boom_saddle_2_R",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 22.946635771867477,
+   "vol": 38991.73453163547,
+   "why": "",
+   "size": [
+    40.0,
+    52.0,
+    24.8
+   ]
+  },
+  {
+   "name": "Boom_saddle_2_L",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 22.946635771867477,
+   "vol": 38991.73453163547,
+   "why": "",
+   "size": [
+    40.0,
+    52.0,
+    24.8
+   ]
+  },
+  {
+   "name": "Boom_saddle_cap_2_R",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 16.6127636661614,
+   "vol": 28228.995184641288,
+   "why": "",
+   "size": [
+    40.0,
+    52.0,
+    18.5
+   ]
+  },
+  {
+   "name": "Boom_saddle_cap_2_L",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 16.6127636661614,
+   "vol": 28228.995184641288,
+   "why": "",
+   "size": [
+    40.0,
+    52.0,
+    18.5
+   ]
+  },
+  {
+   "name": "Boom_cap_F_R",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 4.9674892608813375,
+   "vol": 9285.026655852967,
+   "why": "",
+   "size": [
+    26.5,
+    25.0,
+    25.0
+   ]
+  },
+  {
+   "name": "Boom_cap_F_L",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 4.9674892608813375,
+   "vol": 9285.026655852967,
+   "why": "",
+   "size": [
+    26.5,
+    25.0,
+    25.0
+   ]
+  },
+  {
+   "name": "Boom_cap_A_R",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 4.967405673706473,
+   "vol": 9284.87041814294,
+   "why": "",
+   "size": [
+    26.5,
+    25.0,
+    25.0
+   ]
+  },
+  {
+   "name": "Boom_cap_A_L",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 4.967405673706473,
+   "vol": 9284.87041814294,
+   "why": "",
+   "size": [
+    26.5,
+    25.0,
+    25.0
+   ]
+  },
+  {
+   "name": "Motor_block_F_top_R",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 31.786872065467296,
+   "vol": 42439.08152932884,
+   "why": "",
+   "size": [
+    68.0,
+    50.0,
+    17.5
+   ]
+  },
+  {
+   "name": "Motor_block_F_top_L",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 31.786872065467296,
+   "vol": 42439.08152932884,
+   "why": "",
+   "size": [
+    68.0,
+    50.0,
+    17.5
+   ]
+  },
+  {
+   "name": "Motor_block_F_low_R",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 31.786872065467293,
+   "vol": 42439.08152932883,
+   "why": "",
+   "size": [
+    68.0,
+    50.0,
+    17.5
+   ]
+  },
+  {
+   "name": "Motor_block_F_low_L",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 31.786872065467293,
+   "vol": 42439.08152932883,
+   "why": "",
+   "size": [
+    68.0,
+    50.0,
+    17.5
+   ]
+  },
+  {
+   "name": "Motor_plate_F_R",
+   "mat": "alu",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 25.9107727015461,
+   "vol": 9596.582482054111,
+   "why": "",
+   "size": [
+    68.0,
+    50.0,
+    3.0
+   ]
+  },
+  {
+   "name": "Motor_plate_F_L",
+   "mat": "alu",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 25.9107727015461,
+   "vol": 9596.582482054111,
+   "why": "",
+   "size": [
+    68.0,
+    50.0,
+    3.0
+   ]
+  },
+  {
+   "name": "Lift_motor_F_R",
+   "mat": "motor",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 175.0,
+   "vol": 66023.91474152249,
+   "why": "T-Motor MN501-S KV360: 175 g with cable, 55.6 x 33.9 mm, maker page",
+   "size": [
+    55.6,
+    55.6,
+    39.4
+   ]
+  },
+  {
+   "name": "Lift_motor_F_L",
+   "mat": "motor",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 175.0,
+   "vol": 66023.91474152249,
+   "why": "T-Motor MN501-S KV360: 175 g with cable, 55.6 x 33.9 mm, maker page",
+   "size": [
+    55.6,
+    55.6,
+    39.4
+   ]
+  },
+  {
+   "name": "Lift_prop_F_R",
+   "mat": "carbon",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 36.0,
+   "vol": 62762.00808322718,
+   "why": "20 x 6 in carbon, ESTIMATE",
+   "size": [
+    500.4,
+    46.3,
+    17.5
+   ]
+  },
+  {
+   "name": "Lift_prop_F_L",
+   "mat": "carbon",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 36.0,
+   "vol": 62762.00808322718,
+   "why": "20 x 6 in carbon, ESTIMATE",
+   "size": [
+    500.4,
+    46.3,
+    17.5
+   ]
+  },
+  {
+   "name": "ESC_lift_F_R",
+   "mat": "esc",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 48.0,
+   "vol": 23295.999999999996,
+   "why": "60 A 6S ESC, ESTIMATE",
+   "size": [
+    64.0,
+    28.0,
+    13.0
+   ]
+  },
+  {
+   "name": "ESC_lift_F_L",
+   "mat": "esc",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 48.0,
+   "vol": 23295.999999999996,
+   "why": "60 A 6S ESC, ESTIMATE",
+   "size": [
+    64.0,
+    28.0,
+    13.0
+   ]
+  },
+  {
+   "name": "Motor_block_A_top_R",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 31.786872065467307,
+   "vol": 42439.08152932885,
+   "why": "",
+   "size": [
+    68.0,
+    50.0,
+    17.5
+   ]
+  },
+  {
+   "name": "Motor_block_A_top_L",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 31.786872065467307,
+   "vol": 42439.08152932885,
+   "why": "",
+   "size": [
+    68.0,
+    50.0,
+    17.5
+   ]
+  },
+  {
+   "name": "Motor_block_A_low_R",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 31.786872065467293,
+   "vol": 42439.08152932883,
+   "why": "",
+   "size": [
+    68.0,
+    50.0,
+    17.5
+   ]
+  },
+  {
+   "name": "Motor_block_A_low_L",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 31.786872065467293,
+   "vol": 42439.08152932883,
+   "why": "",
+   "size": [
+    68.0,
+    50.0,
+    17.5
+   ]
+  },
+  {
+   "name": "Motor_plate_A_R",
+   "mat": "alu",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 25.910772701546097,
+   "vol": 9596.58248205411,
+   "why": "",
+   "size": [
+    68.0,
+    50.0,
+    3.0
+   ]
+  },
+  {
+   "name": "Motor_plate_A_L",
+   "mat": "alu",
+   "src": "LOCAL",
+   "grp": "boom",
+   "mass": 25.910772701546097,
+   "vol": 9596.58248205411,
+   "why": "",
+   "size": [
+    68.0,
+    50.0,
+    3.0
+   ]
+  },
+  {
+   "name": "Lift_motor_A_R",
+   "mat": "motor",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 175.0,
+   "vol": 66023.91474152249,
+   "why": "T-Motor MN501-S KV360: 175 g with cable, 55.6 x 33.9 mm, maker page",
+   "size": [
+    55.6,
+    55.6,
+    39.4
+   ]
+  },
+  {
+   "name": "Lift_motor_A_L",
+   "mat": "motor",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 175.0,
+   "vol": 66023.91474152249,
+   "why": "T-Motor MN501-S KV360: 175 g with cable, 55.6 x 33.9 mm, maker page",
+   "size": [
+    55.6,
+    55.6,
+    39.4
+   ]
+  },
+  {
+   "name": "Lift_prop_A_R",
+   "mat": "carbon",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 36.0,
+   "vol": 62764.06096934467,
+   "why": "20 x 6 in carbon, ESTIMATE",
+   "size": [
+    500.4,
+    46.3,
+    17.5
+   ]
+  },
+  {
+   "name": "Lift_prop_A_L",
+   "mat": "carbon",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 36.0,
+   "vol": 62764.06096934467,
+   "why": "20 x 6 in carbon, ESTIMATE",
+   "size": [
+    500.4,
+    46.3,
+    17.5
+   ]
+  },
+  {
+   "name": "ESC_lift_A_R",
+   "mat": "esc",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 48.0,
+   "vol": 23295.999999999996,
+   "why": "60 A 6S ESC, ESTIMATE",
+   "size": [
+    64.0,
+    28.0,
+    13.0
+   ]
+  },
+  {
+   "name": "ESC_lift_A_L",
+   "mat": "esc",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 48.0,
+   "vol": 23295.999999999996,
+   "why": "60 A 6S ESC, ESTIMATE",
+   "size": [
+    64.0,
+    28.0,
+    13.0
+   ]
+  },
+  {
+   "name": "Tail_tube_10mm",
+   "mat": "alu",
+   "src": "LOCAL",
+   "grp": "tail",
+   "mass": 63.01979340058194,
+   "vol": 23340.664222437754,
+   "why": "",
+   "size": [
+    10.0,
+    826.0,
+    10.0
+   ]
+  },
+  {
+   "name": "Tail_pin_6mm_R",
+   "mat": "alu",
+   "src": "LOCAL",
+   "grp": "tail",
+   "mass": 4.5777089637226505,
+   "vol": 1695.4477643417224,
+   "why": "",
+   "size": [
+    6.0,
+    60.0,
+    6.0
+   ]
+  },
+  {
+   "name": "Tail_pin_6mm_L",
+   "mat": "alu",
+   "src": "LOCAL",
+   "grp": "tail",
+   "mass": 4.5777089637226505,
+   "vol": 1695.4477643417224,
+   "why": "",
+   "size": [
+    6.0,
+    60.0,
+    6.0
+   ]
+  },
+  {
+   "name": "Tailplane_foam",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "tail",
+   "mass": 69.51385522676723,
+   "vol": 1277431.32920303,
+   "why": "",
+   "size": [
+    179.9,
+    752.0,
+    18.8
+   ]
+  },
+  {
+   "name": "Elevator_R",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "tail",
+   "mass": 10.981927500478871,
+   "vol": 121656.6521087402,
+   "why": "",
+   "size": [
+    53.9,
+    368.0,
+    11.5
+   ]
+  },
+  {
+   "name": "Elevator_L",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "tail",
+   "mass": 10.981927500478871,
+   "vol": 121656.65210874024,
+   "why": "",
+   "size": [
+    53.9,
+    368.0,
+    11.5
+   ]
+  },
+  {
+   "name": "Tailplane_rib_L",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "tail",
+   "mass": 4.635107786833152,
+   "vol": 7130.935056666388,
+   "why": "",
+   "size": [
+    124.5,
+    4.0,
+    18.8
+   ]
+  },
+  {
+   "name": "Tailplane_rib_R",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "tail",
+   "mass": 4.635107786833151,
+   "vol": 7130.935056666387,
+   "why": "",
+   "size": [
+    124.5,
+    4.0,
+    18.8
+   ]
+  },
+  {
+   "name": "Servo_elevator_R",
+   "mat": "servo",
+   "src": "IMPORT",
+   "grp": "electronics",
+   "mass": 25.0,
+   "vol": 8383.5,
+   "why": "same servo as aileron, ESTIMATE",
+   "size": [
+    23.0,
+    27.0,
+    13.5
+   ]
+  },
+  {
+   "name": "Servo_elevator_L",
+   "mat": "servo",
+   "src": "IMPORT",
+   "grp": "electronics",
+   "mass": 25.0,
+   "vol": 8383.5,
+   "why": "same servo as aileron, ESTIMATE",
+   "size": [
+    23.0,
+    27.0,
+    13.5
+   ]
+  },
+  {
+   "name": "Tail_block_R",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "tail",
+   "mass": 97.46391110715379,
+   "vol": 202417.260866363,
+   "why": "",
+   "size": [
+    140.0,
+    34.5,
+    59.5
+   ]
+  },
+  {
+   "name": "Tail_block_L",
+   "mat": "asa",
+   "src": "LOCAL",
+   "grp": "tail",
+   "mass": 97.46391110715379,
+   "vol": 202417.260866363,
+   "why": "",
+   "size": [
+    140.0,
+    34.5,
+    59.5
+   ]
+  },
+  {
+   "name": "Fin_root_rib_R",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "tail",
+   "mass": 9.546834788158593,
+   "vol": 14687.438135628607,
+   "why": "",
+   "size": [
+    190.0,
+    19.1,
+    6.0
+   ]
+  },
+  {
+   "name": "Fin_root_rib_L",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "tail",
+   "mass": 9.546834788158593,
+   "vol": 14687.438135628607,
+   "why": "",
+   "size": [
+    190.0,
+    19.1,
+    6.0
+   ]
+  },
+  {
+   "name": "Fin_foam_R",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "tail",
+   "mass": 25.976163850589444,
+   "vol": 420027.32035387994,
+   "why": "",
+   "size": [
+    188.4,
+    19.0,
+    243.7
+   ]
+  },
+  {
+   "name": "Fin_foam_L",
+   "mat": "eps",
+   "src": "LOCAL",
+   "grp": "tail",
+   "mass": 25.976163850589444,
+   "vol": 420027.32035387994,
+   "why": "",
+   "size": [
+    188.4,
+    19.0,
+    243.7
+   ]
+  },
+  {
+   "name": "GPS_compass_CAN",
+   "mat": "elec",
+   "src": "IMPORT",
+   "grp": "electronics",
+   "mass": 40.0,
+   "vol": 8841.44611923385,
+   "why": "DroneCAN GPS + compass, ESTIMATE",
+   "size": [
+    32.0,
+    32.0,
+    11.0
+   ]
+  },
+  {
+   "name": "Body_shell_lower",
+   "mat": "glass",
+   "src": "LOCAL",
+   "grp": "body",
+   "mass": 318.7779933626759,
+   "vol": 187516.466683927,
+   "why": "",
+   "size": [
+    871.3,
+    170.5,
+    97.2
+   ]
+  },
+  {
+   "name": "Body_shell_upper",
+   "mat": "glass",
+   "src": "LOCAL",
+   "grp": "body",
+   "mass": 157.38683013862567,
+   "vol": 92580.48831683863,
+   "why": "",
+   "size": [
+    869.4,
+    170.5,
+    94.8
+   ]
+  },
+  {
+   "name": "Wing_root_cover",
+   "mat": "glass",
+   "src": "LOCAL",
+   "grp": "body",
+   "mass": 19.995323036740338,
+   "vol": 11761.954727494318,
+   "why": "",
+   "size": [
+    177.4,
+    104.0,
+    35.4
+   ]
+  },
+  {
+   "name": "Hatch",
+   "mat": "glass",
+   "src": "LOCAL",
+   "grp": "body",
+   "mass": 67.16237115980918,
+   "vol": 39507.27715282893,
+   "why": "",
+   "size": [
+    296.8,
+    141.7,
+    31.7
+   ]
+  },
+  {
+   "name": "Frame_F1",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "body",
+   "mass": 47.47683741859996,
+   "vol": 73041.28833630764,
+   "why": "",
+   "size": [
+    4.0,
+    149.6,
+    162.9
+   ]
+  },
+  {
+   "name": "Frame_F2",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "body",
+   "mass": 16.28665206001964,
+   "vol": 25056.387784645605,
+   "why": "",
+   "size": [
+    4.0,
+    168.4,
+    155.3
+   ]
+  },
+  {
+   "name": "Frame_F3",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "body",
+   "mass": 16.0368150574015,
+   "vol": 24672.02316523308,
+   "why": "",
+   "size": [
+    4.0,
+    168.4,
+    155.1
+   ]
+  },
+  {
+   "name": "Frame_F4",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "body",
+   "mass": 17.197690094515675,
+   "vol": 26457.984760793348,
+   "why": "",
+   "size": [
+    4.0,
+    168.2,
+    137.6
+   ]
+  },
+  {
+   "name": "Frame_F5",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "body",
+   "mass": 16.228416027707734,
+   "vol": 24966.793888781132,
+   "why": "",
+   "size": [
+    4.0,
+    147.1,
+    132.5
+   ]
+  },
+  {
+   "name": "Tray",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "body",
+   "mass": 193.81645845242784,
+   "vol": 298179.166849889,
+   "why": "",
+   "size": [
+    722.9,
+    158.2,
+    4.0
+   ]
+  },
+  {
+   "name": "Hatch_rail_R",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "body",
+   "mass": 15.489022557151971,
+   "vol": 23829.265472541494,
+   "why": "",
+   "size": [
+    318.5,
+    10.8,
+    11.5
+   ]
+  },
+  {
+   "name": "Hatch_rail_L",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "body",
+   "mass": 15.489022557151971,
+   "vol": 23829.265472541494,
+   "why": "",
+   "size": [
+    318.5,
+    10.8,
+    11.5
+   ]
+  },
+  {
+   "name": "Wing_seat_1",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "body",
+   "mass": 24.818181131944012,
+   "vol": 38181.81712606771,
+   "why": "",
+   "size": [
+    40.0,
+    161.9,
+    6.0
+   ]
+  },
+  {
+   "name": "Wing_seat_2",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "body",
+   "mass": 21.117187711454637,
+   "vol": 32487.981094545597,
+   "why": "",
+   "size": [
+    39.5,
+    145.8,
+    6.0
+   ]
+  },
+  {
+   "name": "Firewall",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "body",
+   "mass": 33.08606588394356,
+   "vol": 50901.63982145163,
+   "why": "",
+   "size": [
+    6.0,
+    102.5,
+    103.6
+   ]
+  },
+  {
+   "name": "Cruise_motor",
+   "mat": "motor",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 304.0,
+   "vol": 74150.2721765998,
+   "why": "T-Motor AT4120 KV500 class; 304 g is the store figure for the KV250 long shaft",
+   "size": [
+    57.0,
+    49.6,
+    49.6
+   ]
+  },
+  {
+   "name": "Cruise_prop",
+   "mat": "nylon",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 60.0,
+   "vol": 25630.932217865837,
+   "why": "APC 15 x 8 E class, ESTIMATE",
+   "size": [
+    15.3,
+    375.3,
+    32.3
+   ]
+  },
+  {
+   "name": "Prop_nut",
+   "mat": "alu",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 4.650470963890885,
+   "vol": 1722.3966532929203,
+   "why": "",
+   "size": [
+    16.0,
+    18.0,
+    18.0
+   ]
+  },
+  {
+   "name": "Gear_bar_1",
+   "mat": "alu_strip",
+   "src": "LOCAL",
+   "grp": "gear",
+   "mass": 256.83430278062957,
+   "vol": 95123.81584467762,
+   "why": "",
+   "size": [
+    30.0,
+    506.0,
+    162.5
+   ]
+  },
+  {
+   "name": "Gear_pad_1",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "gear",
+   "mass": 13.431842049011042,
+   "vol": 20664.372383093913,
+   "why": "",
+   "size": [
+    36.0,
+    92.2,
+    9.0
+   ]
+  },
+  {
+   "name": "Gear_foot_1L",
+   "mat": "rubber",
+   "src": "LOCAL",
+   "grp": "gear",
+   "mass": 15.437600000000002,
+   "vol": 13424.000000000002,
+   "why": "",
+   "size": [
+    38.0,
+    28.0,
+    16.0
+   ]
+  },
+  {
+   "name": "Gear_foot_1R",
+   "mat": "rubber",
+   "src": "LOCAL",
+   "grp": "gear",
+   "mass": 15.4376,
+   "vol": 13424.0,
+   "why": "",
+   "size": [
+    38.0,
+    28.0,
+    16.0
+   ]
+  },
+  {
+   "name": "Gear_bar_2",
+   "mat": "alu_strip",
+   "src": "LOCAL",
+   "grp": "gear",
+   "mass": 260.9600968656361,
+   "vol": 96651.88772801336,
+   "why": "",
+   "size": [
+    30.0,
+    506.0,
+    169.6
+   ]
+  },
+  {
+   "name": "Gear_pad_2",
+   "mat": "ply",
+   "src": "LOCAL",
+   "grp": "gear",
+   "mass": 6.674497875831934,
+   "vol": 10268.458270510668,
+   "why": "",
+   "size": [
+    36.0,
+    88.9,
+    9.0
+   ]
+  },
+  {
+   "name": "Gear_wedge_2",
+   "mat": "rubber",
+   "src": "LOCAL",
+   "grp": "gear",
+   "mass": 36.16867730064727,
+   "vol": 31451.023739693275,
+   "why": "",
+   "size": [
+    30.0,
+    116.0,
+    25.3
+   ]
+  },
+  {
+   "name": "Gear_foot_2L",
+   "mat": "rubber",
+   "src": "LOCAL",
+   "grp": "gear",
+   "mass": 15.437600000000002,
+   "vol": 13424.000000000002,
+   "why": "",
+   "size": [
+    38.0,
+    28.0,
+    16.0
+   ]
+  },
+  {
+   "name": "Gear_foot_2R",
+   "mat": "rubber",
+   "src": "LOCAL",
+   "grp": "gear",
+   "mass": 15.4376,
+   "vol": 13424.0,
+   "why": "",
+   "size": [
+    38.0,
+    28.0,
+    16.0
+   ]
+  },
+  {
+   "name": "Battery_6S3P_R",
+   "mat": "cells",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 1444.1399999999999,
+   "vol": 764400.0,
+   "why": "18 x Molicel P50B at 71 g (datasheet maximum) + 13 % for strip, wire, wrap; cells imported, pack welded here",
+   "size": [
+    140.0,
+    70.0,
+    78.0
+   ]
+  },
+  {
+   "name": "Battery_6S3P_L",
+   "mat": "cells",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 1444.1399999999999,
+   "vol": 764400.0,
+   "why": "18 x Molicel P50B at 71 g (datasheet maximum) + 13 % for strip, wire, wrap; cells imported, pack welded here",
+   "size": [
+    140.0,
+    70.0,
+    78.0
+   ]
+  },
+  {
+   "name": "Camera_gimbal",
+   "mat": "camera",
+   "src": "IMPORT",
+   "grp": "payload",
+   "mass": 381.0,
+   "vol": 273088.24111024255,
+   "why": "SIYI ZR10: 381 g, 121 x 101 x 78 mm from a shop page",
+   "size": [
+    78.0,
+    79.0,
+    110.5
+   ]
+  },
+  {
+   "name": "Autopilot",
+   "mat": "elec",
+   "src": "IMPORT",
+   "grp": "electronics",
+   "mass": 45.0,
+   "vol": 47871.999999999985,
+   "why": "Pixhawk 6C class, ESTIMATE",
+   "size": [
+    85.0,
+    44.0,
+    12.8
+   ]
+  },
+  {
+   "name": "Power_module",
+   "mat": "elec",
+   "src": "IMPORT",
+   "grp": "electronics",
+   "mass": 25.0,
+   "vol": 5309.999999999998,
+   "why": "analog 6S-12S module, ESTIMATE",
+   "size": [
+    18.0,
+    25.0,
+    11.8
+   ]
+  },
+  {
+   "name": "Radio_video_link",
+   "mat": "elec",
+   "src": "IMPORT",
+   "grp": "electronics",
+   "mass": 95.0,
+   "vol": 63199.99999999999,
+   "why": "one link for control + telemetry + video (SIYI MK15/HM30 air unit class), ESTIMATE",
+   "size": [
+    80.0,
+    50.0,
+    15.8
+   ]
+  },
+  {
+   "name": "ESC_cruise",
+   "mat": "esc",
+   "src": "IMPORT",
+   "grp": "power",
+   "mass": 80.0,
+   "vol": 37603.99999999999,
+   "why": "80 A 6S ESC, ESTIMATE",
+   "size": [
+    70.0,
+    34.0,
+    15.8
+   ]
+  },
+  {
+   "name": "Airspeed_sensor",
+   "mat": "elec",
+   "src": "IMPORT",
+   "grp": "electronics",
+   "mass": 12.0,
+   "vol": 3919.9999999999986,
+   "why": "ASPD-4525 class, ESTIMATE",
+   "size": [
+    25.0,
+    16.0,
+    9.8
+   ]
+  },
+  {
+   "name": "Pitot_tube",
+   "mat": "alu",
+   "src": "IMPORT",
+   "grp": "electronics",
+   "mass": 8.0,
+   "vol": 1444.2703177725753,
+   "why": "",
+   "size": [
+    92.0,
+    6.0,
+    6.0
+   ]
+  },
+  {
+   "name": "Rangefinder",
+   "mat": "elec",
+   "src": "IMPORT",
+   "grp": "electronics",
+   "mass": 12.0,
+   "vol": 22785.0,
+   "why": "TF-Luna / TFmini class, ESTIMATE",
+   "size": [
+    35.0,
+    42.0,
+    15.5
+   ]
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+# Guardian settings for ArduPilot (stable ArduPlane 4.7.x). Set from Guardian's
+# modelled numbers (sim/study.py). Tuned in the simulator only. NOT FLOWN, and no Guardian exists. The lines that differ between
+# the two packs are in sim/fly.py (PACKSET): capacity, low and critical levels, voltage range, current limit (LiPo 110 A, Li-ion 60 A). The values below are for the Li-ion pack.
+# ---- type: copter tail-sitter, no moving surfaces, all four motors steer all the time
+Q_ENABLE,1
+Q_FRAME_CLASS,1
+Q_FRAME_TYPE,1
+Q_TAILSIT_ENABLE,2
+Q_TAILSIT_MOTMX,15
+SERVO1_FUNCTION,33
+SERVO2_FUNCTION,34
+SERVO3_FUNCTION,35
+SERVO4_FUNCTION,36
+SERVO5_FUNCTION,94
+SERVO5_MIN,1000
+SERVO5_MAX,2000
+SCR_ENABLE,1
+# ---- motors and battery
+Q_M_PWM_TYPE,6
+Q_M_PWM_MIN,1000
+Q_M_PWM_MAX,2000
+Q_M_SPIN_ARM,0.05
+Q_M_SPIN_MIN,0.07
+Q_M_THST_EXPO,0.65
+Q_M_THST_HOVER,0.25
+Q_M_HOVER_LEARN,2
+Q_M_BAT_VOLT_MAX,24.6
+Q_M_BAT_VOLT_MIN,15.6
+Q_M_BAT_CURR_MAX,60
+BATT_CAPACITY,5000
+BATT_LOW_MAH,1500
+BATT_CRT_MAH,750
+BATT_LOW_VOLT,18.0
+BATT_CRT_VOLT,17.1
+BATT_FS_LOW_ACT,1
+BATT_FS_CRT_ACT,4
+# ---- hover control
+Q_A_RAT_RLL_P,0.11
+Q_A_RAT_RLL_I,0.11
+Q_A_RAT_RLL_D,0.002
+Q_A_RAT_PIT_P,0.11
+Q_A_RAT_PIT_I,0.11
+Q_A_RAT_PIT_D,0.002
+Q_A_RAT_YAW_P,0.35
+Q_A_RAT_YAW_I,0.05
+Q_A_ANG_RLL_P,7
+Q_A_ANG_PIT_P,7
+Q_A_ANG_YAW_P,3
+# it must lean a lot to hold against wind (about 24 deg at 10 m/s), so leave room
+Q_A_ANGLE_MAX,45
+Q_LOIT_ANG_MAX,40
+Q_P_NE_VEL_P,2
+Q_P_NE_VEL_I,1
+Q_LOIT_SPEED_MS,5
+Q_P_NE_POS_P,1
+# ---- gentle landing
+Q_LAND_FINAL_SPD,0.3
+Q_LAND_FINAL_ALT,5
+Q_PILOT_SPD_UP,5
+Q_PILOT_SPD_DN,1.5
+# ---- forward flight. Indicated speeds: true speed is 13 % higher at 2,500 m, 22 % at 3,500 m on a hot day.
+# Speeds come from sim/study.py: the wings carry the whole weight from about 105 km/h (29 m/s), and full power on the Li-ion pack
+# gives about 120 km/h (33 m/s). It steers with its motors, so it must never cruise near full power: nothing is left to steer with.
+# Above a certain speed it wobbles, and then crashes (docs/DESIGN_NOTES.md). AIRSPEED_MAX is the fastest speed that stayed steady
+# in the simulator from a full battery to a low one: 26.5 (95 km/h) for Li-ion, 29 (104 km/h) for LiPo. Do not raise it.
+AIRSPEED_MIN,24
+AIRSPEED_CRUISE,26
+AIRSPEED_MAX,26.5
+ARSPD_USE,1
+TRIM_THROTTLE,45
+THR_MAX,100
+# SAFETY: no control surfaces, it steers only by running some motors faster than others, so the motors must never
+# drop to idle in fast flight (found in the simulator). Keep 15 % as the floor
+THR_MIN,15
+ROLL_LIMIT_DEG,30
+PTCH_LIM_MAX_DEG,25
+PTCH_LIM_MIN_DEG,-20
+# the autopilot also uses this to limit how fast it speeds up
+TECS_CLMB_MAX,5
+TECS_SINK_MIN,2
+TECS_SINK_MAX,8
+# the stub wings need about 12 degrees nose-up at 100 km/h (sim/study.py), so tell the height control that this is level
+PTCH_TRIM_DEG,12
+TECS_PTCH_DAMP,0.7
+TECS_TIME_CONST,3
+TECS_SPDWEIGHT,0.5
+TECS_INTEG_GAIN,0.2
+PTCH2SRV_TCONST,0.3
+NAVL1_PERIOD,16
+WP_RADIUS,70
+# a wide circle: tighter needs a steep bank and much more power
+WP_LOITER_RAD,220
+# without this the autopilot makes every circle 28 % wider at 2,500 m, and the camera ends up too far away
+NAVL1_LIM_BANK,35
+# ---- switching between hover and fast flight
+Q_TAILSIT_ANGLE,60
+Q_TAILSIT_RAT_FW,40
+Q_TAILSIT_ANG_VT,60
+# stand up fast, with a little less than hover throttle, so the speed does not turn into height
+Q_TAILSIT_RAT_VT,80
+Q_TAILSIT_THR_VT,35
+Q_TRANS_DECEL,4
+Q_ASSIST_SPEED,0
+# ---- home
+Q_RTL_MODE,1
+Q_RTL_ALT,25
+RTL_ALTITUDE,80
+# ---- three-position mode switch on radio channel 5: hover that holds its place / forward flight / come home and land
+FLTMODE_CH,5
+FLTMODE1,19
+FLTMODE2,19
+FLTMODE3,5
+FLTMODE4,5
+FLTMODE5,21
+FLTMODE6,21
+# ---- what happens when something goes wrong (simulator: sim/results/sitl.json)
+# radio or ground station lost for 5 s: fly home and land
+FS_SHORT_ACTN,0
+FS_LONG_ACTN,1
+FS_LONG_TIMEOUT,5
+FS_GCS_ENABL,1
+THR_FAILSAFE,1
+# fence: 3 km circle round the takeoff point, 120 m high. Crossing it: fly home and land
+FENCE_ENABLE,1
+FENCE_TYPE,3
+FENCE_RADIUS,3000
+FENCE_ALT_MAX,120
+FENCE_ACTION,1
+FENCE_MARGIN,30

@@ -1,0 +1,27 @@
+name,material,mass_g_each,make_or_buy,qty,note
+Fuselage shell,molded glass or carbon skin,150.6,make,1,"1.5 mm, in a two-part mold; weight assumes 0.85 g/cm3 on average"
+Nose cone,molded glass skin,49.3,make,1,camera slot 22 mm wide; glass (not carbon) lets radio through
+Hatch cover,molded glass skin,4.2,make,1,held by 6 screws
+Air scoop,molded skin,2.8,make,2,cooling air for the electronics
+Wing,"foam core, thin skin",21.7,make,4,"110 mm chord, NACA 0022: symmetric, 22 % thick"
+Wing spar stub,"carbon tube 8 x 6 mm",5.9,buy,4,cut from one 1 m tube
+Pod,"foam core, thin skin",17.8,make,4,48 mm across
+Tail fin,"foam core, glass skin",4.0,make,4,5 mm thick
+Fin foot,printed TPU,2.2,make,4,wear part: print spares
+Motor mount,aluminium,5.6,make,4,16 mm screw pattern
+Bulkheads and battery floor,carbon or glass sheet,24.3,make,1 set,3 bulkheads and the fin root blocks
+Motor T-Motor F90 1300KV,,50.6,buy,4,weight with screws
+Propeller HQ 7 x 4 x 3,,9.0,buy,4,"two of each turning direction, mounted as pushers; buy spares"
+Battery Li-ion 6S1P Molicel P50B 21700,,440,buy,1,"6 cells, 5 Ah, 60 A at most; have it welded by someone who does this work"
+Battery LiPo 6S 3000 mAh 75C,,450,buy,1,the other choice: more power and less time
+4-in-1 speed controller 60 A and H7 flight controller,,37,buy,1,ArduPilot-supported board
+"Radio receiver, ExpressLRS",,6,buy,1,
+Video link,,23,buy,1,check that its power and frequency are legal where you fly
+Camera with tilt bracket and servo,,18.4,buy,1,
+GPS with compass,,12,buy,1,
+"Airspeed sensor with L-shaped pitot tube",,11,buy,1,
+Laser height sensor,,5,buy,1,looks out of the tail for landing
+Remote ID module,,5,buy,1,required in many countries
+Navigation lights,,1.5,buy,4,
+"Antennas, battery straps, screws, arm plug",,18,buy,1 set,
+"Wire, plugs, heat shrink",,105,buy,1 set,allowance that also covers small screws

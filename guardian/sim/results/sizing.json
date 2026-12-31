@@ -1,0 +1,1284 @@
+[
+ {
+  "combo": "T-Motor 2812 900KV + C9.5x5-3",
+  "pack": "Li-ion 6S1P Molicel P50B 5 Ah",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.534,
+  "cg_mm": 232.6,
+  "neutral_mm": 261.4,
+  "tw": 2.9,
+  "tw_limit": "battery",
+  "hover_W": 228,
+  "hover_min": 24.1,
+  "top": {
+   "kmh": 105,
+   "amps": 59,
+   "limit": "battery",
+   "deg": 11.9
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 60,
+   "W": 332,
+   "deg": 43.3,
+   "min": 16.7
+  },
+  "best_range": {
+   "kmh": 85,
+   "W": 469,
+   "deg": 18.5,
+   "km": 15.8
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 708,
+   "deg": 13.0,
+   "min": 8.4,
+   "km": 12.3
+  },
+  "at_120": null,
+  "at_150": null
+ },
+ {
+  "combo": "T-Motor 2812 900KV + C9.5x5-3",
+  "pack": "LiPo 6S 3000 mAh 75C",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.544,
+  "cg_mm": 233.0,
+  "neutral_mm": 261.4,
+  "tw": 4.89,
+  "tw_limit": "battery",
+  "hover_W": 230,
+  "hover_min": 13.9,
+  "top": {
+   "kmh": 145,
+   "amps": 102,
+   "limit": "propeller",
+   "deg": 6.6
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 60,
+   "W": 334,
+   "deg": 43.4,
+   "min": 9.7
+  },
+  "best_range": {
+   "kmh": 85,
+   "W": 470,
+   "deg": 18.7,
+   "km": 8.8
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 709,
+   "deg": 13.1,
+   "min": 5.1,
+   "km": 6.8
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 1181,
+   "deg": 9.4,
+   "min": 3.5,
+   "km": 4.9
+  },
+  "at_150": null
+ },
+ {
+  "combo": "EMAX Pro 2812 930KV + 8060-3",
+  "pack": "Li-ion 6S1P Molicel P50B 5 Ah",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.572,
+  "cg_mm": 230.5,
+  "neutral_mm": 268.6,
+  "tw": 2.59,
+  "tw_limit": "battery",
+  "hover_W": 356,
+  "hover_min": 15.5,
+  "top": {
+   "kmh": 135,
+   "amps": 46,
+   "limit": "battery",
+   "deg": 8.0
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 90,
+   "W": 339,
+   "deg": 17.2,
+   "min": 16.0
+  },
+  "best_range": {
+   "kmh": 90,
+   "W": 339,
+   "deg": 17.2,
+   "km": 22.5
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 399,
+   "deg": 13.9,
+   "min": 13.8,
+   "km": 21.3
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 569,
+   "deg": 9.9,
+   "min": 9.9,
+   "km": 17.9
+  },
+  "at_150": null
+ },
+ {
+  "combo": "EMAX Pro 2812 930KV + 8060-3",
+  "pack": "LiPo 6S 3000 mAh 75C",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.582,
+  "cg_mm": 230.8,
+  "neutral_mm": 268.6,
+  "tw": 4.48,
+  "tw_limit": "battery",
+  "hover_W": 358,
+  "hover_min": 8.9,
+  "top": {
+   "kmh": 185,
+   "amps": 78,
+   "limit": "propeller",
+   "deg": 4.4
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 90,
+   "W": 341,
+   "deg": 17.4,
+   "min": 9.1
+  },
+  "best_range": {
+   "kmh": 90,
+   "W": 341,
+   "deg": 17.4,
+   "km": 12.2
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 400,
+   "deg": 14.0,
+   "min": 7.9,
+   "km": 11.6
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 570,
+   "deg": 10.0,
+   "min": 5.9,
+   "km": 9.7
+  },
+  "at_150": {
+   "kmh": 150,
+   "W": 975,
+   "deg": 6.6,
+   "min": 3.8,
+   "km": 7.1
+  }
+ },
+ {
+  "combo": "EMAX Pro 2810 950KV + 8060-3",
+  "pack": "Li-ion 6S1P Molicel P50B 5 Ah",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.54,
+  "cg_mm": 232.3,
+  "neutral_mm": 268.6,
+  "tw": 2.6,
+  "tw_limit": "battery",
+  "hover_W": 332,
+  "hover_min": 16.6,
+  "top": {
+   "kmh": 135,
+   "amps": 47,
+   "limit": "battery",
+   "deg": 7.8
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 90,
+   "W": 322,
+   "deg": 16.8,
+   "min": 16.9
+  },
+  "best_range": {
+   "kmh": 90,
+   "W": 322,
+   "deg": 16.8,
+   "km": 23.8
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 382,
+   "deg": 13.6,
+   "min": 14.4,
+   "km": 22.3
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 552,
+   "deg": 9.7,
+   "min": 10.3,
+   "km": 18.5
+  },
+  "at_150": null
+ },
+ {
+  "combo": "EMAX Pro 2810 950KV + 8060-3",
+  "pack": "LiPo 6S 3000 mAh 75C",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.55,
+  "cg_mm": 232.7,
+  "neutral_mm": 268.6,
+  "tw": 4.46,
+  "tw_limit": "battery",
+  "hover_W": 334,
+  "hover_min": 9.6,
+  "top": {
+   "kmh": 185,
+   "amps": 78,
+   "limit": "propeller",
+   "deg": 4.3
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 90,
+   "W": 322,
+   "deg": 16.9,
+   "min": 9.7
+  },
+  "best_range": {
+   "kmh": 90,
+   "W": 322,
+   "deg": 16.9,
+   "km": 13.1
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 383,
+   "deg": 13.7,
+   "min": 8.3,
+   "km": 12.2
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 553,
+   "deg": 9.8,
+   "min": 6.1,
+   "km": 10.1
+  },
+  "at_150": {
+   "kmh": 150,
+   "W": 970,
+   "deg": 6.4,
+   "min": 3.9,
+   "km": 7.2
+  }
+ },
+ {
+  "combo": "EMAX Pro 2812 1100KV + 8043-3",
+  "pack": "Li-ion 6S1P Molicel P50B 5 Ah",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.568,
+  "cg_mm": 230.6,
+  "neutral_mm": 268.6,
+  "tw": 2.23,
+  "tw_limit": "battery",
+  "hover_W": 332,
+  "hover_min": 16.6,
+  "top": {
+   "kmh": 110,
+   "amps": 59,
+   "limit": "battery",
+   "deg": 11.6
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 60,
+   "W": 417,
+   "deg": 44.6,
+   "min": 13.3
+  },
+  "best_range": {
+   "kmh": 90,
+   "W": 538,
+   "deg": 17.2,
+   "km": 14.3
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 678,
+   "deg": 13.8,
+   "min": 8.5,
+   "km": 12.6
+  },
+  "at_120": null,
+  "at_150": null
+ },
+ {
+  "combo": "EMAX Pro 2812 1100KV + 8043-3",
+  "pack": "LiPo 6S 3000 mAh 75C",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.578,
+  "cg_mm": 231.0,
+  "neutral_mm": 268.6,
+  "tw": 3.85,
+  "tw_limit": "battery",
+  "hover_W": 334,
+  "hover_min": 9.6,
+  "top": {
+   "kmh": 150,
+   "amps": 106,
+   "limit": "propeller",
+   "deg": 6.6
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 60,
+   "W": 420,
+   "deg": 44.7,
+   "min": 7.7
+  },
+  "best_range": {
+   "kmh": 90,
+   "W": 539,
+   "deg": 17.3,
+   "km": 7.8
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 679,
+   "deg": 13.9,
+   "min": 5.1,
+   "km": 6.9
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 1069,
+   "deg": 9.9,
+   "min": 3.6,
+   "km": 5.2
+  },
+  "at_150": {
+   "kmh": 150,
+   "W": 1978,
+   "deg": 6.6,
+   "min": 2.4,
+   "km": 3.5
+  }
+ },
+ {
+  "combo": "EMAX Pro 2810 1150KV + 8046-3",
+  "pack": "Li-ion 6S1P Molicel P50B 5 Ah",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.537,
+  "cg_mm": 232.5,
+  "neutral_mm": 268.6,
+  "tw": 2.54,
+  "tw_limit": "battery",
+  "hover_W": 377,
+  "hover_min": 14.6,
+  "top": {
+   "kmh": 125,
+   "amps": 54,
+   "limit": "battery",
+   "deg": 9.0
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 60,
+   "W": 414,
+   "deg": 44.2,
+   "min": 13.2
+  },
+  "best_range": {
+   "kmh": 90,
+   "W": 428,
+   "deg": 16.8,
+   "km": 17.8
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 508,
+   "deg": 13.6,
+   "min": 11.0,
+   "km": 16.6
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 742,
+   "deg": 9.7,
+   "min": 7.8,
+   "km": 13.7
+  },
+  "at_150": null
+ },
+ {
+  "combo": "EMAX Pro 2810 1150KV + 8046-3",
+  "pack": "LiPo 6S 3000 mAh 75C",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.547,
+  "cg_mm": 232.8,
+  "neutral_mm": 268.6,
+  "tw": 4.4,
+  "tw_limit": "battery",
+  "hover_W": 379,
+  "hover_min": 8.4,
+  "top": {
+   "kmh": 170,
+   "amps": 88,
+   "limit": "propeller",
+   "deg": 5.1
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 60,
+   "W": 416,
+   "deg": 44.3,
+   "min": 7.6
+  },
+  "best_range": {
+   "kmh": 90,
+   "W": 429,
+   "deg": 16.9,
+   "km": 9.6
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 509,
+   "deg": 13.7,
+   "min": 6.4,
+   "km": 9.0
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 743,
+   "deg": 9.8,
+   "min": 4.7,
+   "km": 7.4
+  },
+  "at_150": {
+   "kmh": 150,
+   "W": 1278,
+   "deg": 6.4,
+   "min": 3.2,
+   "km": 5.4
+  }
+ },
+ {
+  "combo": "EMAX Pro 2808 1500KV + 7040-3",
+  "pack": "Li-ion 6S1P Molicel P50B 5 Ah",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.469,
+  "cg_mm": 236.8,
+  "neutral_mm": 273.1,
+  "tw": 2.47,
+  "tw_limit": "battery",
+  "hover_W": 322,
+  "hover_min": 17.1,
+  "top": {
+   "kmh": 140,
+   "amps": 53,
+   "limit": "battery",
+   "deg": 7.2
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 85,
+   "W": 303,
+   "deg": 19.4,
+   "min": 17.9
+  },
+  "best_range": {
+   "kmh": 85,
+   "W": 303,
+   "deg": 19.4,
+   "km": 24.0
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 380,
+   "deg": 13.3,
+   "min": 14.5,
+   "km": 22.5
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 550,
+   "deg": 9.5,
+   "min": 10.3,
+   "km": 18.6
+  },
+  "at_150": null
+ },
+ {
+  "combo": "EMAX Pro 2808 1500KV + 7040-3",
+  "pack": "LiPo 6S 3000 mAh 75C",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.479,
+  "cg_mm": 237.1,
+  "neutral_mm": 273.1,
+  "tw": 4.27,
+  "tw_limit": "battery",
+  "hover_W": 325,
+  "hover_min": 9.8,
+  "top": {
+   "kmh": 185,
+   "amps": 93,
+   "limit": "propeller",
+   "deg": 4.2
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 85,
+   "W": 306,
+   "deg": 20.0,
+   "min": 10.2
+  },
+  "best_range": {
+   "kmh": 85,
+   "W": 306,
+   "deg": 20.0,
+   "km": 13.0
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 381,
+   "deg": 13.4,
+   "min": 8.4,
+   "km": 12.3
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 551,
+   "deg": 9.6,
+   "min": 6.1,
+   "km": 10.2
+  },
+  "at_150": {
+   "kmh": 150,
+   "W": 967,
+   "deg": 6.3,
+   "min": 3.9,
+   "km": 7.3
+  }
+ },
+ {
+  "combo": "T-Motor 2814SE 1100KV + C8.5x5-3",
+  "pack": "Li-ion 6S1P Molicel P50B 5 Ah",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.585,
+  "cg_mm": 229.7,
+  "neutral_mm": 266.3,
+  "tw": 2.74,
+  "tw_limit": "battery",
+  "hover_W": 313,
+  "hover_min": 17.6,
+  "top": {
+   "kmh": 120,
+   "amps": 63,
+   "limit": "battery",
+   "deg": 9.9
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 60,
+   "W": 377,
+   "deg": 44.5,
+   "min": 14.6
+  },
+  "best_range": {
+   "kmh": 90,
+   "W": 464,
+   "deg": 17.1,
+   "km": 16.6
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 569,
+   "deg": 13.8,
+   "min": 10.0,
+   "km": 15.0
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 852,
+   "deg": 9.9,
+   "min": 7.0,
+   "km": 12.0
+  },
+  "at_150": null
+ },
+ {
+  "combo": "T-Motor 2814SE 1100KV + C8.5x5-3",
+  "pack": "LiPo 6S 3000 mAh 75C",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.595,
+  "cg_mm": 230.0,
+  "neutral_mm": 266.3,
+  "tw": 4.73,
+  "tw_limit": "battery",
+  "hover_W": 315,
+  "hover_min": 10.1,
+  "top": {
+   "kmh": 165,
+   "amps": 105,
+   "limit": "battery",
+   "deg": 5.4
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 60,
+   "W": 379,
+   "deg": 44.6,
+   "min": 8.4
+  },
+  "best_range": {
+   "kmh": 90,
+   "W": 466,
+   "deg": 17.3,
+   "km": 9.1
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 570,
+   "deg": 13.9,
+   "min": 5.9,
+   "km": 8.2
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 852,
+   "deg": 9.9,
+   "min": 4.3,
+   "km": 6.6
+  },
+  "at_150": {
+   "kmh": 150,
+   "W": 1523,
+   "deg": 6.5,
+   "min": 2.9,
+   "km": 4.6
+  }
+ },
+ {
+  "combo": "T-Motor V2812 1155KV + T7546-3",
+  "pack": "Li-ion 6S1P Molicel P50B 5 Ah",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.536,
+  "cg_mm": 232.6,
+  "neutral_mm": 270.9,
+  "tw": 2.59,
+  "tw_limit": "battery",
+  "hover_W": 404,
+  "hover_min": 13.6,
+  "top": {
+   "kmh": 130,
+   "amps": 57,
+   "limit": "battery",
+   "deg": 8.5
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 60,
+   "W": 448,
+   "deg": 44.5,
+   "min": 12.3
+  },
+  "best_range": {
+   "kmh": 90,
+   "W": 466,
+   "deg": 17.0,
+   "km": 16.2
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 554,
+   "deg": 13.7,
+   "min": 10.1,
+   "km": 15.2
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 791,
+   "deg": 9.8,
+   "min": 7.4,
+   "km": 12.8
+  },
+  "at_150": null
+ },
+ {
+  "combo": "T-Motor V2812 1155KV + T7546-3",
+  "pack": "LiPo 6S 3000 mAh 75C",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.546,
+  "cg_mm": 232.9,
+  "neutral_mm": 270.9,
+  "tw": 4.48,
+  "tw_limit": "battery",
+  "hover_W": 407,
+  "hover_min": 7.9,
+  "top": {
+   "kmh": 175,
+   "amps": 95,
+   "limit": "propeller",
+   "deg": 4.9
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 60,
+   "W": 450,
+   "deg": 44.6,
+   "min": 7.1
+  },
+  "best_range": {
+   "kmh": 90,
+   "W": 467,
+   "deg": 17.1,
+   "km": 8.8
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 555,
+   "deg": 13.8,
+   "min": 5.9,
+   "km": 8.2
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 792,
+   "deg": 9.9,
+   "min": 4.4,
+   "km": 6.9
+  },
+  "at_150": {
+   "kmh": 150,
+   "W": 1376,
+   "deg": 6.5,
+   "min": 3.0,
+   "km": 5.0
+  }
+ },
+ {
+  "combo": "T-Motor 3110 1580KV + C7.5x4.6-3",
+  "pack": "Li-ion 6S1P Molicel P50B 5 Ah",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.542,
+  "cg_mm": 232.2,
+  "neutral_mm": 270.9,
+  "tw": 2.33,
+  "tw_limit": "battery",
+  "hover_W": 307,
+  "hover_min": 17.9,
+  "top": {
+   "kmh": 120,
+   "amps": 77,
+   "limit": "battery",
+   "deg": 9.9
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 60,
+   "W": 355,
+   "deg": 44.5,
+   "min": 15.5
+  },
+  "best_range": {
+   "kmh": 90,
+   "W": 430,
+   "deg": 17.1,
+   "km": 17.9
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 539,
+   "deg": 13.8,
+   "min": 10.5,
+   "km": 15.9
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 845,
+   "deg": 9.9,
+   "min": 7.1,
+   "km": 12.2
+  },
+  "at_150": null
+ },
+ {
+  "combo": "T-Motor 3110 1580KV + C7.5x4.6-3",
+  "pack": "LiPo 6S 3000 mAh 75C",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.552,
+  "cg_mm": 232.6,
+  "neutral_mm": 270.9,
+  "tw": 3.97,
+  "tw_limit": "battery",
+  "hover_W": 309,
+  "hover_min": 10.3,
+  "top": {
+   "kmh": 165,
+   "amps": 128,
+   "limit": "battery",
+   "deg": 5.5
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 60,
+   "W": 357,
+   "deg": 44.6,
+   "min": 8.9
+  },
+  "best_range": {
+   "kmh": 90,
+   "W": 430,
+   "deg": 17.2,
+   "km": 9.9
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 540,
+   "deg": 13.9,
+   "min": 6.2,
+   "km": 8.7
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 845,
+   "deg": 9.9,
+   "min": 4.3,
+   "km": 6.7
+  },
+  "at_150": {
+   "kmh": 150,
+   "W": 1561,
+   "deg": 6.5,
+   "min": 2.8,
+   "km": 4.5
+  }
+ },
+ {
+  "combo": "T-Motor F90 1950KV + GF 51466-3",
+  "pack": "Li-ion 6S1P Molicel P50B 5 Ah",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.405,
+  "cg_mm": 241.2,
+  "neutral_mm": 280.2,
+  "tw": 1.93,
+  "tw_limit": "battery",
+  "hover_W": 462,
+  "hover_min": 11.9,
+  "top": {
+   "kmh": 175,
+   "amps": 62,
+   "limit": "battery",
+   "deg": 4.7
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 85,
+   "W": 212,
+   "deg": 18.4,
+   "min": 24.5
+  },
+  "best_range": {
+   "kmh": 85,
+   "W": 212,
+   "deg": 18.4,
+   "km": 33.3
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 262,
+   "deg": 13.2,
+   "min": 20.0,
+   "km": 31.7
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 369,
+   "deg": 9.5,
+   "min": 14.5,
+   "km": 27.0
+  },
+  "at_150": {
+   "kmh": 150,
+   "W": 618,
+   "deg": 6.2,
+   "min": 9.1,
+   "km": 20.2
+  }
+ },
+ {
+  "combo": "T-Motor F90 1950KV + GF 51466-3",
+  "pack": "LiPo 6S 3000 mAh 75C",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.415,
+  "cg_mm": 241.5,
+  "neutral_mm": 280.2,
+  "tw": 3.34,
+  "tw_limit": "battery",
+  "hover_W": 466,
+  "hover_min": 6.9,
+  "top": {
+   "kmh": 235,
+   "amps": 105,
+   "limit": "battery",
+   "deg": 2.6
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 85,
+   "W": 214,
+   "deg": 18.6,
+   "min": 13.5
+  },
+  "best_range": {
+   "kmh": 90,
+   "W": 226,
+   "deg": 16.2,
+   "km": 17.8
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 263,
+   "deg": 13.3,
+   "min": 11.2,
+   "km": 17.0
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 369,
+   "deg": 9.5,
+   "min": 8.3,
+   "km": 14.5
+  },
+  "at_150": {
+   "kmh": 150,
+   "W": 620,
+   "deg": 6.3,
+   "min": 5.3,
+   "km": 10.8
+  }
+ },
+ {
+  "combo": "T-Motor F90 1500KV + T6143-3",
+  "pack": "Li-ion 6S1P Molicel P50B 5 Ah",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.407,
+  "cg_mm": 241.1,
+  "neutral_mm": 276.7,
+  "tw": 2.43,
+  "tw_limit": "battery",
+  "hover_W": 275,
+  "hover_min": 20.0,
+  "top": {
+   "kmh": 145,
+   "amps": 45,
+   "limit": "battery",
+   "deg": 6.6
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 85,
+   "W": 217,
+   "deg": 18.3,
+   "min": 24.9
+  },
+  "best_range": {
+   "kmh": 85,
+   "W": 217,
+   "deg": 18.3,
+   "km": 33.8
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 279,
+   "deg": 13.0,
+   "min": 19.6,
+   "km": 30.9
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 411,
+   "deg": 9.3,
+   "min": 13.6,
+   "km": 25.2
+  },
+  "at_150": null
+ },
+ {
+  "combo": "T-Motor F90 1500KV + T6143-3",
+  "pack": "LiPo 6S 3000 mAh 75C",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.417,
+  "cg_mm": 241.4,
+  "neutral_mm": 276.7,
+  "tw": 4.18,
+  "tw_limit": "battery",
+  "hover_W": 278,
+  "hover_min": 11.5,
+  "top": {
+   "kmh": 200,
+   "amps": 75,
+   "limit": "propeller",
+   "deg": 3.6
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 85,
+   "W": 218,
+   "deg": 18.5,
+   "min": 14.1
+  },
+  "best_range": {
+   "kmh": 85,
+   "W": 218,
+   "deg": 18.5,
+   "km": 18.6
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 280,
+   "deg": 13.1,
+   "min": 11.2,
+   "km": 17.0
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 411,
+   "deg": 9.4,
+   "min": 8.0,
+   "km": 13.9
+  },
+  "at_150": {
+   "kmh": 150,
+   "W": 717,
+   "deg": 6.2,
+   "min": 5.0,
+   "km": 10.0
+  }
+ },
+ {
+  "combo": "T-Motor F90 1300KV + HQ 7040-3",
+  "pack": "Li-ion 6S1P Molicel P50B 5 Ah",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.42,
+  "cg_mm": 240.1,
+  "neutral_mm": 273.1,
+  "tw": 2.56,
+  "tw_limit": "battery",
+  "hover_W": 234,
+  "hover_min": 23.5,
+  "top": {
+   "kmh": 120,
+   "amps": 52,
+   "limit": "battery",
+   "deg": 9.3
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 60,
+   "W": 309,
+   "deg": 43.4,
+   "min": 17.9
+  },
+  "best_range": {
+   "kmh": 85,
+   "W": 339,
+   "deg": 18.1,
+   "km": 21.8
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 482,
+   "deg": 12.9,
+   "min": 11.8,
+   "km": 18.0
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 768,
+   "deg": 9.3,
+   "min": 7.8,
+   "km": 13.6
+  },
+  "at_150": null
+ },
+ {
+  "combo": "T-Motor F90 1300KV + HQ 7040-3",
+  "pack": "LiPo 6S 3000 mAh 75C",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.43,
+  "cg_mm": 240.4,
+  "neutral_mm": 273.1,
+  "tw": 4.34,
+  "tw_limit": "battery",
+  "hover_W": 237,
+  "hover_min": 13.5,
+  "top": {
+   "kmh": 160,
+   "amps": 87,
+   "limit": "propeller",
+   "deg": 5.4
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 60,
+   "W": 311,
+   "deg": 43.5,
+   "min": 10.3
+  },
+  "best_range": {
+   "kmh": 85,
+   "W": 340,
+   "deg": 18.3,
+   "km": 12.1
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 482,
+   "deg": 13.0,
+   "min": 7.0,
+   "km": 10.0
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 768,
+   "deg": 9.3,
+   "min": 4.8,
+   "km": 7.6
+  },
+  "at_150": {
+   "kmh": 150,
+   "W": 1439,
+   "deg": 6.1,
+   "min": 3.0,
+   "km": 5.0
+  }
+ },
+ {
+  "combo": "Hobbywing 3115 900KV + HQ 9x5-3",
+  "pack": "Li-ion 6S1P Molicel P50B 5 Ah",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.752,
+  "cg_mm": 221.2,
+  "neutral_mm": 263.8,
+  "tw": 2.85,
+  "tw_limit": "battery",
+  "hover_W": 318,
+  "hover_min": 17.3,
+  "top": {
+   "kmh": 110,
+   "amps": 58,
+   "limit": "battery",
+   "deg": 12.5
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 60,
+   "W": 381,
+   "deg": 45.9,
+   "min": 14.4
+  },
+  "best_range": {
+   "kmh": 65,
+   "W": 412,
+   "deg": 42.8,
+   "km": 13.5
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 772,
+   "deg": 15.0,
+   "min": 7.6,
+   "km": 11.1
+  },
+  "at_120": null,
+  "at_150": null
+ },
+ {
+  "combo": "Hobbywing 3115 900KV + HQ 9x5-3",
+  "pack": "LiPo 6S 3000 mAh 75C",
+  "h": 0,
+  "dT": 0,
+  "kg": 1.762,
+  "cg_mm": 221.5,
+  "neutral_mm": 263.8,
+  "tw": 4.96,
+  "tw_limit": "battery",
+  "hover_W": 320,
+  "hover_min": 10.0,
+  "top": {
+   "kmh": 150,
+   "amps": 100,
+   "limit": "propeller",
+   "deg": 7.1
+  },
+  "wingborne_kmh": 60,
+  "best_endurance": {
+   "kmh": 60,
+   "W": 382,
+   "deg": 46.0,
+   "min": 8.4
+  },
+  "best_range": {
+   "kmh": 60,
+   "W": 382,
+   "deg": 46.0,
+   "km": 7.4
+  },
+  "at_100": {
+   "kmh": 100,
+   "W": 772,
+   "deg": 15.0,
+   "min": 4.6,
+   "km": 6.1
+  },
+  "at_120": {
+   "kmh": 120,
+   "W": 1182,
+   "deg": 10.7,
+   "min": 3.4,
+   "km": 4.8
+  },
+  "at_150": {
+   "kmh": 150,
+   "W": 2003,
+   "deg": 7.1,
+   "min": 2.4,
+   "km": 3.5
+  }
+ }
+]

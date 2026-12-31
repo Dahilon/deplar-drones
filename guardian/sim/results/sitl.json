@@ -1,0 +1,1374 @@
+{
+ "summary": "23 of 38 simulator flights ended well. ArduPlane 4.7.3 in the loop with our own physics (sim/physics.py), settings in params/guardian.param. Modelled, not flown.",
+ "runs": [
+  {
+   "name": "Hover, calm, sea level",
+   "wind": "Li-ion",
+   "args": "hover --pack liion --alt 0 --secs 30",
+   "ok": true,
+   "result": "motors up to 56 % in hover; held its place; landed at 0.31 m/s, 0.04 m from the takeoff point; 1 min 11 s in the air, 319 mAh used",
+   "raw": {
+    "flight": "hover",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.31,
+    "touchdown_side_ms": 0.0,
+    "off_m": 0.04,
+    "touches": 1,
+    "max_alt": 26.0,
+    "max_air_kmh": 18,
+    "mah": 319,
+    "flight_s": 71,
+    "back": [],
+    "hover_w": 335,
+    "hover_lean_max": 0,
+    "motor_max": 56
+   }
+  },
+  {
+   "name": "Hover, calm, sea level",
+   "wind": "LiPo",
+   "args": "hover --pack lipo --alt 0 --secs 30",
+   "ok": true,
+   "result": "motors up to 61 % in hover; held its place; landed at 0.36 m/s, 0.06 m from the takeoff point; 1 min 11 s in the air, 332 mAh used",
+   "raw": {
+    "flight": "hover",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.36,
+    "touchdown_side_ms": 0.01,
+    "off_m": 0.06,
+    "touches": 1,
+    "max_alt": 25.9,
+    "max_air_kmh": 18,
+    "mah": 332,
+    "flight_s": 71,
+    "back": [],
+    "hover_w": 388,
+    "hover_lean_max": 0,
+    "motor_max": 61
+   }
+  },
+  {
+   "name": "Hover, calm, 3,500 m +20 C",
+   "wind": "Li-ion",
+   "args": "hover --pack liion --alt 3500 --dT 20 --secs 30",
+   "ok": true,
+   "result": "motors up to 77 % in hover; held its place; landed at 0.29 m/s, 0.07 m from the takeoff point; 1 min 11 s in the air, 481 mAh used",
+   "raw": {
+    "flight": "hover",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.29,
+    "touchdown_side_ms": 0.01,
+    "off_m": 0.07,
+    "touches": 1,
+    "max_alt": 25.9,
+    "max_air_kmh": 18,
+    "mah": 481,
+    "flight_s": 71,
+    "back": [],
+    "hover_w": 507,
+    "hover_lean_max": 0,
+    "motor_max": 77
+   }
+  },
+  {
+   "name": "Hover in wind, sea level",
+   "wind": "Li-ion, 6 m/s, gusts 2",
+   "args": "gusts --pack liion --alt 0 --wind 6 --gust 2 --secs 60",
+   "ok": false,
+   "result": "landed softly, then the wind blew it over; motors up to 61 % in hover; held its place; landed at 0.29 m/s, 0.61 m from the takeoff point; 1 min 41 s in the air, 425 mAh used",
+   "raw": {
+    "flight": "gusts",
+    "seed": 1,
+    "ok": false,
+    "why": "",
+    "touchdown_ms": 0.29,
+    "touchdown_side_ms": 0.45,
+    "off_m": 0.61,
+    "touches": 1,
+    "max_alt": 25.5,
+    "max_air_kmh": 45,
+    "mah": 425,
+    "flight_s": 101,
+    "back": [],
+    "hover_w": 333,
+    "hover_lean_max": 35,
+    "motor_max": 61,
+    "crash": "CRASH t=150.90 fell over or hit the ground at 25 deg nose-up, 0.9 m/s down"
+   }
+  },
+  {
+   "name": "Hover in wind, sea level",
+   "wind": "Li-ion, 8 m/s, gusts 3",
+   "args": "gusts --pack liion --alt 0 --wind 8 --gust 3 --secs 60",
+   "ok": true,
+   "result": "motors up to 60 % in hover; held its place; landed at 0.31 m/s, 1.1 m from the takeoff point; 1 min 41 s in the air, 416 mAh used",
+   "raw": {
+    "flight": "gusts",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.31,
+    "touchdown_side_ms": 0.59,
+    "off_m": 1.1,
+    "touches": 1,
+    "max_alt": 26.0,
+    "max_air_kmh": 64,
+    "mah": 416,
+    "flight_s": 101,
+    "back": [],
+    "hover_w": 320,
+    "hover_lean_max": 35,
+    "motor_max": 60
+   }
+  },
+  {
+   "name": "Hover in strong wind, sea level",
+   "wind": "Li-ion, 10 m/s, gusts 4",
+   "args": "gusts --pack liion --alt 0 --wind 10 --gust 4 --secs 60",
+   "ok": false,
+   "result": "landed softly, then the wind blew it over; motors up to 63 % in hover; drifted 24 m downwind; landed at 0.34 m/s, 24.18 m from the takeoff point; 1 min 41 s in the air, 417 mAh used",
+   "raw": {
+    "flight": "gusts",
+    "seed": 1,
+    "ok": false,
+    "why": "",
+    "touchdown_ms": 0.34,
+    "touchdown_side_ms": 0.81,
+    "off_m": 24.18,
+    "touches": 1,
+    "max_alt": 25.8,
+    "max_air_kmh": 80,
+    "mah": 417,
+    "flight_s": 101,
+    "back": [],
+    "hover_w": 318,
+    "hover_lean_max": 35,
+    "motor_max": 63,
+    "crash": "CRASH t=152.88 fell over or hit the ground at 25 deg nose-up, 1.2 m/s down"
+   }
+  },
+  {
+   "name": "Hover in strong wind, sea level",
+   "wind": "LiPo, 12 m/s, gusts 4",
+   "args": "gusts --pack lipo --alt 0 --wind 12 --gust 4 --secs 60",
+   "ok": false,
+   "result": "landed softly, then the wind blew it over; motors up to 63 % in hover; drifted 58 m downwind; landed at 0.45 m/s, 58.29 m from the takeoff point; 1 min 41 s in the air, 463 mAh used",
+   "raw": {
+    "flight": "gusts",
+    "seed": 1,
+    "ok": false,
+    "why": "crashed",
+    "touchdown_ms": 0.45,
+    "touchdown_side_ms": 1.13,
+    "off_m": 58.29,
+    "touches": 1,
+    "max_alt": 26.4,
+    "max_air_kmh": 80,
+    "mah": 463,
+    "flight_s": 101,
+    "back": [],
+    "hover_w": 346,
+    "hover_lean_max": 35,
+    "motor_max": 63,
+    "crash": "CRASH t=152.16 fell over or hit the ground at 25 deg nose-up, 0.3 m/s down"
+   }
+  },
+  {
+   "name": "Hover in wind, 3,500 m +20 C",
+   "wind": "Li-ion, 8 m/s, gusts 3",
+   "args": "gusts --pack liion --alt 3500 --dT 20 --wind 8 --gust 3 --secs 60",
+   "ok": true,
+   "result": "motors up to 78 % in hover; held its place; landed at 0.34 m/s, 0.87 m from the takeoff point; 1 min 41 s in the air, 596 mAh used",
+   "raw": {
+    "flight": "gusts",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.34,
+    "touchdown_side_ms": 0.34,
+    "off_m": 0.87,
+    "touches": 1,
+    "max_alt": 26.1,
+    "max_air_kmh": 64,
+    "mah": 596,
+    "flight_s": 101,
+    "back": [],
+    "hover_w": 454,
+    "hover_lean_max": 35,
+    "motor_max": 78
+   }
+  },
+  {
+   "name": "Standing on the ground in wind, then takeoff",
+   "wind": "Li-ion, 8 m/s, gusts 3, nobody holding it",
+   "args": "hover --pack liion --alt 0 --wind 8 --gust 3 --secs 10",
+   "ok": false,
+   "result": "the wind blew it over before takeoff",
+   "raw": {
+    "flight": "hover",
+    "seed": 1,
+    "ok": false,
+    "why": "crashed",
+    "back": [],
+    "crash": "CRASH t=17.19 fell over or hit the ground at 25 deg nose-up, 1.0 m/s down"
+   }
+  },
+  {
+   "name": "Low hover 1 m over the ground",
+   "wind": "Li-ion, 8 m/s, gusts 4, held until takeoff",
+   "args": "lowhover --pack liion --alt 0 --wind 8 --gust 4 --secs 20 --held",
+   "ok": true,
+   "result": "held its place; moved at most 2.19 m while 1 m up; landed at 0.35 m/s, 1.71 m from the takeoff point; 0 min 36 s in the air, 155 mAh used",
+   "raw": {
+    "flight": "lowhover",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.35,
+    "touchdown_side_ms": 0.22,
+    "off_m": 1.71,
+    "touches": 1,
+    "max_alt": 3.0,
+    "max_air_kmh": 52,
+    "mah": 155,
+    "flight_s": 36,
+    "back": [],
+    "low": {
+     "lean_max": 42.4,
+     "drift_m": 2.19,
+     "speed_max": 2.49,
+     "lowest_foot_m": 2.13,
+     "touched": false,
+     "motor_max": 62
+    }
+   }
+  },
+  {
+   "name": "Fast flight and back to hover",
+   "wind": "Li-ion, calm",
+   "args": "back --pack liion --alt 0",
+   "ok": true,
+   "result": "motors up to 57 % in hover; back to hover from 93 km/h (rose 0.3 m); landed at 0.34 m/s, 488.94 m from the takeoff point; 1 min 46 s in the air, 517 mAh used",
+   "raw": {
+    "flight": "back",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.34,
+    "touchdown_side_ms": 0.01,
+    "off_m": 488.94,
+    "touches": 1,
+    "max_alt": 79.8,
+    "max_air_kmh": 102,
+    "mah": 517,
+    "flight_s": 106,
+    "back": [
+     {
+      "from_kmh": 93,
+      "climb_m": 0.3,
+      "drop_m": 6.2,
+      "peak_tilt": 90,
+      "far_m": 65
+     }
+    ],
+    "hover_w": 354,
+    "hover_lean_max": 35,
+    "motor_max": 57,
+    "cruise_alt": [
+     72,
+     74
+    ],
+    "cruise_w": 444,
+    "cruise_kmh": 97,
+    "min_motor": 31
+   }
+  },
+  {
+   "name": "Fast flight and back to hover",
+   "wind": "LiPo, 8 m/s, gusts 3, held until takeoff",
+   "args": "back --pack lipo --alt 0 --wind 8 --gust 3 --held",
+   "ok": false,
+   "result": "landed softly, then the wind blew it over; motors up to 66 % in hover; back to hover from 92 km/h (rose 0.0 m); landed at 0.26 m/s, 668.72 m from the takeoff point; 1 min 51 s in the air, 552 mAh used",
+   "raw": {
+    "flight": "back",
+    "seed": 1,
+    "ok": false,
+    "why": "crashed",
+    "touchdown_ms": 0.26,
+    "touchdown_side_ms": 0.83,
+    "off_m": 668.72,
+    "touches": 1,
+    "max_alt": 91.9,
+    "max_air_kmh": 119,
+    "mah": 552,
+    "flight_s": 111,
+    "back": [
+     {
+      "from_kmh": 92,
+      "climb_m": 0.0,
+      "drop_m": 9.5,
+      "peak_tilt": 86,
+      "far_m": 65
+     }
+    ],
+    "hover_w": 393,
+    "hover_lean_max": 35,
+    "motor_max": 66,
+    "cruise_alt": [
+     79,
+     91
+    ],
+    "cruise_w": 497,
+    "cruise_kmh": 101,
+    "min_motor": 25,
+    "crash": "CRASH t=162.50 fell over or hit the ground at 25 deg nose-up, 0.3 m/s down"
+   }
+  },
+  {
+   "name": "Fast flight and back to hover, 3,500 m +20 C",
+   "wind": "Li-ion, 8 m/s, gusts 3, held until takeoff",
+   "args": "back --pack liion --alt 3500 --dT 20 --wind 8 --gust 3 --held",
+   "ok": false,
+   "result": "landed softly, then the wind blew it over; motors up to 93 % in hover; back to hover from 104 km/h (rose 0.0 m); landed at 0.38 m/s, 782.85 m from the takeoff point; 1 min 45 s in the air, 687 mAh used",
+   "raw": {
+    "flight": "back",
+    "seed": 1,
+    "ok": false,
+    "why": "",
+    "touchdown_ms": 0.38,
+    "touchdown_side_ms": 0.28,
+    "off_m": 782.85,
+    "touches": 1,
+    "max_alt": 79.3,
+    "max_air_kmh": 142,
+    "mah": 687,
+    "flight_s": 105,
+    "back": [
+     {
+      "from_kmh": 104,
+      "climb_m": 0.0,
+      "drop_m": 5.8,
+      "peak_tilt": 89,
+      "far_m": 159
+     }
+    ],
+    "hover_w": 477,
+    "hover_lean_max": 35,
+    "motor_max": 93,
+    "cruise_alt": [
+     70,
+     79
+    ],
+    "cruise_w": 531,
+    "cruise_kmh": 115,
+    "min_motor": 34,
+    "crash": "CRASH t=158.66 fell over or hit the ground at 25 deg nose-up, 0.9 m/s down"
+   }
+  },
+  {
+   "name": "Square with four turns",
+   "wind": "Li-ion, 6 m/s, gusts 2, held until takeoff",
+   "args": "sticks --pack liion --alt 0 --wind 6 --gust 2 --held",
+   "ok": true,
+   "result": "motors up to 65 % in hover; back to hover from 101 km/h (rose 0.0 m); landed at 0.34 m/s, 394.82 m from the takeoff point; 2 min 9 s in the air, 766 mAh used",
+   "raw": {
+    "flight": "sticks",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.34,
+    "touchdown_side_ms": 0.12,
+    "off_m": 394.82,
+    "touches": 1,
+    "max_alt": 59.0,
+    "max_air_kmh": 114,
+    "mah": 766,
+    "flight_s": 129,
+    "back": [
+     {
+      "from_kmh": 101,
+      "climb_m": 0.0,
+      "drop_m": 10.7,
+      "peak_tilt": 87,
+      "far_m": 43
+     }
+    ],
+    "hover_w": 307,
+    "hover_lean_max": 35,
+    "motor_max": 65,
+    "cruise_alt": [
+     51,
+     59
+    ],
+    "cruise_w": 534,
+    "cruise_kmh": 101,
+    "min_motor": 17
+   }
+  },
+  {
+   "name": "Level at 95 km/h",
+   "wind": "Li-ion, calm",
+   "args": "level --pack liion --alt 0 --kmh 95 --secs 60",
+   "ok": true,
+   "result": "motors up to 61 % in hover; 103.3 km/h, 642 W; wobbled by 22 degrees; back to hover from 107 km/h (rose 0.0 m); landed at 0.3 m/s, 2480.83 m from the takeoff point; 3 min 6 s in the air, 1240 mAh used",
+   "raw": {
+    "flight": "level",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.3,
+    "touchdown_side_ms": 0.01,
+    "off_m": 2480.83,
+    "touches": 1,
+    "max_alt": 89.8,
+    "max_air_kmh": 112,
+    "mah": 1240,
+    "flight_s": 186,
+    "back": [
+     {
+      "from_kmh": 107,
+      "climb_m": 0.0,
+      "drop_m": 11.5,
+      "peak_tilt": 90,
+      "far_m": 60
+     }
+    ],
+    "hover_w": 359,
+    "hover_lean_max": 35,
+    "motor_max": 61,
+    "cruise_alt": [
+     81,
+     86
+    ],
+    "cruise_w": 613,
+    "cruise_kmh": 102,
+    "min_motor": 7,
+    "run": {
+     "kmh": 103.3,
+     "up_ms": -0.0,
+     "watts": 642,
+     "amps": 31.5,
+     "alpha": 21.4,
+     "wobble_deg": 22,
+     "alt": [
+      81,
+      86
+     ],
+     "motor": 65
+    }
+   }
+  },
+  {
+   "name": "Level at 105 km/h, over the speed limit in the settings",
+   "wind": "Li-ion, calm",
+   "args": "level --pack liion --alt 0 --kmh 105 --secs 60",
+   "ok": false,
+   "result": "lost control and crashed; motors up to 51 % in hover; 0 min 59 s in the air, 663 mAh used",
+   "raw": {
+    "flight": "level",
+    "seed": 1,
+    "ok": false,
+    "why": "crashed",
+    "max_alt": 89.7,
+    "max_air_kmh": 127,
+    "mah": 663,
+    "flight_s": 59,
+    "back": [],
+    "hover_w": 266,
+    "hover_lean_max": 35,
+    "motor_max": 51,
+    "cruise_alt": [
+     0,
+     86
+    ],
+    "cruise_w": 981,
+    "cruise_kmh": 117,
+    "min_motor": 31,
+    "crash": "CRASH t=109.46 fell over or hit the ground at -17 deg nose-up, 12.7 m/s down"
+   }
+  },
+  {
+   "name": "Level at 104 km/h",
+   "wind": "LiPo, calm",
+   "args": "level --pack lipo --alt 0 --kmh 104 --secs 60",
+   "ok": true,
+   "result": "motors up to 67 % in hover; 103.2 km/h, 509 W; back to hover from 103 km/h (rose 1.4 m); landed at 0.34 m/s, 2595.85 m from the takeoff point; 3 min 7 s in the air, 1010 mAh used",
+   "raw": {
+    "flight": "level",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.34,
+    "touchdown_side_ms": 0.01,
+    "off_m": 2595.85,
+    "touches": 1,
+    "max_alt": 95.1,
+    "max_air_kmh": 108,
+    "mah": 1010,
+    "flight_s": 187,
+    "back": [
+     {
+      "from_kmh": 103,
+      "climb_m": 1.4,
+      "drop_m": 3.7,
+      "peak_tilt": 90,
+      "far_m": 101
+     }
+    ],
+    "hover_w": 391,
+    "hover_lean_max": 35,
+    "motor_max": 67,
+    "cruise_alt": [
+     82,
+     89
+    ],
+    "cruise_w": 512,
+    "cruise_kmh": 103,
+    "min_motor": 28,
+    "run": {
+     "kmh": 103.2,
+     "up_ms": -0.0,
+     "watts": 509,
+     "amps": 21.4,
+     "alpha": 12.0,
+     "wobble_deg": 0,
+     "alt": [
+      82,
+      82
+     ],
+     "motor": 55
+    }
+   }
+  },
+  {
+   "name": "Level at 120 km/h, over the speed limit in the settings",
+   "wind": "LiPo, calm",
+   "args": "level --pack lipo --alt 0 --kmh 120 --secs 60",
+   "ok": false,
+   "result": "timed out after 60 s waiting for standing still; motors up to 74 % in hover; 132.3 km/h, 1408 W, climbing -0.1 m/s; wobbled by 25 degrees; back to hover from 122 km/h (rose 35.3 m); 2 min 52 s in the air, 2025 mAh used",
+   "raw": {
+    "flight": "level",
+    "seed": 1,
+    "ok": false,
+    "why": "timed out after 60 s waiting for standing still",
+    "max_alt": 109.6,
+    "max_air_kmh": 148,
+    "mah": 2025,
+    "flight_s": 172,
+    "back": [
+     {
+      "from_kmh": 122,
+      "climb_m": 35.3,
+      "drop_m": 5.2,
+      "peak_tilt": 90,
+      "far_m": 249
+     }
+    ],
+    "hover_w": 366,
+    "hover_lean_max": 35,
+    "motor_max": 74,
+    "cruise_alt": [
+     65,
+     110
+    ],
+    "cruise_w": 989,
+    "cruise_kmh": 118,
+    "min_motor": 7,
+    "run": {
+     "kmh": 132.3,
+     "up_ms": -0.1,
+     "watts": 1408,
+     "amps": 64.5,
+     "alpha": 22.5,
+     "wobble_deg": 25,
+     "alt": [
+      64,
+      88
+     ],
+     "motor": 82
+    }
+   }
+  },
+  {
+   "name": "Level at 130 km/h, over the speed limit in the settings",
+   "wind": "LiPo, calm",
+   "args": "level --pack lipo --alt 0 --kmh 130 --secs 60",
+   "ok": false,
+   "result": "lost control and crashed; motors up to 67 % in hover; 0 min 53 s in the air, 697 mAh used",
+   "raw": {
+    "flight": "level",
+    "seed": 1,
+    "ok": false,
+    "why": "crashed",
+    "touchdown_ms": 13.07,
+    "touchdown_side_ms": 38.19,
+    "off_m": 1103.89,
+    "touches": 1,
+    "max_alt": 96.1,
+    "max_air_kmh": 152,
+    "mah": 697,
+    "flight_s": 53,
+    "back": [],
+    "hover_w": 312,
+    "hover_lean_max": 35,
+    "motor_max": 67,
+    "cruise_alt": [
+     0,
+     91
+    ],
+    "cruise_w": 1535,
+    "cruise_kmh": 138,
+    "min_motor": 34,
+    "crash": "CRASH t=104.08 fell over or hit the ground at -2 deg nose-up, 13.0 m/s down"
+   }
+  },
+  {
+   "name": "Stick fully forward, held at the speed limit, sea level",
+   "wind": "LiPo, calm",
+   "args": "topspeed --pack lipo --alt 0",
+   "ok": true,
+   "result": "motors up to 68 % in hover; 106.9 km/h, 555 W; back to hover from 99 km/h (rose 1.5 m); landed at 0.27 m/s, 1704.62 m from the takeoff point; 2 min 36 s in the air, 832 mAh used",
+   "raw": {
+    "flight": "topspeed",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.27,
+    "touchdown_side_ms": 0.0,
+    "off_m": 1704.62,
+    "touches": 1,
+    "max_alt": 97.1,
+    "max_air_kmh": 108,
+    "mah": 832,
+    "flight_s": 156,
+    "back": [
+     {
+      "from_kmh": 99,
+      "climb_m": 1.5,
+      "drop_m": 2.7,
+      "peak_tilt": 90,
+      "far_m": 111
+     }
+    ],
+    "hover_w": 393,
+    "hover_lean_max": 35,
+    "motor_max": 68,
+    "cruise_alt": [
+     81,
+     89
+    ],
+    "cruise_w": 535,
+    "cruise_kmh": 105,
+    "min_motor": 31,
+    "run": {
+     "kmh": 106.9,
+     "up_ms": -0.0,
+     "watts": 555,
+     "amps": 23.2,
+     "alpha": 11.3,
+     "wobble_deg": 0,
+     "alt": [
+      84,
+      84
+     ],
+     "motor": 57
+    }
+   }
+  },
+  {
+   "name": "Stick fully forward, held at the speed limit, sea level",
+   "wind": "Li-ion, calm",
+   "args": "topspeed --pack liion --alt 0",
+   "ok": true,
+   "result": "motors up to 56 % in hover; 96.6 km/h, 435 W; back to hover from 93 km/h (rose 0.3 m); landed at 0.35 m/s, 1591.94 m from the takeoff point; 2 min 36 s in the air, 783 mAh used",
+   "raw": {
+    "flight": "topspeed",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.35,
+    "touchdown_side_ms": 0.01,
+    "off_m": 1591.94,
+    "touches": 1,
+    "max_alt": 89.8,
+    "max_air_kmh": 103,
+    "mah": 783,
+    "flight_s": 156,
+    "back": [
+     {
+      "from_kmh": 93,
+      "climb_m": 0.3,
+      "drop_m": 5.0,
+      "peak_tilt": 90,
+      "far_m": 88
+     }
+    ],
+    "hover_w": 352,
+    "hover_lean_max": 35,
+    "motor_max": 56,
+    "cruise_alt": [
+     82,
+     86
+    ],
+    "cruise_w": 439,
+    "cruise_kmh": 97,
+    "min_motor": 27,
+    "run": {
+     "kmh": 96.6,
+     "up_ms": -0.0,
+     "watts": 435,
+     "amps": 19.4,
+     "alpha": 13.5,
+     "wobble_deg": 0,
+     "alt": [
+      83,
+      84
+     ],
+     "motor": 54
+    }
+   }
+  },
+  {
+   "name": "Stick fully forward, held at the speed limit, 2,500 m",
+   "wind": "LiPo, calm",
+   "args": "topspeed --pack lipo --alt 2500",
+   "ok": true,
+   "result": "motors up to 83 % in hover; 121.1 km/h, 618 W; back to hover from 111 km/h (rose 1.8 m); landed at 0.38 m/s, 1943.94 m from the takeoff point; 2 min 40 s in the air, 1040 mAh used",
+   "raw": {
+    "flight": "topspeed",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.38,
+    "touchdown_side_ms": 0.0,
+    "off_m": 1943.94,
+    "touches": 1,
+    "max_alt": 101.2,
+    "max_air_kmh": 124,
+    "mah": 1040,
+    "flight_s": 160,
+    "back": [
+     {
+      "from_kmh": 111,
+      "climb_m": 1.8,
+      "drop_m": 2.5,
+      "peak_tilt": 90,
+      "far_m": 122
+     }
+    ],
+    "hover_w": 515,
+    "hover_lean_max": 35,
+    "motor_max": 83,
+    "cruise_alt": [
+     85,
+     101
+    ],
+    "cruise_w": 572,
+    "cruise_kmh": 117,
+    "min_motor": 28,
+    "run": {
+     "kmh": 121.1,
+     "up_ms": -0.0,
+     "watts": 618,
+     "amps": 26.0,
+     "alpha": 11.2,
+     "wobble_deg": 0,
+     "alt": [
+      88,
+      88
+     ],
+     "motor": 64
+    }
+   }
+  },
+  {
+   "name": "Straight climb",
+   "wind": "LiPo, calm",
+   "args": "climb --pack lipo --alt 0",
+   "ok": true,
+   "result": "motors up to 71 % in hover; 135.1 km/h, 2005 W, climbing 37.5 m/s; landed at 0.31 m/s, 0.09 m from the takeoff point; 5 min 30 s in the air, 2230 mAh used",
+   "raw": {
+    "flight": "climb",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.31,
+    "touchdown_side_ms": 0.0,
+    "off_m": 0.09,
+    "touches": 1,
+    "max_alt": 440.8,
+    "max_air_kmh": 136,
+    "mah": 2230,
+    "flight_s": 330,
+    "back": [],
+    "hover_w": 507,
+    "hover_lean_max": 23,
+    "motor_max": 71,
+    "run": {
+     "kmh": 135.1,
+     "up_ms": 37.5,
+     "watts": 2005,
+     "amps": 88.2,
+     "alpha": 6.4,
+     "wobble_deg": 7,
+     "alt": [
+      151,
+      338
+     ],
+     "motor": 91
+    }
+   }
+  },
+  {
+   "name": "Straight climb, 3,500 m +20 C",
+   "wind": "Li-ion, calm",
+   "args": "climb --pack liion --alt 3500 --dT 20",
+   "ok": true,
+   "result": "motors up to 83 % in hover; 109.3 km/h, 1114 W, climbing 30.4 m/s; landed at 0.36 m/s, 0.05 m from the takeoff point; 4 min 47 s in the air, 2356 mAh used",
+   "raw": {
+    "flight": "climb",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.36,
+    "touchdown_side_ms": 0.01,
+    "off_m": 0.05,
+    "touches": 1,
+    "max_alt": 372.1,
+    "max_air_kmh": 110,
+    "mah": 2356,
+    "flight_s": 287,
+    "back": [],
+    "hover_w": 566,
+    "hover_lean_max": 0,
+    "motor_max": 83,
+    "run": {
+     "kmh": 109.3,
+     "up_ms": 30.4,
+     "watts": 1114,
+     "amps": 59.8,
+     "alpha": 2.3,
+     "wobble_deg": 4,
+     "alt": [
+      152,
+      303
+     ],
+     "motor": 94
+    }
+   }
+  },
+  {
+   "name": "Circle at 95 km/h",
+   "wind": "Li-ion, calm",
+   "args": "circle --pack liion --alt 0 --kmh 95 --secs 60",
+   "ok": true,
+   "result": "motors up to 60 % in hover; 96.8 km/h, 443 W; back to hover from 97 km/h (rose 0.4 m); landed at 0.34 m/s, 334.62 m from the takeoff point; 3 min 29 s in the air, 1107 mAh used",
+   "raw": {
+    "flight": "circle",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.34,
+    "touchdown_side_ms": 0.0,
+    "off_m": 334.62,
+    "touches": 1,
+    "max_alt": 89.8,
+    "max_air_kmh": 103,
+    "mah": 1107,
+    "flight_s": 209,
+    "back": [
+     {
+      "from_kmh": 97,
+      "climb_m": 0.4,
+      "drop_m": 6.6,
+      "peak_tilt": 90,
+      "far_m": 57
+     }
+    ],
+    "hover_w": 356,
+    "hover_lean_max": 35,
+    "motor_max": 60,
+    "cruise_alt": [
+     82,
+     85
+    ],
+    "cruise_w": 448,
+    "cruise_kmh": 97,
+    "min_motor": 21,
+    "run": {
+     "kmh": 96.8,
+     "up_ms": -0.0,
+     "watts": 443,
+     "amps": 20.1,
+     "alpha": 14.2,
+     "wobble_deg": 0,
+     "alt": [
+      84,
+      84
+     ],
+     "motor": 55
+    }
+   }
+  },
+  {
+   "name": "Waypoint flight, auto takeoff and landing",
+   "wind": "Li-ion, 5 m/s, gusts 2",
+   "args": "mission --pack liion --alt 0 --wind 5 --gust 2",
+   "ok": true,
+   "result": "motors up to 67 % in hover; back to hover from 94 km/h (rose 0.0 m); landed at 0.36 m/s, 0.21 m from the takeoff point; 3 min 32 s in the air, 1440 mAh used",
+   "raw": {
+    "flight": "mission",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.36,
+    "touchdown_side_ms": 0.43,
+    "off_m": 0.21,
+    "touches": 1,
+    "max_alt": 63.3,
+    "max_air_kmh": 115,
+    "mah": 1440,
+    "flight_s": 212,
+    "back": [
+     {
+      "from_kmh": 94,
+      "climb_m": 0.0,
+      "drop_m": 4.5,
+      "peak_tilt": 89,
+      "far_m": 204
+     }
+    ],
+    "hover_w": 363,
+    "hover_lean_max": 35,
+    "motor_max": 67,
+    "cruise_alt": [
+     28,
+     63
+    ],
+    "cruise_w": 567,
+    "cruise_kmh": 101,
+    "min_motor": 29
+   }
+  },
+  {
+   "name": "One motor stops in hover",
+   "wind": "LiPo, calm",
+   "args": "deadmotor --pack lipo --alt 0",
+   "ok": false,
+   "result": "fell to the ground; motors up to 95 % in hover; 0 min 17 s in the air, 92 mAh used",
+   "raw": {
+    "flight": "deadmotor",
+    "seed": 1,
+    "ok": false,
+    "why": "crashed",
+    "touchdown_ms": 7.99,
+    "touchdown_side_ms": 18.09,
+    "off_m": 74.61,
+    "touches": 1,
+    "max_alt": 25.4,
+    "max_air_kmh": 75,
+    "mah": 92,
+    "flight_s": 17,
+    "back": [],
+    "hover_w": 241,
+    "hover_lean_max": 34,
+    "motor_max": 95,
+    "crash": "CRASH t=67.58 fell over or hit the ground at 24 deg nose-up, 8.1 m/s down"
+   }
+  },
+  {
+   "name": "One motor stops in hover",
+   "wind": "Li-ion, calm",
+   "args": "deadmotor --pack liion --alt 0",
+   "ok": false,
+   "result": "fell to the ground; motors up to 95 % in hover; 0 min 16 s in the air, 81 mAh used",
+   "raw": {
+    "flight": "deadmotor",
+    "seed": 1,
+    "ok": false,
+    "why": "crashed",
+    "max_alt": 26.0,
+    "max_air_kmh": 86,
+    "mah": 81,
+    "flight_s": 16,
+    "back": [],
+    "hover_w": 219,
+    "hover_lean_max": 34,
+    "motor_max": 95,
+    "crash": "CRASH t=67.94 fell over or hit the ground at -19 deg nose-up, 16.4 m/s down"
+   }
+  },
+  {
+   "name": "Long flight at 95 km/h until it comes home",
+   "wind": "Li-ion, calm",
+   "args": "endure --pack liion --alt 0 --kmh 95 --rad 400",
+   "ok": true,
+   "result": "motors up to 71 % in hover; 96.7 km/h, 438 W; back to hover from 95 km/h (rose 0.0 m); landed at 0.29 m/s, 0.06 m from the takeoff point; 10 min 58 s in the air, 3904 mAh used",
+   "raw": {
+    "flight": "endure",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.29,
+    "touchdown_side_ms": 0.0,
+    "off_m": 0.06,
+    "touches": 1,
+    "max_alt": 89.2,
+    "max_air_kmh": 103,
+    "mah": 3904,
+    "flight_s": 658,
+    "back": [
+     {
+      "from_kmh": 95,
+      "climb_m": 0.0,
+      "drop_m": 21.0,
+      "peak_tilt": 88,
+      "far_m": 212
+     }
+    ],
+    "hover_w": 322,
+    "hover_lean_max": 35,
+    "motor_max": 71,
+    "cruise_alt": [
+     32,
+     84
+    ],
+    "cruise_w": 437,
+    "cruise_kmh": 97,
+    "min_motor": 25,
+    "run": {
+     "kmh": 96.7,
+     "up_ms": -0.0,
+     "watts": 438,
+     "amps": 21.6,
+     "alpha": 13.8,
+     "wobble_deg": 0,
+     "alt": [
+      83,
+      84
+     ],
+     "motor": 60
+    }
+   }
+  },
+  {
+   "name": "Long flight at 100 km/h until it comes home, over the speed limit in the settings",
+   "wind": "Li-ion, calm",
+   "args": "endure --pack liion --alt 0 --kmh 100 --rad 400 --set AIRSPEED_MAX=29",
+   "ok": true,
+   "result": "motors up to 69 % in hover; 110.0 km/h, 830 W; wobbled by 21 degrees; back to hover from 110 km/h (rose 0.0 m); landed at 0.27 m/s, 0.05 m from the takeoff point; 5 min 8 s in the air, 3344 mAh used",
+   "raw": {
+    "flight": "endure",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.27,
+    "touchdown_side_ms": 0.01,
+    "off_m": 0.05,
+    "touches": 1,
+    "max_alt": 90.8,
+    "max_air_kmh": 118,
+    "mah": 3344,
+    "flight_s": 308,
+    "back": [
+     {
+      "from_kmh": 110,
+      "climb_m": 0.0,
+      "drop_m": 25.0,
+      "peak_tilt": 86,
+      "far_m": 224
+     }
+    ],
+    "hover_w": 337,
+    "hover_lean_max": 35,
+    "motor_max": 69,
+    "cruise_alt": [
+     36,
+     87
+    ],
+    "cruise_w": 781,
+    "cruise_kmh": 109,
+    "min_motor": 10,
+    "run": {
+     "kmh": 110.0,
+     "up_ms": -0.0,
+     "watts": 830,
+     "amps": 45.7,
+     "alpha": 23.9,
+     "wobble_deg": 21,
+     "alt": [
+      78,
+      87
+     ],
+     "motor": 80
+    }
+   }
+  },
+  {
+   "name": "Long flight at 104 km/h until it comes home",
+   "wind": "LiPo, calm",
+   "args": "endure --pack lipo --alt 0 --kmh 104 --rad 400",
+   "ok": true,
+   "result": "motors up to 70 % in hover; 106.2 km/h, 550 W; back to hover from 100 km/h (rose 0.0 m); landed at 0.24 m/s, 0.06 m from the takeoff point; 6 min 14 s in the air, 2404 mAh used",
+   "raw": {
+    "flight": "endure",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.24,
+    "touchdown_side_ms": 0.01,
+    "off_m": 0.06,
+    "touches": 1,
+    "max_alt": 98.7,
+    "max_air_kmh": 108,
+    "mah": 2404,
+    "flight_s": 374,
+    "back": [
+     {
+      "from_kmh": 100,
+      "climb_m": 0.0,
+      "drop_m": 15.6,
+      "peak_tilt": 90,
+      "far_m": 209
+     }
+    ],
+    "hover_w": 368,
+    "hover_lean_max": 35,
+    "motor_max": 70,
+    "cruise_alt": [
+     31,
+     92
+    ],
+    "cruise_w": 544,
+    "cruise_kmh": 106,
+    "min_motor": 23,
+    "run": {
+     "kmh": 106.2,
+     "up_ms": 0.0,
+     "watts": 550,
+     "amps": 24.2,
+     "alpha": 11.8,
+     "wobble_deg": 1,
+     "alt": [
+      90,
+      92
+     ],
+     "motor": 59
+    }
+   }
+  },
+  {
+   "name": "Long flight at 110 km/h until it comes home, over the speed limit in the settings",
+   "wind": "LiPo, calm",
+   "args": "endure --pack lipo --alt 0 --kmh 110 --rad 400 --set AIRSPEED_MAX=32",
+   "ok": true,
+   "result": "motors up to 71 % in hover; 116.8 km/h, 880 W; wobbled by 20 degrees; back to hover from 118 km/h (rose 0.0 m); landed at 0.33 m/s, 0.1 m from the takeoff point; 4 min 37 s in the air, 2644 mAh used",
+   "raw": {
+    "flight": "endure",
+    "seed": 1,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.33,
+    "touchdown_side_ms": 0.0,
+    "off_m": 0.1,
+    "touches": 1,
+    "max_alt": 96.8,
+    "max_air_kmh": 128,
+    "mah": 2644,
+    "flight_s": 277,
+    "back": [
+     {
+      "from_kmh": 118,
+      "climb_m": 0.0,
+      "drop_m": 26.2,
+      "peak_tilt": 78,
+      "far_m": 240
+     }
+    ],
+    "hover_w": 414,
+    "hover_lean_max": 35,
+    "motor_max": 71,
+    "cruise_alt": [
+     46,
+     94
+    ],
+    "cruise_w": 842,
+    "cruise_kmh": 116,
+    "min_motor": 7,
+    "run": {
+     "kmh": 116.8,
+     "up_ms": -0.0,
+     "watts": 880,
+     "amps": 39.6,
+     "alpha": 18.7,
+     "wobble_deg": 20,
+     "alt": [
+      85,
+      94
+     ],
+     "motor": 69
+    }
+   }
+  },
+  {
+   "name": "Landing in gusty wind, try 1",
+   "wind": "Li-ion, 8 m/s, gusts 4",
+   "args": "gusts --pack liion --alt 0 --wind 8 --gust 4 --secs 6 --seed 1",
+   "ok": false,
+   "result": "landed softly, then the wind blew it over; motors up to 57 % in hover; held its place; landed at 0.34 m/s, 1.94 m from the takeoff point; 0 min 47 s in the air, 183 mAh used",
+   "raw": {
+    "flight": "gusts",
+    "seed": 1,
+    "ok": false,
+    "why": "crashed",
+    "touchdown_ms": 0.34,
+    "touchdown_side_ms": 1.78,
+    "off_m": 1.94,
+    "touches": 1,
+    "max_alt": 26.4,
+    "max_air_kmh": 70,
+    "mah": 183,
+    "flight_s": 47,
+    "back": [],
+    "hover_w": 252,
+    "hover_lean_max": 35,
+    "motor_max": 57,
+    "crash": "CRASH t=98.48 fell over or hit the ground at 25 deg nose-up, 0.2 m/s down"
+   }
+  },
+  {
+   "name": "Landing in gusty wind, try 2",
+   "wind": "Li-ion, 8 m/s, gusts 4",
+   "args": "gusts --pack liion --alt 0 --wind 8 --gust 4 --secs 6 --seed 2",
+   "ok": true,
+   "result": "motors up to 56 % in hover; held its place; landed at 0.35 m/s, 0.19 m from the takeoff point; 0 min 47 s in the air, 190 mAh used",
+   "raw": {
+    "flight": "gusts",
+    "seed": 2,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.35,
+    "touchdown_side_ms": 0.26,
+    "off_m": 0.19,
+    "touches": 1,
+    "max_alt": 25.7,
+    "max_air_kmh": 53,
+    "mah": 190,
+    "flight_s": 47,
+    "back": [],
+    "hover_w": 284,
+    "hover_lean_max": 35,
+    "motor_max": 56
+   }
+  },
+  {
+   "name": "Landing in gusty wind, try 3",
+   "wind": "Li-ion, 8 m/s, gusts 4",
+   "args": "gusts --pack liion --alt 0 --wind 8 --gust 4 --secs 6 --seed 3",
+   "ok": false,
+   "result": "landed softly, then the wind blew it over; motors up to 56 % in hover; drifted 6 m downwind; landed at 0.19 m/s, 5.58 m from the takeoff point; 0 min 47 s in the air, 188 mAh used",
+   "raw": {
+    "flight": "gusts",
+    "seed": 3,
+    "ok": false,
+    "why": "",
+    "touchdown_ms": 0.19,
+    "touchdown_side_ms": 1.04,
+    "off_m": 5.58,
+    "touches": 1,
+    "max_alt": 26.0,
+    "max_air_kmh": 70,
+    "mah": 188,
+    "flight_s": 47,
+    "back": [],
+    "hover_w": 260,
+    "hover_lean_max": 35,
+    "motor_max": 56,
+    "crash": "CRASH t=98.02 fell over or hit the ground at 25 deg nose-up, 0.9 m/s down"
+   }
+  },
+  {
+   "name": "Landing in gusty wind, try 4",
+   "wind": "Li-ion, 8 m/s, gusts 4",
+   "args": "gusts --pack liion --alt 0 --wind 8 --gust 4 --secs 6 --seed 4",
+   "ok": false,
+   "result": "landed softly, then the wind blew it over; motors up to 56 % in hover; held its place; landed at 0.29 m/s, 0.71 m from the takeoff point; 0 min 47 s in the air, 192 mAh used",
+   "raw": {
+    "flight": "gusts",
+    "seed": 4,
+    "ok": false,
+    "why": "crashed",
+    "touchdown_ms": 0.29,
+    "touchdown_side_ms": 1.92,
+    "off_m": 0.71,
+    "touches": 1,
+    "max_alt": 26.6,
+    "max_air_kmh": 64,
+    "mah": 192,
+    "flight_s": 47,
+    "back": [],
+    "hover_w": 272,
+    "hover_lean_max": 35,
+    "motor_max": 56,
+    "crash": "CRASH t=99.35 fell over or hit the ground at 25 deg nose-up, 0.3 m/s down"
+   }
+  },
+  {
+   "name": "Landing in gusty wind, try 5",
+   "wind": "Li-ion, 8 m/s, gusts 4",
+   "args": "gusts --pack liion --alt 0 --wind 8 --gust 4 --secs 6 --seed 5",
+   "ok": false,
+   "result": "landed softly, then the wind blew it over; motors up to 61 % in hover; held its place; landed at 0.3 m/s, 1.18 m from the takeoff point; 0 min 47 s in the air, 201 mAh used",
+   "raw": {
+    "flight": "gusts",
+    "seed": 5,
+    "ok": false,
+    "why": "crashed",
+    "touchdown_ms": 0.3,
+    "touchdown_side_ms": 1.99,
+    "off_m": 1.18,
+    "touches": 1,
+    "max_alt": 26.4,
+    "max_air_kmh": 55,
+    "mah": 201,
+    "flight_s": 47,
+    "back": [],
+    "hover_w": 294,
+    "hover_lean_max": 35,
+    "motor_max": 61,
+    "crash": "CRASH t=99.64 fell over or hit the ground at 25 deg nose-up, 1.0 m/s down"
+   }
+  },
+  {
+   "name": "Landing in gusty wind, try 6",
+   "wind": "Li-ion, 8 m/s, gusts 4",
+   "args": "gusts --pack liion --alt 0 --wind 8 --gust 4 --secs 6 --seed 6",
+   "ok": true,
+   "result": "motors up to 59 % in hover; held its place; landed at 0.32 m/s, 3.97 m from the takeoff point; 0 min 47 s in the air, 187 mAh used",
+   "raw": {
+    "flight": "gusts",
+    "seed": 6,
+    "ok": true,
+    "why": "",
+    "touchdown_ms": 0.32,
+    "touchdown_side_ms": 0.64,
+    "off_m": 3.97,
+    "touches": 1,
+    "max_alt": 26.3,
+    "max_air_kmh": 65,
+    "mah": 187,
+    "flight_s": 47,
+    "back": [],
+    "hover_w": 256,
+    "hover_lean_max": 35,
+    "motor_max": 59
+   }
+  }
+ ]
+}

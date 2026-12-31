@@ -1,0 +1,11 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"author": "Deplar",
+	"description": {
+		"": "Builds the Guardian camera tail-sitter and exports the files this repository reads."
+	},
+	"supportedOS": "windows|mac",
+	"editEnabled": true,
+	"iconFilename": ""
+}
